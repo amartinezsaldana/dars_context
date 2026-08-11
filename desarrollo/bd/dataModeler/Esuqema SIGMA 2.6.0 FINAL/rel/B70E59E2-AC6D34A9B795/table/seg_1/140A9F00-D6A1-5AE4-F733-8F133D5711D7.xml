@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="140A9F00-D6A1-5AE4-F733-8F133D5711D7" name="PREALTA_DOCTEXT_TITLE">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PREALTA_DOCTEXT_TITLE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:36 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PREALTA_TITLE_ID" id="1F7F524A-D537-BB1D-9690-C94B0583E248">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>PREALTA_DOCTEXT_TITLE</sourceObjSchema>
+<sourceObjName>PREALTA_TITLE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="INPUT_FIELD_TYPE_ID" id="941C679A-8580-015E-19A0-24E30A0C7155">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>PREALTA_DOCTEXT_TITLE</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DOC_TEXT_TITLE" id="9E17FCD3-6F5F-06E2-E9BD-A061EE6B6155">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>PREALTA_DOCTEXT_TITLE</sourceObjSchema>
+<sourceObjName>DOC_TEXT_TITLE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<commentInRDBMS>Titulo que se usará en el documento word de preAltas</commentInRDBMS>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="415CEC65-B322-7297-3028-8D25B4EE393C" name="PK_PREALTA_DOCTEXT_TITLE">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>SYS_C0031879</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:10 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1F7F524A-D537-BB1D-9690-C94B0583E248"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

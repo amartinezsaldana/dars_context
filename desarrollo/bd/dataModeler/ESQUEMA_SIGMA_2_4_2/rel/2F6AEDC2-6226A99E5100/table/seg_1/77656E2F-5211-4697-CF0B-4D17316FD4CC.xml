@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="77656E2F-5211-4697-CF0B-4D17316FD4CC" name="REQUEST_FIELD_TYPES">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>REQUEST_FIELD_TYPES</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:14 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="REQ_FIELD_TYPE_ID" id="26808912-3BDC-C7E8-2649-245BE1D126DA">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_FIELD_TYPES</sourceObjSchema>
+<sourceObjName>REQ_FIELD_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:29 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REQ_FIELD_TYPE_VALUE" id="1CC39AAE-ED3B-F981-9FC8-3997E38BC524">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_FIELD_TYPES</sourceObjSchema>
+<sourceObjName>REQ_FIELD_TYPE_VALUE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:29 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REQ_FIELD_TYPE_SHOW" id="41388898-D65D-049C-98F5-E5907AD5278E">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_FIELD_TYPES</sourceObjSchema>
+<sourceObjName>REQ_FIELD_TYPE_SHOW</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:29 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REQ_FIELD_TYPE_DESC" id="AA49FEC8-8083-BF90-1C23-EEB4383ABF27">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_FIELD_TYPES</sourceObjSchema>
+<sourceObjName>REQ_FIELD_TYPE_DESC</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:29 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 CHAR</dataTypeSize>
+<ownDataTypeParameters>250 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="43834FAE-F1E0-E794-EA43-EF62F1A59320" name="REQUEST_FIELDS_PK">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>REQUEST_FIELDS_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:48 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="26808912-3BDC-C7E8-2649-245BE1D126DA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="17361A92-08E3-87E3-65D5-1D3CA692B0EA" name="REQUEST_FIELDS_PK">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>REQUEST_FIELDS_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:36 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="26808912-3BDC-C7E8-2649-245BE1D126DA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

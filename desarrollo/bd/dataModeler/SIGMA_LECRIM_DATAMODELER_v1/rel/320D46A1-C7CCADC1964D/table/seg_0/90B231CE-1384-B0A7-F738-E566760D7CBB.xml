@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="90B231CE-1384-B0A7-F738-E566760D7CBB" name="GET_STATUS_REQUESTS">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>GET_STATUS_REQUESTS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:03 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="GET_STATUS_REQUEST_ID" id="270DD13B-4D5F-DB48-FFAD-6DA975DDFBB4">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>GET_STATUS_REQUESTS</sourceObjSchema>
+<sourceObjName>GET_STATUS_REQUEST_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RD_HEADER_ID" id="A903669E-0673-ECEB-302A-462198FFDA6C">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>GET_STATUS_REQUESTS</sourceObjSchema>
+<sourceObjName>RD_HEADER_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_HEADER_ID" id="3A51FD94-00DD-FE97-49FC-FF0E99C6A532">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>GET_STATUS_REQUESTS</sourceObjSchema>
+<sourceObjName>DATA_HEADER_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SENT_REQUEST_ID" id="B4C330B2-DD13-FECB-6D51-CC2E6C0ADE74">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>GET_STATUS_REQUESTS</sourceObjSchema>
+<sourceObjName>SENT_REQUEST_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REQUEST_STATUS_ID" id="245B90F8-0BDE-B532-0AE3-3218B1E7FA47">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>GET_STATUS_REQUESTS</sourceObjSchema>
+<sourceObjName>REQUEST_STATUS_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="604F4CD9-658A-B8D9-C7C7-0E6B50492A75" name="GET_STATUS_REQUESTS_PK">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>GET_STATUS_REQUESTS_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:14 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="270DD13B-4D5F-DB48-FFAD-6DA975DDFBB4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FE077E13-D3D4-B508-BFCA-4C9EC3805149" name="GET_STATUS_REQUESTS_PK">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>GET_STATUS_REQUESTS_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="270DD13B-4D5F-DB48-FFAD-6DA975DDFBB4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3633EB1D-4B89-A8A7-1E35-913E9789A58D" name="GST_REQ_DUAL_IDX">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>GST_REQ_DUAL_IDX</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B4C330B2-DD13-FECB-6D51-CC2E6C0ADE74"/>
+<colUsage columnID="245B90F8-0BDE-B532-0AE3-3218B1E7FA47"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

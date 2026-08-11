@@ -1,0 +1,65 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="INPUT_FIELD_PAYMENTS" directorySegmentName="seg_0" id="FB08523D-5E77-9011-B555-E7F799FF9D9B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="INPUT_FIELD_PAYMENT_AMOUNT" id="0D133384-D3C4-B9F6-8BC1-1A438F98A9CD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_PAYMENT_DATE" id="73B40D1A-3E56-B88E-6945-FE3388FBD792">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_PAYMENT_ID" id="77AECDF8-06FC-FBB8-49EF-903D35A85DD1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_TYPE_ID" id="B5F8E7BD-26DE-0E4C-7636-C2F5A8CE84C1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_PAYMENT_METHOD_NUM" id="DC40EB23-1EB9-091F-BEC4-ED207E4A54EF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="INPUT_FIELD_PAYMENTS_PK" id="F7564F1F-8891-9FBC-E228-5F25A4060219">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<computeStatistics>YES</computeStatistics>
+<logging></logging>
+<segment>5B346E2C-4096-6F87-4EFD-8971D0A3B96C</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="INPUT_FIELD_PAYMENTS_PK" id="881839D7-DA99-A776-F5E8-1564FD55F970">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<computeStatistics>YES</computeStatistics>
+<logging></logging>
+<segment>9F3B9275-1B97-441B-AA16-32AA85A330E6</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+<indexSegment>9F3B9275-1B97-441B-AA16-32AA85A330E6</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

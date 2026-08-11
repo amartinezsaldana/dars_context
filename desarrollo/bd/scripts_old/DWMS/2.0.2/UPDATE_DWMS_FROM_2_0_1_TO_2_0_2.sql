@@ -1,0 +1,52 @@
+/*Eliminamos el LEA sin asignación*/
+DELETE FROM LEAS WHERE LEA_ID = 99;
+
+/*Actualizamos los CSP_IMPLEMENTS_CR para asegurarnos de que todos estan activos*/
+UPDATE csp_implements_cr SET CR_IMPLEMENTED=1;
+
+/*Creamos la tabla WARRANT_REQUEST_TYPES*/ 
+ 
+CREATE TABLE "WARRANT_REQUEST_TYPES" 
+(	"WARRANT_REQUEST_TYPE_ID" NUMBER NOT NULL ENABLE, 
+"WARRANT_REQUEST_TYPE_NAME" VARCHAR2(255 CHAR), 
+"WARRANT_REQUEST_TYPE_DESC" VARCHAR2(255 CHAR)
+) ;
+	
+/*Creamos la tabla WARRANT_STATES*/
+	
+CREATE TABLE "WARRANT_STATES" 
+   (	"WARRANT_STATE_ID" NUMBER NOT NULL ENABLE, 
+	"WARRANT_STATE_NAME" VARCHAR2(255 CHAR), 
+	"WARRANT_STATE_DESC" VARCHAR2(255 CHAR)
+	) ;
+		
+/*Añadimos los constraints de la tabla WARRANT_STATES*/
+ALTER TABLE "WARRANT_STATES" ADD CONSTRAINT "WARRANT_STATES_PK" PRIMARY KEY ("WARRANT_STATE_ID")
+USING INDEX  ENABLE;
+  
+/*Añadimos los constraints de la tabla WARRANT_REQUEST_TYPES*/
+
+ALTER TABLE "WARRANT_REQUEST_TYPES" ADD CONSTRAINT "WARRANT_REQUEST_TYPES_PK" PRIMARY KEY ("WARRANT_REQUEST_TYPE_ID")
+USING INDEX  ENABLE;
+  
+/*ACTUALIZACION DE LA TABLA DE WARRANTS*/
+
+ALTER TABLE WARRANTS ADD WARRANT_STATE_ID NUMBER;
+ALTER TABLE WARRANTS ADD WARRANT_REQUEST_TYPE_ID NUMBER;
+  
+/*Añadimos los CONSTRAINTS a la tabla WARRANTS*/
+
+ALTER TABLE "WARRANTS" ADD CONSTRAINT "WARRANT_STATE_ID_FK" FOREIGN KEY ("WARRANT_STATE_ID")
+	REFERENCES "DWMS_DESA_USER"."WARRANT_STATES" ("WARRANT_STATE_ID") ENABLE;
+ALTER TABLE "WARRANTS" ADD CONSTRAINT "WARRANT_REQUEST_TYPE_ID_FK" FOREIGN KEY ("WARRANT_REQUEST_TYPE_ID")
+	REFERENCES "DWMS_DESA_USER"."WARRANT_REQUEST_TYPES" ("WARRANT_REQUEST_TYPE_ID") ENABLE;
+
+/*Añadimos los datos con los nuevos tipos de peticiones y estados para WARRANTS*/	
+	
+Insert into WARRANT_REQUEST_TYPES (WARRANT_REQUEST_TYPE_ID,WARRANT_REQUEST_TYPE_NAME,WARRANT_REQUEST_TYPE_DESC) values ('1','CD','Mandamientos Judiciales con todas sus peticiones correspondientes a Conservación de Datos');
+Insert into WARRANT_REQUEST_TYPES (WARRANT_REQUEST_TYPE_ID,WARRANT_REQUEST_TYPE_NAME,WARRANT_REQUEST_TYPE_DESC) values ('2','ILC','Mandamientos Judiciales con todas sus peticiones correspondientes a Intervención');
+Insert into WARRANT_REQUEST_TYPES (WARRANT_REQUEST_TYPE_ID,WARRANT_REQUEST_TYPE_NAME,WARRANT_REQUEST_TYPE_DESC) values ('3','CD+ILC','Mandamientos Judiciales con peticiones correspondientes tanto a Conservación de Datos como a Intervención');
+
+Insert into WARRANT_STATES (WARRANT_STATE_ID,WARRANT_STATE_NAME,WARRANT_STATE_DESC) values ('1','Pendiente','Mandamientos Judiciales con alguna petición en estado Enviado al Administrador o Visto por el Administrador');
+Insert into WARRANT_STATES (WARRANT_STATE_ID,WARRANT_STATE_NAME,WARRANT_STATE_DESC) values ('2','Pte. Por Rechazo','Mandamientos Judiciales con alguna petición en estado Rechazada');
+Insert into WARRANT_STATES (WARRANT_STATE_ID,WARRANT_STATE_NAME,WARRANT_STATE_DESC) values ('3','Tramitado','Mandamientos Judiciales con todas sus peticiones en estado Confirmado o Enviado a la Operadora');

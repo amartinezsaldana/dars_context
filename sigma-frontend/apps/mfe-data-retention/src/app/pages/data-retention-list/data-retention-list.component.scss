@@ -1,0 +1,73 @@
+.dummy-cell {
+  padding: 0 !important;
+}
+.resize-trigger {
+  width: 1px;
+  height: 30px;
+  margin: 12px 5px;
+  background: #e8e8e8;
+}
+.nz-resizable-preview {
+  border-width: 0;
+  border-right-width: 1px;
+}
+.pointer-events-none {
+  pointer-events: none;
+}
+
+:host ::ng-deep th[mwlResizable] {
+  position: relative;
+  overflow: visible;
+}
+
+:host ::ng-deep th[mwlResizable]::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 6px;
+  cursor: col-resize;
+}
+
+.resize-handle {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 5px;
+  cursor: col-resize;
+  user-select: none;
+}
+
+
+.cdk-drag-preview {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.cdk-drag-placeholder {
+  opacity: 0;
+}
+
+.sg-column-selector {
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.sg-select {
+  width: 200px;
+}
+
+.sg-header-content {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resizable-table{
+  margin: 0 24px;
+}

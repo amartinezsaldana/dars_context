@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="RESPONSE_API_PROCESS_STATE" directorySegmentName="seg_0" id="09B99F5B-3ADB-A66E-9059-F7563434973D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:48:59 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>F81E2B1E-3C7D-2D37-326D-FDA117645369</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="RSP_API_PROCESS_STATE_ID" id="13CD1E14-037F-2B36-B6EE-9FEFBDDE0301">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RSP_API_PROCESS_STATE_SHOW" id="69A54CEB-D276-A9B4-FFCF-BBBB8AA565A0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RSP_API_PROCESS_STATE_DESC" id="D98C9EED-0254-41C6-C7E4-67DCFECB04B8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="RESPONSE_API_PROCESS_STATE_PK" id="570ECFED-519A-F7F6-5F5E-0F3335A5517E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:08 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="RESPONSE_API_PROCESS_STATE_PK" id="E2101842-2DFC-96EB-E94D-DC7739785D46">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:12 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<existingIndex>570ECFED-519A-F7F6-5F5E-0F3335A5517E</existingIndex>
+<indexSegment>49822510-6727-8A48-EC3C-627BCBF4CA3A</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

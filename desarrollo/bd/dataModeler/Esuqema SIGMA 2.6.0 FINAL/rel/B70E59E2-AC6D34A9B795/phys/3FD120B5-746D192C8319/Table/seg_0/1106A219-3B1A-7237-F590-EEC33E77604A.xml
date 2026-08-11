@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC013_IN_FIELD_PAYMENTS" directorySegmentName="seg_0" id="1106A219-3B1A-7237-F590-EEC33E77604A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:35 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g" name="PL13" id="E485296A-5493-398B-A692-763EF8E0F93F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<columnIDs>E47A9BA4-0DD5-A0E1-AE28-5DED4150742B</columnIDs>
+<partitionType>REFERENCE</partitionType>
+<intervalExpression>YES</intervalExpression>
+<refConstraint>C7289C8D-97E7-0152-56C7-72E4FD01CCE5</refConstraint>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>6FDF8B26-616E-A3A8-3BC8-140A2154CEED</segment>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC013_PAYMENT_DATE" id="846F32CC-4380-085C-3F0E-3588FA465CE6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC013_LC019_ID" id="E47A9BA4-0DD5-A0E1-AE28-5DED4150742B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC013_PAYMENT_METHOD_NUM" id="F1F78D29-F420-2A40-878F-F5E80F1A8BD0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC013_PAYMENT_AMOUNT" id="FD0E967F-EA83-812B-A3B9-C8B26E75FA3B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC013" id="17FEAAF7-54CB-0C3E-F1A1-8E87A6FFE8A1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:55 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC013_LC019" id="C7289C8D-97E7-0152-56C7-72E4FD01CCE5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P21315" id="134A1A0E-43A3-48A6-1B5E-D44CA37DA81F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>1</position>
+<segment>6FDF8B26-616E-A3A8-3BC8-140A2154CEED</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC013" id="70B64251-589A-E655-A1E2-4E9AFCF4AEC0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:36 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>17FEAAF7-54CB-0C3E-F1A1-8E87A6FFE8A1</existingIndex>
+<indexSegment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

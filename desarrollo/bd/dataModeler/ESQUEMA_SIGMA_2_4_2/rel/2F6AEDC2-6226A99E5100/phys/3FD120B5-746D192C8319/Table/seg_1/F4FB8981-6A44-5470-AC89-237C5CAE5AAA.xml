@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="RECEPTION_MC_SOURCES" directorySegmentName="seg_1" id="F4FB8981-6A44-5470-AC89-237C5CAE5AAA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:13 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="INT_DEST_SYSTEM_ID" id="00569646-CC83-75A3-BC2B-FE3A87701A6C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:29 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INT_DEST_SYSTEM_PATH_CD" id="328C978A-618D-39C9-7D66-9B0C7A163DF0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:29 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RECEPTION_MC_SOURCE_ID" id="49FEC3C5-F17B-24C5-828C-28E99F7AC092">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:29 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INT_DEST_SYSTEM_PATH_ILC" id="EBE64CB7-8E10-E587-1068-3293E30A1F2D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:29 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="RECEPTION_MC_SOURCES_PK" id="0FEB079B-A588-9D0A-4C19-B71D894D723D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:35 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="RECEPTION_MC_SOURCES_PK" id="2C59DC6A-B3AC-94CA-2820-3DBDBEBC169E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:48 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>0FEB079B-A588-9D0A-4C19-B71D894D723D</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

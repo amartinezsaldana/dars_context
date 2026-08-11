@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="48D4408B-7B89-BB32-ADF7-60CA626498E4" name="CO003_MODULES">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>CO003_MODULES</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:33 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CO003_ID" id="D755165A-B717-B069-A435-137B27982E79">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>CO003_MODULES</sourceObjSchema>
+<sourceObjName>CO003_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CO003_CO002_ID" id="7877206E-0C1A-B89D-658A-C0E1F59BBF7D">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>CO003_MODULES</sourceObjSchema>
+<sourceObjName>CO003_CO002_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="58FA5AA6-F98E-F52D-AE89-356F61BF6B21" referredColumn="DDF86E92-4168-AEF2-8520-27ECFA1891A3"/>
+</associations>
+</Column>
+<Column name="CO003_NAME" id="CFDA498C-AEDE-85D8-5BB4-10FBF441E806">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>CO003_MODULES</sourceObjSchema>
+<sourceObjName>CO003_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B897B673-268D-02C6-CD35-650BE43FF0F3" name="PK_CO003">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_CO003</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:33 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D755165A-B717-B069-A435-137B27982E79"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2FF2B820-1BC4-36D4-D5E9-183024DD7498" name="PK_CO003">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_CO003</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:08 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D755165A-B717-B069-A435-137B27982E79"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B7933D8F-6413-AB2E-B203-0E2711CE82B4" name="FK_CO003_CO002">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7877206E-0C1A-B89D-658A-C0E1F59BBF7D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

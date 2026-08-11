@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="HI1_INPUT_FIELD_TELEPHONY" directorySegmentName="seg_0" id="BA0F4562-E043-1779-63DA-BA04DEB07597">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:11 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="COUNTRY_ID" id="2DB07236-8009-D9E3-69DE-95A39D3327A0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_TELEPHONY_VALUE" id="333233F0-1483-E826-7E0B-5E2C0CF8B2EE">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="HI1_INPUT_FIELD_TELEPHONY_ID" id="90B7D1E9-E681-5B05-6A81-73F008BB1C78">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INTERCEPTION_CRITERIA_ID" id="E61EC068-76AE-133F-06EE-268B8ABE4108">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="HI1_INPUT_FIELD_TELEPHONY_PK" id="EDB76604-F10F-E0B6-D0E4-05D46B1108BD">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:34 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="HI1_INPUT_FIELD_TELEPHONY_PK" id="BD2E9E63-D370-1009-01D0-216E00BAD185">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:43 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>EDB76604-F10F-E0B6-D0E4-05D46B1108BD</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="69F2DEE8-201F-09A3-B498-A07641CC30EA" name="LC005_REQ_ATTACHMENTS">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>LC005_REQ_ATTACHMENTS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:35 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC005_ID" id="0A0C7673-2FA6-2D31-0103-C2B16A00FE92">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>LC005_REQ_ATTACHMENTS</sourceObjSchema>
+<sourceObjName>LC005_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>seq_lc005_id</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC005_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC005_ATT_FILENAME" id="C0C37CA5-F162-D76F-7650-BFA1A9AC556B">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>LC005_REQ_ATTACHMENTS</sourceObjSchema>
+<sourceObjName>LC005_ATT_FILENAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC005_ATT_FILEPATH" id="303F445D-A045-EAFC-5F3D-87462D5A3EEB">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>LC005_REQ_ATTACHMENTS</sourceObjSchema>
+<sourceObjName>LC005_ATT_FILEPATH</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC005_LC003_ID" id="BD84EEDF-AA4E-972D-4CC2-0C29C13F6E4A">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>LC005_REQ_ATTACHMENTS</sourceObjSchema>
+<sourceObjName>LC005_LC003_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0CED1C4D-CD28-FF6D-64C4-37937693FC06" referredColumn="C13D1395-EB84-C24E-53F9-24E7AC1AF90B"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EE3C4641-2E1A-CD1F-C0D5-ADDD44B65A1C" name="PK_LC005">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_LC005</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:36 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0A0C7673-2FA6-2D31-0103-C2B16A00FE92"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="045E7FF0-6BF9-9B16-E3FA-96566DC711F0" name="IDX_LC005">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>IDX_LC005</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:50 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0A0C7673-2FA6-2D31-0103-C2B16A00FE92"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1D431BB4-E624-AA2F-E0C5-A61AA0C3EE48" name="FK_LC005_LC003">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BD84EEDF-AA4E-972D-4CC2-0C29C13F6E4A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

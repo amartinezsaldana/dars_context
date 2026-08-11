@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="ERROR_TYPES" directorySegmentName="seg_0" id="2BDDE366-2B14-8533-C278-16D2286C06B0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:48:58 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>F81E2B1E-3C7D-2D37-326D-FDA117645369</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ERROR_TYPE_ID" id="5EF93043-0449-12EB-8A58-EBBA5AE0FB99">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:03 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ERROR_CODE" id="C2667C99-17DC-BDE3-0617-69046DF759F4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:03 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ERROR_DESC" id="DE17265E-4493-C5A1-198B-CDE79D284F17">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:03 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="ERROR_TYPES_PK" id="E1B7E6B1-411B-90DB-FBE3-8F9C091DEA44">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:08 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="ERROR_TYPES_PK" id="69E3DEBF-1CCE-6EE7-50F5-35BB821AD518">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:12 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<existingIndex>E1B7E6B1-411B-90DB-FBE3-8F9C091DEA44</existingIndex>
+<indexSegment>49822510-6727-8A48-EC3C-627BCBF4CA3A</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

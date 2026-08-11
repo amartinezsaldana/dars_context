@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="TOWNS" directorySegmentName="seg_0" id="08BA62CD-EC17-0B1C-40BE-B1C2338E3DF8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:37 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>AF133DCC-B198-5DDE-E1C4-7FF0712A5910</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="TOWN_CODE_XML" id="08986142-636B-DA04-3EF1-8B3DB225396A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PROVINCE_CODE" id="357E3C58-9518-704F-9B94-FF28E93274A6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_ID" id="416F7ED1-ACBF-FE81-3FB9-F5B41B851192">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="HAS_COURT" id="5CA2BA47-B68A-7608-7C6A-73B4A621CF52">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_CODE" id="74264E13-7CC1-CD8F-0307-92CFDA4C3ADA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_NAME" id="A6CE2F17-40E4-E3F4-6DBF-6ED00DD76668">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_SHOW" id="D52739A7-709D-64D2-3917-7965ED2F1D2C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="TOWN_CODE_UNIQUE" id="3BEBF27B-2C34-8F05-9A99-0F68F3985FE5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:23 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="TOWNS_PK" id="8B697CC4-91E0-7BC1-D871-54E4C1E9AE6C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:23 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="TOWNS_PK" id="73D8CD83-3AE7-A563-A38B-955D51292CA5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:38 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>8B697CC4-91E0-7BC1-D871-54E4C1E9AE6C</existingIndex>
+<indexSegment>6765E7A6-6498-A534-266D-A7CA433DD229</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="TOWN_CODE_UNIQUE" id="084537B4-4E99-244E-EF53-F62B9C2FC0A8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:38 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>3BEBF27B-2C34-8F05-9A99-0F68F3985FE5</existingIndex>
+<indexSegment>6765E7A6-6498-A534-266D-A7CA433DD229</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev12c>

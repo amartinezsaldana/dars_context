@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="FC2D00A1-F6D1-5C39-612E-3B334ABDB79F" name="REQUEST_STATUS">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>B01D9D7E-CF16-9437-C6EC-CDB823BE9042</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="REQUEST_STATUS_ID" id="35412D66-9B3E-7E22-6425-DF7B342E6F16">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>47CD453F-0389-3F40-11DE-004DCC460D2B</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REQUEST_STATUS_NAME" id="3AEFD131-59A0-E6B7-A929-308AF7DFCCA3">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>AEEAF4B6-EF7D-3CAB-8A15-AF832C6A8A93</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C34BF41D-CB97-56DA-302D-4D38F37DE8B0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REQUEST_STATUS_SHOW" id="9EC550D0-FE2E-CBB0-80D3-1B7D741ACBE1">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>4FEE1F0E-A634-66E7-1460-786E3CA113DD</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>7E3A2846-6328-CD52-3BA7-FE8C341C2AE3</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B2DFD601-0ADB-C36A-E708-8F5B45FA3EF9" name="REQUEST_STATUS_PK">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>09852E84-77B5-28E4-B798-F96E61C497A4</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="35412D66-9B3E-7E22-6425-DF7B342E6F16"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A315B5DD-3E0D-45DC-BC9A-DAFCFE4506AE" name="REQUEST_STATUS_PK">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>3DEA6C43-9B09-786E-360F-B97E51E904C2</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="35412D66-9B3E-7E22-6425-DF7B342E6F16"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

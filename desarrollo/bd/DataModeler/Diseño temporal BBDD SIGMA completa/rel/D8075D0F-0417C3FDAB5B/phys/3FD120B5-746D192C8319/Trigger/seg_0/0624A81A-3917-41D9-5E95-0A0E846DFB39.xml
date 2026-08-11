@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="INPUT_FIELDS_TRG_AI" directorySegmentName="seg_0" id="0624A81A-3917-41D9-5E95-0A0E846DFB39">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.IN_FIELD_TYPE_ID is null or :NEW.IN_FIELD_TYPE_ID = &apos;0&apos;) then &lt;br&gt;    :new.IN_FIELD_TYPE_ID := INPUT_FIELDS_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>2A96008E-CC5E-85A7-7D9C-264D7D94014D</table>
+</TriggerOraclev10g>

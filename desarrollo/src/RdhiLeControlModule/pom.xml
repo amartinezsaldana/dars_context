@@ -1,0 +1,62 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  	<modelVersion>4.0.0</modelVersion>
+  	
+  <groupId>es.dars.sigma</groupId>
+  <artifactId>RdhiLeControlModule</artifactId>
+  <packaging>war</packaging>
+  <name>RdhiLeControlModule</name>
+  <description>RdhiLeControlModule</description>
+  
+  <parent>
+  	<version>2.10.0-SNAPSHOT</version>
+  	<groupId>es.dars</groupId>
+  	<artifactId>sigma-war</artifactId>
+  </parent>
+  
+  <dependencies>
+  	<!-- servlet-api.jar -->
+	<dependency>
+		<groupId>javax.servlet</groupId>
+		<artifactId>javax.servlet-api</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<!-- jstl-1.2.jar -->
+	<dependency>
+		<groupId>javax.servlet</groupId>
+		<artifactId>jstl</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	
+	<!-- Dependencias de proyectos SIGMA -->
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>ADManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiBeanControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiDaoControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiFileTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiManagerControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>UserManagerLayer</artifactId>
+	</dependency>
+  </dependencies>
+</project>

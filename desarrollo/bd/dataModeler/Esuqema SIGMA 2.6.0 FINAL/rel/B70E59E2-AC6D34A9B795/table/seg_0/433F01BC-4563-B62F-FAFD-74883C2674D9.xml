@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="433F01BC-4563-B62F-FAFD-74883C2674D9" name="HI1_INTERCEPTION_MODE_TYPES">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>HI1_INTERCEPTION_MODE_TYPES</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:34 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="INTERCEPTION_MODE_ID" id="1B566299-9286-1B97-53F6-14CF5828FB54">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>HI1_INTERCEPTION_MODE_TYPES</sourceObjSchema>
+<sourceObjName>INTERCEPTION_MODE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>*</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,*,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="INTERCEPTION_MODE_DESC" id="203FC2DC-BCB2-1D24-0E62-1D7D7B5F30EE">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>HI1_INTERCEPTION_MODE_TYPES</sourceObjSchema>
+<sourceObjName>INTERCEPTION_MODE_DESC</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D6DB8293-638C-2C5D-147C-A02CB544C4A9" name="HI1_INTERCEPTION_MODE_TYPES_PK">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>HI1_INTERCEPTION_MODE_TYPES_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:34 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1B566299-9286-1B97-53F6-14CF5828FB54"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2DEE1FBE-053D-83C1-FA73-8F1C37A5F27E" name="HI1_INTERCEPTION_MODE_TYPES_PK">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>HI1_INTERCEPTION_MODE_TYPES_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:32 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1B566299-9286-1B97-53F6-14CF5828FB54"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

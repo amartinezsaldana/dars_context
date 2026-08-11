@@ -1,0 +1,135 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="7F713017-FEF1-E0B3-FB1C-0A04E947C193" name="USER_REQ_PERMISSIONS">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>USER_REQ_PERMISSIONS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:14 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="USER_REQ_PERM_ID" id="BE05E7AB-635A-24A4-F7C9-9077F92B9404">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>USER_REQ_PERMISSIONS</sourceObjSchema>
+<sourceObjName>USER_REQ_PERM_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:31 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USER_NAME" id="AAD56BD1-1E0B-1687-1D34-26BBE6BE4891">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>USER_REQ_PERMISSIONS</sourceObjSchema>
+<sourceObjName>USER_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:31 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HI_REQUEST_ID" id="B5518D59-65DF-CEA0-4E96-D53AE0D8C153">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>USER_REQ_PERMISSIONS</sourceObjSchema>
+<sourceObjName>HI_REQUEST_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:31 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MODULE_REQ_ID" id="FA90E215-F51C-24B0-539E-828933BE3085">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>USER_REQ_PERMISSIONS</sourceObjSchema>
+<sourceObjName>MODULE_REQ_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:31 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VISIBILITY" id="1029A49C-07AA-A2FF-010A-3BACFCD2506B">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>USER_REQ_PERMISSIONS</sourceObjSchema>
+<sourceObjName>VISIBILITY</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:31 UTC</createdTime>
+<commentInRDBMS>Codigo para indicar si la peticion de la tabla puede o no ser vista por un usuario en concreto.</commentInRDBMS>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0D90A515-FC3E-667A-7165-F86BC0D57335" name="USER_REQ_PERMISSIONS_PK">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>USER_REQ_PERMISSIONS_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:50 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BE05E7AB-635A-24A4-F7C9-9077F92B9404"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B39599B3-12DC-AA45-3D84-455F33581AD9" name="USER_REQ_PERM_IDX">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>USER_REQ_PERM_IDX</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:36 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B5518D59-65DF-CEA0-4E96-D53AE0D8C153"/>
+<colUsage columnID="FA90E215-F51C-24B0-539E-828933BE3085"/>
+<colUsage columnID="AAD56BD1-1E0B-1687-1D34-26BBE6BE4891"/>
+<colUsage columnID="1029A49C-07AA-A2FF-010A-3BACFCD2506B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A7A4BE09-44F2-A125-39F0-559BC2F4B9E7" name="USER_REQ_PERMISSIONS_INDEX">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>USER_REQ_PERMISSIONS_INDEX</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:36 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexExpression>&apos;HI_REQUEST_ID&apos;</indexExpression>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="E53BF874-1BC9-4E88-17EF-5A700BDF884B" name="USER_REQ_PERMISSIONS_PK">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>USER_REQ_PERMISSIONS_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:36 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BE05E7AB-635A-24A4-F7C9-9077F92B9404"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

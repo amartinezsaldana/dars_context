@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="AUDIT_REGISTER" directorySegmentName="seg_1" id="E1D4DC7E-7143-A42F-661F-32E062A44D12">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:33 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>6FDF8B26-616E-A3A8-3BC8-140A2154CEED</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="CANCEL_REQUEST_ID" id="1B278466-2D26-CB47-16F6-F963EB3BA19D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ACTION_ID" id="28B16781-DA40-B6F4-9124-580E3A234CA6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AUDIT_DESC" id="67888C96-5715-6209-C363-C52FE8EB0EFB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AUDIT_DATE_TIME" id="699A7BD7-3162-3832-BE8D-1707CED5D906">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="GET_STATUS_REQUEST_ID" id="98E1CC66-0D82-0AC7-5F57-AE6F21E73EBB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SILC_USER_ID" id="9F1F9175-56A5-ABF6-6F31-963A735F13F3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AUDIT_ID" id="E6157AD4-B93C-89BA-9828-B8CBCF3BB2F0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SENT_REQUEST_ID" id="F0BBD454-C334-B3BB-55D3-EDCAEBD861D3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="WARRANT_PROCEDURE_NUMBER" id="FE92682B-E822-EE24-9EF1-86F9F92B0B3E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="TABLE1_PK" id="7BCDD130-3A91-425E-CA14-114C9B212505">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:01 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="TABLE1_PK" id="09A067A2-61CA-C356-BD5A-5172DB1140A5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:33 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>7BCDD130-3A91-425E-CA14-114C9B212505</existingIndex>
+<indexSegment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

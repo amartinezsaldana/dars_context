@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="92AD4442-1C81-CAF9-0425-C9E7A0B58341" name="INPUT_FIELD_TELEPHONY">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_TELEPHONY</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:03 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="INPUT_FIELD_TELEPHONY_ID" id="91CC9565-A071-D674-51A5-6B525EA14608">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>INPUT_FIELD_TELEPHONY</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_TELEPHONY_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="INPUT_FIELD_TYPE_ID" id="183B0417-8636-1E4F-EFD8-2E7692FE0400">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>INPUT_FIELD_TELEPHONY</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COUNTRY_ID" id="F9927648-AF6C-F9C3-F90C-1270C42AFC1C">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>INPUT_FIELD_TELEPHONY</sourceObjSchema>
+<sourceObjName>COUNTRY_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="INPUT_FIELD_NUMBER" id="EA56DE0E-FE5D-50B6-5543-C3FEA520F6C3">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>INPUT_FIELD_TELEPHONY</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_NUMBER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B97E5B09-DEB9-04F2-307A-37BB0B0F7D51" name="INPUT_FIELD_TELEPHONY_PK">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_TELEPHONY_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:15 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="91CC9565-A071-D674-51A5-6B525EA14608"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A1B468F7-25D8-30A7-03A4-C4570B4E8E49" name="INPUT_FIELD_TELEPHONY_PK">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_TELEPHONY_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="91CC9565-A071-D674-51A5-6B525EA14608"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

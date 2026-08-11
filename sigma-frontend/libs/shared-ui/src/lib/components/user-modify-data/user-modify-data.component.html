@@ -1,0 +1,31 @@
+<form [formGroup]="resetForm" (ngSubmit)="onSubmit()" nz-form nzLayout="vertical">
+  <!-- Nombre de usuario -->
+  <nz-form-item>
+    <nz-form-label [nzFor]="'username'" nzRequired>Nombre de usuario</nz-form-label>
+    <nz-form-control [nzErrorTip]="'El nombre de usuario es obligatorio'">
+      <input nz-input id="username" formControlName="username" readonly placeholder="Introduce tu usuario" />
+    </nz-form-control>
+  </nz-form-item>
+
+  <!-- Phone number -->
+  <nz-form-item>
+    <nz-form-label [nzFor]="'`phoneNumber'" nzRequired>Teléfono</nz-form-label>
+    <nz-form-control [nzErrorTip]="'Número no válido. La longitud debe ser de entre 5 y 15 números, y no contener letras'">
+      <input nz-input id="phoneNumber" type="number" formControlName="phoneNumber"  placeholder="Introduce tu número de teléfono" maxlength="15"/>
+    </nz-form-control>
+  </nz-form-item>
+
+  <!-- email -->
+  <nz-form-item>
+    <nz-form-label [nzFor]="'email'" nzRequired>Email</nz-form-label>
+    <nz-form-control [nzErrorTip]="'Dirección de correo electrónico no válida. Debe tener el formato usuario@dominio.com'">
+      <input nz-input id="email" formControlName="email" placeholder="Introduce tu email" />
+    </nz-form-control>
+  </nz-form-item>
+
+  <!-- Botón guardar -->
+  <div class="text-right mt-4">
+    <button nz-button nzType="primary" [disabled]="resetForm.invalid">Guardar</button>
+  </div>
+</form>
+

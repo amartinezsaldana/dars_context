@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="INPUT_FIELD_COORDINATES_TRG_AI" directorySegmentName="seg_0" id="C82E5A80-0128-5DCB-3589-1ED777C0C293">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_COORDINATES_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:53 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.INPUT_FIELD_COORD_ID is null or :NEW.INPUT_FIELD_COORD_ID = &apos;0&apos;) then &lt;br/&gt;    :new.INPUT_FIELD_COORD_ID := INPUT_FIELDS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<table>9983EB2A-0F44-ABF0-295E-7FF50EF4E246</table>
+</TriggerOraclev10g>

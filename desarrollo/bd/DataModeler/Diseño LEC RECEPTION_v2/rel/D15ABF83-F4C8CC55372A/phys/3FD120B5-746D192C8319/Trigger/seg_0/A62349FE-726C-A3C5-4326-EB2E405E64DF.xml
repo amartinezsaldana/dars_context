@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TIPO_21_TRAFICO_OUT_EMAIL_AI" directorySegmentName="seg_0" id="A62349FE-726C-A3C5-4326-EB2E405E64DF">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>TIPO_21_TRAFICO_OUT_EMAIL_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:15 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  if (:NEW.TIPO_21_ID is null or :NEW.TIPO_21_ID = &apos;0&apos;) then     :new.TIPO_21_ID := TIPO_21_TRAFICO_OUT_EMAIL_SEQ.nextval;  end if;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<table>25098743-851C-2877-D81B-3571B13E4079</table>
+</TriggerOraclev10g>

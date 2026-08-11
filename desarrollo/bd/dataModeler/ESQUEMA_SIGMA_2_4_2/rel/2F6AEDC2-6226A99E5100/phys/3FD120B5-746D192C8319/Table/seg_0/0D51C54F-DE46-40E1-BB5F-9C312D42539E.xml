@@ -1,0 +1,68 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="DATA_HEADERS" directorySegmentName="seg_0" id="0D51C54F-DE46-40E1-BB5F-9C312D42539E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:10 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="COUNTRY_ID" id="14474C71-8966-E11D-F117-59C48A96CDB9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DATA_HEADER_ID" id="65F39FD8-595A-26B2-6EB2-19F9EBFDCC66">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TIMESTAMP" id="78C5D2F3-F54F-A6F4-574E-77CB5F1CCD83">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CSP_ID" id="8345BC09-A1DE-0C50-5723-B225CA26C956">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="WARRANT_ID" id="D5AC152E-80BB-D6BE-2691-2E2CE9D371A3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="REQUEST_NUMBER" id="F3E01A34-0C4B-BE98-351E-28C21E322002">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="DATA_HEADERS_PK" id="AA4AE642-BDBA-657C-F276-DBF684CBB31E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:33 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="DATA_HEADERS_PK" id="29B5C6A0-3A0C-AEBF-C095-356B8ADA11B4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:41 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>AA4AE642-BDBA-657C-F276-DBF684CBB31E</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

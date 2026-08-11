@@ -1,0 +1,54 @@
+.sg-login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background-color: #fff;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.sg-login-form {
+  min-width: 500px;
+  background: white;
+  padding: 32px;
+  display: flex;gap: 2rem;
+}
+.sg-login-form__item{
+  width: 100%;
+}
+
+.sg-login-form__content {
+  width: 100%; 
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sg-login-title {
+  font-weight: bold;
+  font-size: 24px;
+  margin: 1rem 0;
+}
+
+.sg-login-logo {
+  font-size: 72px; 
+  color: #e0e0e0; 
+  padding: 32px;
+  border-right: 4px double #eee;
+}
+
+.sg-login-form__forgot {
+  margin-bottom: 1rem;
+  text-align: right;
+}
+
+.sg-main-wrapper {
+    height: 100%;
+    overflow: scroll;
+    background-color: #fff;
+}
+
+.sg-login-layout {
+  height: 100vh;
+}

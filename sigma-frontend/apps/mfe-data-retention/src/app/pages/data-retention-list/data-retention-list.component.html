@@ -1,0 +1,241 @@
+<ui-table-page [title]="title">
+  <div header>
+      <!-- <nz-page-header [nzGhost]="false">
+        <nz-page-header-title>Conservación de datos</nz-page-header-title>
+      
+        <nz-page-header-extra>
+        </nz-page-header-extra>
+        
+        <nz-page-header-content>
+            <div class="sg-header-content">
+              <nz-select 
+    
+                class="sg-select"
+                nzPlaceHolder="Seleccione tipo de solicitud" 
+                nzShowSearch 
+                nzAllowClear
+                [(ngModel)]="selectedStatus"
+                (ngModelChange)="onStatusChange($event)">
+                  <nz-option *ngFor="let state of status" [nzValue]="state.value" [nzLabel]="state.label"></nz-option>
+              </nz-select>
+
+              <nz-space>    
+                <button *nzSpaceItem (click)="createDataRetentionForm()" nz-button nzType="primary">Nueva solicitud</button>
+
+                <button *nzSpaceItem nz-button nz-dropdown [nzDropdownMenu]="columnSelector" nzPlacement="bottomLeft">
+                  <i nz-icon nzType="table"></i>
+                </button>
+
+                <nz-dropdown-menu #columnSelector>
+                  <ul nz-menu class="sg-column-selector">
+                    <ng-container *ngFor="let col of columns" >
+                      <li nz-menu-item *ngIf="col.isSelectable">
+                        <label nz-checkbox [(ngModel)]="col.visible"  class="compact-checkbox">{{ col.name }}</label>
+                      </li>
+                    </ng-container>
+                  </ul>
+                </nz-dropdown-menu>
+              </nz-space>
+          </div>
+        </nz-page-header-content>
+      </nz-page-header>  -->
+      <lib-page-header></lib-page-header>
+  </div>
+
+
+  <div table-content class="resizable-table">
+    <!-- TODO pasar a nuevo componente -->
+
+    <nz-table
+      #dataRetetionTable
+      [nzData]="dataSet"
+      [nzBordered]="true"
+      [nzPageSize]="30"
+      [nzTableLayout]="'fixed'"  
+      nzSize="small"
+      [nzScroll]="{ x: '2000px', y: 'calc(100vh - 300px)' }"
+      [nzLoading]="!dataSet ? true : false"
+    >
+      <thead
+     >
+        <tr>
+          <ng-container *ngFor="let column of columns" >
+            <th
+              id="th-{{column.key}}"
+              *ngIf="column.visible"
+              nzWidth="column.width" 
+              [ngStyle]="{'min-width': '200px'}"
+              appColumnResize
+              [minWidth]="70"
+              [sticky]="!!column.nzAlign"
+              [nzRight] = "column.nzAlign === 'right'"
+              [nzLeft] = "column.nzAlign === 'left'"
+              [nzSortOrder]="column.sortOrder"
+              [nzSortFn]="column.sortFn"
+              [nzSortDirections]="column.sortDirections"
+              nzEllipsis
+            >
+                {{ column.name }}
+            </th>
+          </ng-container>
+          <th [nzWidth]="'140px'" nzAlign="center" nzRight><span>Acciones</span></th>
+        </tr>
+      </thead>
+
+      <tbody>
+         <tr *ngFor="let row of dataRetetionTable.data">
+            <ng-container *ngFor="let column of columns">
+              <td *ngIf="column.visible" nzEllipsis>
+                <!-- Fechas -->
+                <ng-container *ngIf="column.isDate; else notDate">
+                  {{ row[column.key] | customDate:'short' }}
+                </ng-container>
+
+              <ng-template #notDate>
+                <!-- Columnas de estado -->
+                <ng-container *ngIf="column.isState; else normalText">
+                     <fa-icon 
+                        class="sg-state"
+                        *ngIf="!column.tooltipKey; else withTooltip"
+                        [icon]="getStateIcon(column.key, row[column.key])"
+                        [ngClass]="getStateClass(column.key, row[column.key])">
+                      </fa-icon>
+
+                  <ng-template #withTooltip>
+                    <fa-icon 
+                        class="sg-state"
+                        [icon]="getStateIcon(column.key, row[column.key])"
+                        [ngClass]="getStateClass(column.key, row[column.key])"
+                        nz-tooltip 
+                        [nzTooltipTitle]="row[column.tooltipKey!]">
+                      </fa-icon>
+                  </ng-template>
+                </ng-container>
+
+                <ng-template #normalText>
+                  <span *ngIf="!column.tooltipKey; else textWithTooltip">
+                    {{ row[column.key] }}
+                  </span>
+                  <ng-template #textWithTooltip>
+                    <span nz-tooltip [nzTooltipTitle]="row[column.tooltipKey!]">
+                      {{ row[column.key] }}
+                    </span>
+                  </ng-template>
+                </ng-template>
+              </ng-template>
+              </td>
+            </ng-container>
+            <td nzRight nzAlign="center" >
+              <nz-space>
+                <ng-container *ngIf="row.RDHI_STATE === 4; else editMode">
+                  <button *nzSpaceItem nz-button nzSize="small" (click)="editDataRetentionDetail(row)">
+                    <i nz-icon nzType="edit"></i>
+                  </button>
+                </ng-container>
+                <ng-template #editMode>
+                  <button *nzSpaceItem nz-button nzSize="small" (click)="openDataRetentionDetail(row)">
+                    <i nz-icon nzType="eye"></i>
+                  </button>
+                </ng-template>
+                <button *nzSpaceItem nz-button nzSize="small" (click)="openPetitionHistoric(row)">
+                  <i nz-icon nzType="history"></i>
+                </button>
+                <ng-container *ngIf="row.RDHI_STATE === 7">
+                  <button 
+                    *nzSpaceItem 
+                    nz-button 
+                    nzSize="small" 
+                    (click)="onDownload(row)">
+                    <i nz-icon nzType="download"></i>
+                  </button>
+                </ng-container>
+
+                <ng-container *ngIf="[3,4,5,6].includes(row.RDHI_STATE)">
+                  <button *nzSpaceItem nz-button nzSize="small" >
+                    <i nz-icon nzType="delete"></i>
+                  </button>
+                </ng-container>
+
+                <ng-container *ngIf="[1,2].includes(row.RDHI_STATE)">
+                <a nz-dropdown *nzSpaceItem nzTrigger="click" [nzDropdownMenu]="actionsMenu">
+                  <button nz-button nzSize="small">
+                    <i nz-icon nzType="more"></i>
+                  </button>
+                </a>
+                <nz-dropdown-menu #actionsMenu>
+                  <ul nz-menu>
+
+                    <li nz-menu-item (click)="onArchive(row)">
+                      <i nz-icon nzType="inbox"></i> Archivar
+                    </li>
+                    <li nz-menu-item (click)="onDuplicate(row)">
+                      <i nz-icon nzType="copy"></i> Duplicar
+                    </li>
+                    <li nz-menu-item (click)="onShare(row)">
+                      <i nz-icon nzType="share-alt"></i> Compartir
+                    </li>
+                  </ul>
+                </nz-dropdown-menu>
+              </ng-container>
+              </nz-space>
+            </td>
+        </tr>
+      </tbody>
+    </nz-table>
+
+
+  </div>
+  <div footer></div>
+</ui-table-page>
+
+         <!-- <td>{{ row.IS_DELETED }}</td>
+
+          <td>{{ row.WARRANT_PK_ID }}</td>
+          <td>{{ row.DILIG_PREV_ID }}</td>
+
+          <td>{{ row.RD_HEADER_ID }}</td>
+          <td>{{ row.ADDITIONAL_ATTACHMENT_ID }}</td>
+          <td>{{ row.REQUEST_STATUS_ID }}</td>
+          <td>{{ row.SUBGRUPO }}</td>
+          <td>{{ row.ESPECIALIDAD }}</td>
+          <td>{{ row.PRIORITY_ID }}</td>
+          <td>{{ row.WARRANT_ROOT_ID }}</td>
+          <td>{{ row.DATA_HEADER_ID }}</td>
+          <td>{{ row.REQUEST_STATUS_NAME }}</td>
+          <td>{{ row.CSP_HOST_ALIAS }}</td>
+          <td>{{ row.COD_GRUPO }}</td>
+          <td>{{ row.IN_FIELD_TYPE_ID }}</td>
+          <td>{{ row.CSP_ALIAS }}</td>
+          <td>{{ row.REQ_RSP_DATA_TYPE_ID }}</td>
+          <td>{{ row.REJECTION_CAUSE }}</td>
+          <td>{{ row.WARRANT_DOCUMENT_DATE }}</td>
+          <td>{{ row.CATALOGUE_REQUEST_SHOW }}</td>
+          <td>{{ row.MODIFICATION_DATE }}</td>
+          <td>{{ row.ORGANIZACION }}</td>
+          <td>{{ row.SENT_REQUEST_PK_ID }}</td>
+          <td>{{ row.CR_ID }}</td>
+          <td>{{ row.DOWNLOAD_STATUS_ID }}</td>
+          <td>{{ row.GRUPO }}</td>
+          <td>{{ row.COMMENTS }}</td>
+          <td>{{ row.COMMENTS_TO_ADMIN }}</td>
+          <td>{{ row.CSP_SILC_ID }}</td>
+          <td>{{ row.WARRANT_ID_XML }}</td>
+          <td>{{ row.BEFORE_REQUEST_ID }}</td>
+          <td>{{ row.SENT_REQUEST_ID }}</td>
+          <td>{{ row.CSP_ID }}</td>
+          <td>{{ row.DELIVERY_POINT_HIB }}</td>
+          <td>{{ row.DELIVERY_POINT_HIA }}</td>
+          
+          <td>{{ row.REQUEST_STATUS_SHOW }}</td>
+          <td>{{ row.WARRANT_ATTACHMENT_ID }}</td>
+          <td>{{ row.FILENAME }}</td>
+          
+          <td>{{ row.CSP_STANDARD }}</td>
+          <td>{{ row.IN_FIELD_TYPE_VALUE }}</td>
+          <td>{{ row.EQUIPO }}</td>
+          <td>{{ row.EDITING_USER_NAME }}</td>
+          <td>{{ row.PRIORITY_DESC }}</td>
+          <td>{{ row.UNIDAD }}</td>
+          <td>{{ row.INPUT_FIELD_ID }}</td>
+          <td>{{ row.FILEPATH }}</td>
+          <td>{{ row.INCIDENCE_COUNT }}</td> -->  

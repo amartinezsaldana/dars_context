@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="217985EC-4608-9185-2BDA-DD34216BD624" name="PROVINCES">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>AFD765EC-2BC9-E9C5-F445-7BFE4508F305</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PROVINCE_ID" id="ADA4426D-3090-7FD2-5622-1DF99C8C9C55">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>B6BDB5E4-7D27-45F0-4E24-A064DE9CEB8F</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PROVINCE_NAME" id="3E906FB4-AB62-587F-2106-C4718AC17024">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>E35D9CF8-106E-DDE7-5D32-B078B36B944A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>70EF1223-C15F-4AED-4100-BD31F8926FFF</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COUNTRY_ID" id="010695B2-23BF-2A9F-F314-1669C0F286C4">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>7263B48A-86B9-9CAF-35B1-BD449FC736A5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PROVINCE_CODE" id="6DF09AD6-79B8-25BC-4437-35BF7FEF3053">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>D0D3F541-75AF-8D45-18CD-4B5088317ECF</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>70EF1223-C15F-4AED-4100-BD31F8926FFF</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="534FCE5E-5A8F-5EFD-F0AD-C5BD73CE4887" name="PROVINCES_PK">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>6DA75D05-D942-E354-3B51-11701331F8BC</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ADA4426D-3090-7FD2-5622-1DF99C8C9C55"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5DE8B333-B69F-C99F-BBBC-5EED20CCA022" name="PROVINCE_CODE_UNIQUE">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>E67D7CE8-2381-77D0-0D3A-18268E4B204A</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6DF09AD6-79B8-25BC-4437-35BF7FEF3053"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="422B9CD3-7D69-7826-F90D-04EC70B57711" name="PROVINCES_PK">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>68FCE0BF-4DBB-1ED0-2856-96B77B9E7044</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ADA4426D-3090-7FD2-5622-1DF99C8C9C55"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="67FEABC7-D367-31AC-7196-2B5896E3A770" name="PROVINCE_CODE_UNIQUE">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>EF79063C-62EB-0A4B-EC87-6BA399A1EFE8</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6DF09AD6-79B8-25BC-4437-35BF7FEF3053"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

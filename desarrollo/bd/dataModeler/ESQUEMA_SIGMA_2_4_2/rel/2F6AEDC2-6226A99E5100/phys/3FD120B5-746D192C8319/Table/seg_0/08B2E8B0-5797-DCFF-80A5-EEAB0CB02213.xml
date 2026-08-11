@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="FLOW_STATES" directorySegmentName="seg_0" id="08B2E8B0-5797-DCFF-80A5-EEAB0CB02213">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:11 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="FLOW_STATE_DESC" id="28A8AF6C-248B-8C62-7BC8-485FDAB42D92">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FLOW_STATE_ID" id="4D98F8D1-852A-1AA9-A6BE-D65F38303130">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FLOW_STATE_SHOW" id="7377A9EA-8A86-D03F-863C-1875ABBEE54D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="FLOW_STATES_PK" id="B0CE0834-EF52-4CAF-474D-8FD81BFBF05A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:33 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="FLOW_STATES_PK" id="7610070E-6B04-2B1E-53E9-730275CFC916">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:42 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>B0CE0834-EF52-4CAF-474D-8FD81BFBF05A</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

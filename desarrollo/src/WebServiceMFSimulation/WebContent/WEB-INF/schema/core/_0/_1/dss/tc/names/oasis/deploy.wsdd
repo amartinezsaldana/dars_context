@@ -1,0 +1,25 @@
+<!-- Use this file to deploy some handlers/chains and services      -->
+<!-- Two ways to do this:                                           -->
+<!--   java org.apache.axis.client.AdminClient deploy.wsdd          -->
+<!--      after the axis server is running                          -->
+<!-- or                                                             -->
+<!--   java org.apache.axis.utils.Admin client|server deploy.wsdd   -->
+<!--      from the same directory that the Axis engine runs         -->
+
+<deployment
+    xmlns="http://xml.apache.org/axis/wsdd/"
+    xmlns:java="http://xml.apache.org/axis/wsdd/providers/java">
+
+  <!-- Services from DSSSignatureService WSDL service -->
+
+  <service name="DSSAfirmaSign" provider="java:RPC" style="rpc" use="literal">
+      <parameter name="wsdlTargetNamespace" value="urn:oasis:names:tc:dss:1.0:core:schema"/>
+      <parameter name="wsdlServiceElement" value="DSSSignatureService"/>
+      <parameter name="wsdlServicePort" value="DSSAfirmaSign"/>
+      <parameter name="className" value="schema.core._0._1.dss.tc.names.oasis.DSSAfirmaSignSoapBindingSkeleton"/>
+      <parameter name="wsdlPortType" value="DSSSignature"/>
+      <parameter name="typeMappingVersion" value="1.2"/>
+      <parameter name="allowedMethods" value="*"/>
+
+  </service>
+</deployment>

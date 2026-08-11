@@ -1,0 +1,178 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  	<modelVersion>4.0.0</modelVersion>
+  	
+  <groupId>es.dars.sigma</groupId>
+  <artifactId>RdhiManagerControlLayer</artifactId>
+  <name>RdhiManagerControlLayer</name>
+  <description>RdhiManagerControlLayer</description>
+  
+  <parent>
+  	<version>2.10.0-SNAPSHOT</version>
+  	<groupId>es.dars</groupId>
+  	<artifactId>sigma</artifactId>
+  </parent>
+  
+  <dependencies>
+  	<!-- https://mvnrepository.com/artifact/org.apache.axis/axis -->
+	<dependency>
+	    <groupId>org.apache.axis</groupId>
+	    <artifactId>axis</artifactId>
+	</dependency>
+	<!-- commons-codec-1.9.jar -->
+	<dependency>
+		<groupId>commons-codec</groupId>
+		<artifactId>commons-codec</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/commons-discovery/commons-discovery -->
+	<dependency>
+	    <groupId>commons-discovery</groupId>
+	    <artifactId>commons-discovery</artifactId>
+	</dependency>
+	<!-- commons-lang-2.3.jar -->
+	<dependency>
+		<groupId>commons-lang</groupId>
+		<artifactId>commons-lang</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<!-- commons-lang3-3.8.1.jar -->
+	<dependency>
+		<groupId>org.apache.commons</groupId>
+		<artifactId>commons-lang3</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.apache.commons/commons-vfs2 -->
+	<dependency>
+	    <groupId>org.apache.commons</groupId>
+	    <artifactId>commons-vfs2</artifactId>
+	    <scope>compile</scope>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/javax.xml/jaxrpc -->
+	<dependency>
+	    <groupId>javax.xml</groupId>
+	    <artifactId>jaxrpc</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/com.tutego/jrtf -->
+	<dependency>
+	    <groupId>com.tutego</groupId>
+	    <artifactId>jrtf</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.apache.poi/poi -->
+	<dependency>
+	    <groupId>org.apache.poi</groupId>
+	    <artifactId>poi</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml -->
+	<dependency>
+	    <groupId>org.apache.poi</groupId>
+	    <artifactId>poi-ooxml</artifactId>
+	</dependency>
+	<!-- json-lib-2.2-jdk15.jar ????? -->
+	<dependency>
+		<groupId>net.sf.json-lib</groupId>
+		<artifactId>json-lib</artifactId>
+		<classifier>jdk15</classifier>
+		<scope>compile</scope>
+	</dependency>
+	<!-- commons-io-2.4.jar -->
+	<dependency>
+		<groupId>commons-io</groupId>
+		<artifactId>commons-io</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<!-- javax.jms-api.jar -->
+	<dependency>
+		<groupId>javax.jms</groupId>
+		<artifactId>javax.jms-api</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<dependency>
+		<groupId>com.oracle.aq</groupId>
+		<artifactId>aqapi</artifactId>
+	</dependency>
+	<!-- ojdbc8.jar -->
+	<dependency>
+		<groupId>com.oracle.jdbc</groupId>
+		<artifactId>ojdbc8</artifactId>
+	</dependency>
+	<dependency>
+	    <groupId>org.apache.tomcat</groupId>
+	    <artifactId>tomcat-catalina</artifactId>
+	</dependency>	
+	<dependency>
+		<groupId>es.dars.core</groupId>
+		<artifactId>core-db</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>ADManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiBeanControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>AuditManagerLayer</artifactId>
+		<!-- <exclusions>
+			<exclusion>
+				<groupId>es.dars.sigma</groupId>
+				<artifactId>AuditBeanLayer</artifactId>
+			</exclusion>
+			<exclusion>
+				<groupId>es.dars.sigma</groupId>
+				<artifactId>AuditDaoLayer</artifactId>
+			</exclusion>
+		</exclusions>		 -->
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>CoverDocsModule</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>LECManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiDaoControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiDigitalSignatureModule</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiExcelGeneratorWithControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiFileTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiHistoricalFlowState</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiJaxbLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>SFITools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>UserManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>WmsJaxbLayer</artifactId>
+	</dependency>
+  </dependencies>
+</project>

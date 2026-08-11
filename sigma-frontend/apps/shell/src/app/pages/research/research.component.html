@@ -1,0 +1,15 @@
+<nz-layout class="sg-wrapper">
+  <nz-sider 
+    nzWidth="250px" 
+    nzTheme="light" 
+    class="sg-sider"
+  >
+    <ui-sidebar (selectComponent)="onSelectComponent($event)"></ui-sidebar>
+  </nz-sider>
+
+  <nz-layout class="sg-main-content">
+    <nz-content>
+      <router-outlet></router-outlet>
+    </nz-content>
+  </nz-layout>
+</nz-layout>

@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="INFO_FTP_TRG_AI" directorySegmentName="seg_0" id="0186F524-218D-7B90-DA3F-68716599DFA3">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>INFO_FTP_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:53 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.INFO_FTP_ID  is null or :NEW.INFO_FTP_ID  = &apos;0&apos;) then &lt;br/&gt;    :new.INFO_FTP_ID  := INFO_FTP_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<table>34DE845C-DDCC-29E3-6391-6FF244B8C45D</table>
+</TriggerOraclev10g>

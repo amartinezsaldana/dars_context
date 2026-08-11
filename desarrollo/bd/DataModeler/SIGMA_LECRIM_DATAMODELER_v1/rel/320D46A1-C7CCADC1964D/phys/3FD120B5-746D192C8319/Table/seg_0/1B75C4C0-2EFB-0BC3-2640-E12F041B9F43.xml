@@ -1,0 +1,54 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="AD_HIERARCHY_NODES" directorySegmentName="seg_0" id="1B75C4C0-2EFB-0BC3-2640-E12F041B9F43">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:02 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>91CE7055-C773-C4F5-85A3-0B1F7EAE9B7F</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="AD_H_NODE_STR" id="4F46A85D-EED9-721C-0B80-EEC4B4DACF7B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AD_H_NODE_PK_ID" id="6ED56B9D-81E0-AD79-5797-A96CD7D43E7D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="COD_H_NODE_STR" id="7E500455-D841-F3C9-EA5B-777D82CB0AE1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="AD_HIERARCHY_NODE" id="D3A4270D-F213-3CB9-A4A1-45916F992888">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>5557AF24-9021-9843-0387-9214231F902C</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="AD_HIERARCHY_NODE" id="1B567830-017E-D3C2-C27F-72C9EDD4EF93">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:13 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>5557AF24-9021-9843-0387-9214231F902C</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<existingIndex>D3A4270D-F213-3CB9-A4A1-45916F992888</existingIndex>
+<indexSegment>5557AF24-9021-9843-0387-9214231F902C</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

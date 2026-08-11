@@ -1,0 +1,48 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LI001_API_RECEPTION_STATE" directorySegmentName="seg_0" id="4933B2B8-7ACB-F7C7-3B53-C22715E223CF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:13 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LI001_STATE_DESC" id="4B88CA88-1496-FB67-BFED-E728E909C20A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:26 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LI001_ID" id="E337D6A5-2A7C-7857-4E13-60B15D5D737E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:26 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_LI001" id="A9998A64-EBC4-EDA3-D865-34490C745D74">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:35 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LI001" id="0203A6AF-306F-1AF6-AF3E-76E3C59B148C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:47 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>A9998A64-EBC4-EDA3-D865-34490C745D74</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

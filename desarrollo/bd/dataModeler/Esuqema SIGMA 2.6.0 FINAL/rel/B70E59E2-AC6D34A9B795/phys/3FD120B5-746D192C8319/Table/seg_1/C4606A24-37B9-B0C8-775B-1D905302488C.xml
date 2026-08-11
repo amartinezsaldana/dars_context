@@ -1,0 +1,48 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="PREALTA_STATES" directorySegmentName="seg_1" id="C4606A24-37B9-B0C8-775B-1D905302488C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:37 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>6FDF8B26-616E-A3A8-3BC8-140A2154CEED</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="PREALTA_STATE_ID" id="67B45D13-E4E3-3DA6-B1E5-3A9BF2A6875A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PREALTA_STATE_NAME" id="CE6AD907-E2FC-BDA8-5CFF-2FCC1911FB57">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PRE_ALTA_STATES_PK" id="A72C7961-6518-2E2A-99EA-20B4ED069B73">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:13 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PRE_ALTA_STATES_PK" id="DA3A4DAC-69BA-94B4-2AE1-5238B8B692CD">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:37 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>A72C7961-6518-2E2A-99EA-20B4ED069B73</existingIndex>
+<indexSegment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

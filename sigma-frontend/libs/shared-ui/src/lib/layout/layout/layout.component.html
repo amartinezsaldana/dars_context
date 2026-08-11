@@ -1,0 +1,9 @@
+<nz-layout class="sg-layout">
+  <ui-header *ngIf="showHeader" [showSettingsMenu]="false"></ui-header>
+  
+  <main class="sg-main-wrapper">
+    <ng-content></ng-content>
+  </main>
+
+  <ui-footer *ngIf="showFooter" class="sg-footer"></ui-footer>
+</nz-layout>

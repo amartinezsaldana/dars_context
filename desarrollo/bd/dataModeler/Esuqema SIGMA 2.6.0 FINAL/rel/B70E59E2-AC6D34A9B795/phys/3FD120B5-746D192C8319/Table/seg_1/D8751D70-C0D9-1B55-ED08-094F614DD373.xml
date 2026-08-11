@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="INPUT_FIELD_TELEPHONY" directorySegmentName="seg_1" id="D8751D70-C0D9-1B55-ED08-094F614DD373">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:35 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>AF133DCC-B198-5DDE-E1C4-7FF0712A5910</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="INPUT_FIELD_NUMBER" id="203230D1-4129-B973-A62F-CA703E68F6EC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_TELEPHONY_ID" id="58D4774C-0603-F6AA-9CA0-58DF9629703B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_TYPE_ID" id="6712D5F0-F82E-9968-594B-CD42C28CCC4E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COUNTRY_ID" id="A0CAA279-87A5-25A0-EE5B-A55B31758E22">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="INPUT_FIELD_TELEPHONY_PK" id="8C54974E-82D6-25CE-8257-1D99681926D6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="INPUT_FIELD_TELEPHONY_PK" id="498A001C-D681-9E40-8C24-3A5645EB1452">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:35 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>8C54974E-82D6-25CE-8257-1D99681926D6</existingIndex>
+<indexSegment>6765E7A6-6498-A534-266D-A7CA433DD229</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StoredProcedureOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.StoredProcedureOraclev10g" name="UPDATE_USER_GROUP_LIST" directorySegmentName="seg_0" id="5324D3A8-466E-7BCB-F074-DF7177F3D03F">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<source>CREATE OR REPLACE EDITIONABLE PROCEDURE UPDATE_USER_GROUP_LIST (p_user_name IN VARCHAR2, p_group_list IN BLOB) AS PRAGMA AUTONOMOUS_TRANSACTION;&lt;br&gt;  user_exists NUMBER;&lt;br&gt;BEGIN&lt;br&gt;	SELECT case when exists (select CACHE_USER_GROUPS_ID FROM CACHE_USER_GROUPS WHERE CACHE_USER_NAME = p_user_name) then 1 else 0 end into user_exists from dual;&lt;br&gt;&lt;br&gt;	if user_exists = 1 then&lt;br&gt;      UPDATE CACHE_USER_GROUPS SET CACHE_USER_GROUPS = p_group_list WHERE CACHE_USER_NAME = p_user_name;   &lt;br&gt;    else&lt;br&gt;      INSERT INTO CACHE_USER_GROUPS (CACHE_USER_NAME, CACHE_USER_GROUPS) VALUES (p_user_name, p_group_list);&lt;br&gt;    end if;&lt;br&gt;&lt;br&gt;    COMMIT;&lt;br&gt;&lt;br&gt;	EXCEPTION &lt;br&gt;		WHEN OTHERS THEN&lt;br&gt;			ROLLBACK;&lt;br&gt;END;</source>
+</StoredProcedureOraclev10g>

@@ -1,0 +1,34 @@
+package servlets.load;
+
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import exceptions.RdhiManagerException;
+import managers.PreAlta.CspsMgr;
+import utilities.services.AbstractServlet;
+
+
+public class GetCspAliasServlet extends AbstractServlet {
+	private static final long serialVersionUID = 1L;
+       
+    @Override
+	protected void delegateToSon(HttpServletRequest req, HttpServletResponse res)
+			throws Exception {
+		try
+		{
+			infoLog("-- Procedemos a realizar la carga de CSPs de la BBDD de RDHI");
+			
+			CspsMgr cspsMgr = new CspsMgr();
+			String csp_alias = cspsMgr.getCspAliasToPrealta(req);
+
+			returnUTF(res, csp_alias);
+		}
+		catch (RdhiManagerException e)
+		{
+			errorLog("Error en clase "+getServletName()+" al cargar CSPs de la BBDD de RDHI --- "+ e.getMessage(),e);
+		}
+		
+	}
+
+}
+

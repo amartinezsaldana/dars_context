@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="TOWNS" directorySegmentName="seg_0" id="4DC320E2-3E2F-F67E-AE5E-A722BA02A7C5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:48:59 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>F81E2B1E-3C7D-2D37-326D-FDA117645369</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="TOWN_SHOW" id="16DE6ED1-C177-914E-8E10-7E743D9DF8B0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_NAME" id="193BA4E8-C55D-DAD5-134A-291E6F2AAF7F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="HAS_COURT" id="23723416-774B-B246-F408-14A5EAE01BEF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_CODE_XML" id="5D0DCF10-7C48-3E76-4F71-55AAE2B29E3B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_CODE" id="836BA8A1-EE0A-D5C4-5469-DF919D09A118">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_ID" id="9E638873-DA68-8692-8AFA-8C247EB7D136">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PROVINCE_CODE" id="AD5B9DBE-E4D8-42AD-5AD1-70E588246DB3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="TOWN_CODE_UNIQUE" id="96725AA2-B594-B2A7-8DBD-059FF76EE497">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:09 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="TOWNS_PK" id="F8C536D2-A001-CE4B-09B3-F0291620D8E5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:09 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="TOWNS_PK" id="7B1F81F2-95D7-00A3-AE8C-9E8FFE7D7845">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:13 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<existingIndex>F8C536D2-A001-CE4B-09B3-F0291620D8E5</existingIndex>
+<indexSegment>49822510-6727-8A48-EC3C-627BCBF4CA3A</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

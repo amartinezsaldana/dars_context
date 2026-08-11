@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="COURTS" directorySegmentName="seg_0" id="192A5422-0E2E-ED73-1FE7-E5603BD70AF1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:02 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>91CE7055-C773-C4F5-85A3-0B1F7EAE9B7F</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="COURT_TYPE_ID" id="00BE0A97-DC15-8CFE-5A39-D6BA6A73B430">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_CODE" id="2DDDF9E3-662B-E19A-D8E0-5FA203173A49">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FUNCTIONAL_UNIT_CODE" id="46195BB5-EAE8-B748-4A4E-A92201618E17">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_ID" id="479E89CF-C8F3-F4EF-E2BE-EC7B6ED7540D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_NUMBER" id="7BD12992-7A51-FBF6-A496-A561FED70C40">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_SHOW" id="97A1712B-F9E8-DBB5-D7AD-DC8F17016316">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOWN_ID" id="AF8AD617-760A-C9E4-1CFE-8D38CBF8D176">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_DESC" id="D3B829F2-EBF4-FA32-DFBB-2FEBF7A886DE">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PROVINCE_ID" id="F6B3B8D8-E115-5E54-E395-FD3E9B9F1E03">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="COURTS_PK" id="53C2E118-9004-E67E-68CA-7F21A06C2FEF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>5557AF24-9021-9843-0387-9214231F902C</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="COURTS_PK" id="B03B006F-29D5-EF79-61D7-3303274EC6C9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:14 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>5557AF24-9021-9843-0387-9214231F902C</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<existingIndex>53C2E118-9004-E67E-68CA-7F21A06C2FEF</existingIndex>
+<indexSegment>5557AF24-9021-9843-0387-9214231F902C</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

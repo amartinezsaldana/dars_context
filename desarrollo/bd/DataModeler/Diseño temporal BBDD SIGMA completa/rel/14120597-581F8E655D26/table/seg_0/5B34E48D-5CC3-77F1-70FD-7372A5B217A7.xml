@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5B34E48D-5CC3-77F1-70FD-7372A5B217A7" schemaObject="830D2AF1-AC86-BE54-F437-4078D133D00B" name="CO004_MODULE_CSP_CONFIG">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>CO004_MODULE_CSP_CONFIG</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CO004_CO003_ID" id="F6AF0679-C14C-B182-560A-E68CE99C355F">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>CO004_MODULE_CSP_CONFIG</sourceObjSchema>
+<sourceObjName>CO004_CO003_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:56 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CO004_CSP_ID" id="EF4FCFB9-43B6-1240-A49F-30DA706DDC3A">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>CO004_MODULE_CSP_CONFIG</sourceObjSchema>
+<sourceObjName>CO004_CSP_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:56 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CO004_HIDDEN" id="69617943-C454-9EFD-CE2A-9837E56351A9">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>CO004_MODULE_CSP_CONFIG</sourceObjSchema>
+<sourceObjName>CO004_HIDDEN</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:56 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CO004_CSP_HOST_ID" id="20E954CD-EBA0-93D2-6819-B3B1070C220F">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>CO004_MODULE_CSP_CONFIG</sourceObjSchema>
+<sourceObjName>CO004_CSP_HOST_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:56 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5CB4E23B-C943-67F4-8F6C-5FB892F61971" name="PK_CO004">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_CO004</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:11 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6AF0679-C14C-B182-560A-E68CE99C355F"/>
+<colUsage columnID="EF4FCFB9-43B6-1240-A49F-30DA706DDC3A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9834A1A9-535C-E1E3-CE98-E179B7234959" schemaObject="830D2AF1-AC86-BE54-F437-4078D133D00B" name="PK_CO004">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_CO004</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:07 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6AF0679-C14C-B182-560A-E68CE99C355F"/>
+<colUsage columnID="EF4FCFB9-43B6-1240-A49F-30DA706DDC3A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C10EBA4A-19B8-2C76-F530-EBCBB73831D7" name="FK_CO004_CSP_HOST">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:22 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="20E954CD-EBA0-93D2-6819-B3B1070C220F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C9A4E352-EBDB-D722-0D10-59F16A9AA45F" name="FK_CO004_CO003_ID">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 15:00:09 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+</indexes>
+</Table>

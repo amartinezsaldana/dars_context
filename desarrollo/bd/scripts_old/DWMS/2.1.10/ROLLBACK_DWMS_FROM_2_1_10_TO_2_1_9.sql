@@ -1,0 +1,5 @@
+
+delete INFO_PATH where INFO_PATH_ID=51 and PATH_TYPE_ID=51;
+
+/* ACTUALIZAMOS EL VALOR DE LA VERSION DE LA BBDD */
+UPDATE db_version SET db_version = '2.1.9', date_version = (SELECT TO_CHAR(SYSDATE,'DD/MM/YYYY') FROM dual);

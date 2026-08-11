@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="MC_STATUS" directorySegmentName="seg_1" id="F9B098E5-7EEB-9AE2-7F78-F03F4985F170">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:36 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>AF133DCC-B198-5DDE-E1C4-7FF0712A5910</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="MC_STATUS_SHOW" id="30774A8A-4866-0AC0-9C04-2B3DDB1E0717">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MC_STATUS_ID" id="34BB8580-9978-18D5-D0C0-98FCA2032C86">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MC_STATUS_DESC" id="727A8354-C899-1E3D-A43D-B69A67F8D9D7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MC_STATUS_VALUE" id="D9B3725D-E3E0-13A5-04FE-98B8B03367F6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:46 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="MC_STATES_PK" id="CD8DE4B3-1EEC-2B9E-9E44-3E54A417902A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:07 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="MC_STATES_PK" id="7B3BF282-2D05-20AA-FD11-B97679F336C8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:37 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>CD8DE4B3-1EEC-2B9E-9E44-3E54A417902A</existingIndex>
+<indexSegment>6765E7A6-6498-A534-266D-A7CA433DD229</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

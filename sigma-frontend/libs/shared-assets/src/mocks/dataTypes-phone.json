@@ -1,0 +1,138 @@
+{
+	"registros": [
+		{
+			"IN_FIELD_TYPE_PREALTA": "NIE",
+			"IN_FIELD_TYPE_VALUE": "NIE",
+			"IN_FIELD_TYPE_SHOW": "NIE",
+			"IN_FIELD_TYPE_DESC": "NIE",
+			"IN_FIELD_TYPE_ID": 9
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Domicilio de Facturación",
+			"IN_FIELD_TYPE_VALUE": "Domicilio de Facturación",
+			"IN_FIELD_TYPE_SHOW": "Domicilio de Facturación",
+			"IN_FIELD_TYPE_DESC": "Domicilio de Facturación (AddressInformation)\n\nflatNumber,buildingName,buildingNumber,streetName,poBox,postalCode,region,province,language,city xsd:string\ncountry CountryCode xsd:string (length 2)\nvalidity TimeSpan",
+			"IN_FIELD_TYPE_ID": 13
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "IMEI",
+			"IN_FIELD_TYPE_VALUE": "IMEI",
+			"IN_FIELD_TYPE_SHOW": "IMEI",
+			"IN_FIELD_TYPE_DESC": "IMEI (xsd:hexBinary)",
+			"IN_FIELD_TYPE_ID": 4
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Soporte Cabina",
+			"IN_FIELD_TYPE_VALUE": "Soporte Cabina",
+			"IN_FIELD_TYPE_SHOW": "Soporte Cabina",
+			"IN_FIELD_TYPE_DESC": "Soporte Cabina",
+			"IN_FIELD_TYPE_ID": 12
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Tarjeta de Crédito",
+			"IN_FIELD_TYPE_VALUE": "Tarjeta de Crédito",
+			"IN_FIELD_TYPE_SHOW": "Tarjeta de Crédito",
+			"IN_FIELD_TYPE_DESC": "Tarjeta de Crédito",
+			"IN_FIELD_TYPE_ID": 21
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "ICC",
+			"IN_FIELD_TYPE_VALUE": "ICC",
+			"IN_FIELD_TYPE_SHOW": "ICC",
+			"IN_FIELD_TYPE_DESC": "ICC (RegisteredICCID xsd:string)",
+			"IN_FIELD_TYPE_ID": 5
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "DNI",
+			"IN_FIELD_TYPE_VALUE": "DNI",
+			"IN_FIELD_TYPE_SHOW": "DNI",
+			"IN_FIELD_TYPE_DESC": "DNI",
+			"IN_FIELD_TYPE_ID": 6
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Domicilio",
+			"IN_FIELD_TYPE_VALUE": "Domicilio de Instalación",
+			"IN_FIELD_TYPE_SHOW": "Domicilio de Instalación",
+			"IN_FIELD_TYPE_DESC": "Domicilio de Instalación (AddressInformation)\n\nflatNumber,buildingName,buildingNumber,streetName,poBox,postalCode,region,province,language,city xsd:string\ncountry CountryCode xsd:string (length 2)\nvalidity TimeSpan",
+			"IN_FIELD_TYPE_ID": 11
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Bucle Telefónico",
+			"IN_FIELD_TYPE_VALUE": "Bucle Telefónico",
+			"IN_FIELD_TYPE_SHOW": "Teléfono Fijo",
+			"IN_FIELD_TYPE_DESC": "Bucle Telefónico",
+			"IN_FIELD_TYPE_ID": 1
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Nombre",
+			"IN_FIELD_TYPE_VALUE": "Nombre",
+			"IN_FIELD_TYPE_SHOW": "Nombre",
+			"IN_FIELD_TYPE_DESC": "Nombre (PersonName)        \nsalutation - xsd:string       \nsurname - xsd:string       \nsurnamePrefix - xsd:string       \nsurnameSufix - xsd:string       \nmiddleNames - xsd:string       \nfirstname - xsd:string",
+			"IN_FIELD_TYPE_ID": 10
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Texto No Estructurado",
+			"IN_FIELD_TYPE_VALUE": "Texto no Estructurado",
+			"IN_FIELD_TYPE_SHOW": "Texto no Estructurado",
+			"IN_FIELD_TYPE_DESC": "Texto no Estructurado (Enfocado a Consultas no Estructuradas)",
+			"IN_FIELD_TYPE_ID": 99
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Identificador de celda",
+			"IN_FIELD_TYPE_VALUE": "Identificador de Celda",
+			"IN_FIELD_TYPE_SHOW": "Identificador de Celda",
+			"IN_FIELD_TYPE_DESC": "Identificador de Celda",
+			"IN_FIELD_TYPE_ID": 14
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Número de Serie",
+			"IN_FIELD_TYPE_VALUE": "Número de Serie",
+			"IN_FIELD_TYPE_SHOW": "Número de Serie",
+			"IN_FIELD_TYPE_DESC": "Número de Serie (TelephonyDevice)\n\ndeviceIDType (unknown,imei,mac)\ntelephonyDeviceID (TelephonyDeviceID)\nsubscriberID (TelephonySubscriberId)\nnationalTelephonyDevice (NationalTelephonyDevice)",
+			"IN_FIELD_TYPE_ID": 16
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Cuenta Bancaria",
+			"IN_FIELD_TYPE_VALUE": "Cuenta Bancaria",
+			"IN_FIELD_TYPE_SHOW": "Cuenta Bancaria",
+			"IN_FIELD_TYPE_DESC": "Cuenta Bancaria",
+			"IN_FIELD_TYPE_ID": 22
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "CIF",
+			"IN_FIELD_TYPE_VALUE": "CIF",
+			"IN_FIELD_TYPE_SHOW": "CIF",
+			"IN_FIELD_TYPE_DESC": "CIF",
+			"IN_FIELD_TYPE_ID": 7
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Coordenadas",
+			"IN_FIELD_TYPE_VALUE": "Coordenadas",
+			"IN_FIELD_TYPE_SHOW": "Coordenadas",
+			"IN_FIELD_TYPE_DESC": "Coordenadas (GSMLocation-utmCoordinates)       \n       \nutm_Zone string(3)       \nutm_East string(6)       \nutm_North string(7)       \nmapDatum MapDatum (\"wGS84\")       \nazimut int(0...359)",
+			"IN_FIELD_TYPE_ID": 15
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Abonado Móvil",
+			"IN_FIELD_TYPE_VALUE": "MSISDN",
+			"IN_FIELD_TYPE_SHOW": "Teléfono Móvil",
+			"IN_FIELD_TYPE_DESC": "MSISDN (PartyNumber xsd:string)",
+			"IN_FIELD_TYPE_ID": 2
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "IMSI",
+			"IN_FIELD_TYPE_VALUE": "IMSI",
+			"IN_FIELD_TYPE_SHOW": "IMSI",
+			"IN_FIELD_TYPE_DESC": "IMSI (xsd:hexBinary)",
+			"IN_FIELD_TYPE_ID": 3
+		},
+		{
+			"IN_FIELD_TYPE_PREALTA": "Pasaporte",
+			"IN_FIELD_TYPE_VALUE": "Pasaporte",
+			"IN_FIELD_TYPE_SHOW": "Pasaporte",
+			"IN_FIELD_TYPE_DESC": "Pasaporte",
+			"IN_FIELD_TYPE_ID": 8
+		}
+	],
+	"totalCount": 19
+}

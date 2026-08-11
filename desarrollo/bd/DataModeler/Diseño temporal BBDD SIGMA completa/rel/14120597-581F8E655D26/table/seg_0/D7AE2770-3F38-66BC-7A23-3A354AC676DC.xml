@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D7AE2770-3F38-66BC-7A23-3A354AC676DC" schemaObject="830D2AF1-AC86-BE54-F437-4078D133D00B" name="LC008_HIST_ACTION_TYPES">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>LC008_HIST_ACTION_TYPES</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:52 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC008_ID" id="D9E126E3-EA2D-53A3-BA53-30B88F2EC9B0">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>LC008_HIST_ACTION_TYPES</sourceObjSchema>
+<sourceObjName>LC008_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:59 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC008_ACTION_DESC" id="FFD52F4C-0725-0DC9-2A3B-0C85B0A809BB">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>LC008_HIST_ACTION_TYPES</sourceObjSchema>
+<sourceObjName>LC008_ACTION_DESC</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:59 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="36EA08EF-77ED-5349-C981-4E1E5BAAB9C4" name="PK_LC008">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_LC008</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:14 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D9E126E3-EA2D-53A3-BA53-30B88F2EC9B0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="680712A8-E3DC-CE5D-332B-A0FCA9D131A7" schemaObject="830D2AF1-AC86-BE54-F437-4078D133D00B" name="IDX_LC008">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>IDX_LC008</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:08 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D9E126E3-EA2D-53A3-BA53-30B88F2EC9B0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

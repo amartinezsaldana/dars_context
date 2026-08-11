@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="INFO_FTP" directorySegmentName="seg_0" id="75984631-9760-47C6-EADF-2ED8A191B4D2">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:34 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>AF133DCC-B198-5DDE-E1C4-7FF0712A5910</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="URL_DATA" id="4559FC1B-EEBF-7FE3-B221-0A99C4E2C2A7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PASS_FTP" id="7319BE9A-ECB2-F7DB-0EEC-09848B00A452">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INFO_FTP_ID" id="84D98191-C273-42ED-5294-172FAEE36865">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FTP_DESCRIPTION" id="C5FB44BC-817A-303A-D540-FE0BC27FE9F4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USER_FTP" id="D4F31513-8275-BED9-8D06-3B783B254FFE">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PORT_NUMBER" id="DD4B9E18-D618-BCA7-758E-D4CD2592AC77">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PROTOCOL" id="EE9EB4FB-FBFC-FA3B-C78B-FE53748A94CA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="INFO_FTP_PK" id="1810A31C-CE78-E055-B779-93AB8C8378CC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:38 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="INFO_FTP_PK" id="9E0509BA-5F87-3EC9-A8C4-E2D22A151E88">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:34 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>1810A31C-CE78-E055-B779-93AB8C8378CC</existingIndex>
+<indexSegment>6765E7A6-6498-A534-266D-A7CA433DD229</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

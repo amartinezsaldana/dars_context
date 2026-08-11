@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TOWNS_TRG_AI" directorySegmentName="seg_0" id="E53A0EBE-CE83-4C04-4FA3-248F3C383544">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>TOWNS_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.TOWN_ID is null or :NEW.TOWN_ID = &apos;0&apos;) then &lt;br/&gt;    :new.TOWN_ID := TOWNS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<table>476A2B8C-A214-9892-46F8-F178CA35E42C</table>
+</TriggerOraclev10g>

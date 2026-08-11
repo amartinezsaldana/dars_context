@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2BDDE366-2B14-8533-C278-16D2286C06B0" name="ERROR_TYPES">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>ERROR_TYPES</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:48:58 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ERROR_TYPE_ID" id="5EF93043-0449-12EB-8A58-EBBA5AE0FB99">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>ERROR_TYPES</sourceObjSchema>
+<sourceObjName>ERROR_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:03 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ERROR_CODE" id="C2667C99-17DC-BDE3-0617-69046DF759F4">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>ERROR_TYPES</sourceObjSchema>
+<sourceObjName>ERROR_CODE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:03 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2 CHAR</dataTypeSize>
+<ownDataTypeParameters>2 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ERROR_DESC" id="DE17265E-4493-C5A1-198B-CDE79D284F17">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>ERROR_TYPES</sourceObjSchema>
+<sourceObjName>ERROR_DESC</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:03 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="69E3DEBF-1CCE-6EE7-50F5-35BB821AD518" name="ERROR_TYPES_PK">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>ERROR_TYPES_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:12 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5EF93043-0449-12EB-8A58-EBBA5AE0FB99"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E1B7E6B1-411B-90DB-FBE3-8F9C091DEA44" name="ERROR_TYPES_PK">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>ERROR_TYPES_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:08 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5EF93043-0449-12EB-8A58-EBBA5AE0FB99"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

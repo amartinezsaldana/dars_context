@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xml>
+<Context crossContext="true">
+  <Environment
+    description=""
+    name="config/DataSourcePool"
+    type="java.lang.String"
+    value="java:comp/env/jdbc/DataSource"/>
+  <Resource
+    name="jdbc/DataSourceRDHI"
+    type="javax.sql.DataSource"
+    maxTotal="100"
+	maxIdle="10"
+	logAbandoned="true"
+    removeAbandonedOnMaintenance="true"
+    removeAbandonedTimeout="60"
+    username="DWMS_TESTING_USER"
+    password="DWMS_TESTING"
+    maxWaitMillis="5000"
+    driverClassName="oracle.jdbc.driver.OracleDriver"
+    url="jdbc:oracle:oci:@172.23.5.30:1521/DWMS"
+    accessToUnderlyingConnectionAllowed="true"/>
+</Context>

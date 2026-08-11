@@ -1,0 +1,189 @@
+package managers;
+
+import adBeans.ADUsersBean;
+import hibernateBeans.UserReqPermissionsBean;
+import hibernateDaos.Hi1RequestsDAO;
+import hibernateDaos.SentRequestsDAO;
+import hibernateDaos.UserReqPermissionsDAO;
+import utilities.Utiles;
+import utilities.constants.AuditConstants;
+import utilities.manager.AbstractMgr;
+import customDaos.CustomUserReqPermissionsDAO;
+import exceptions.RdhiDAOException;
+import exceptions.RdhiManagerException;
+
+public class UserReqPermissionsMgr extends AbstractMgr {
+	public void deleteSentRequestsPermissions(int requestId, String selectedUser, String connectedUserName, String connectedUserGroup) throws RdhiManagerException{
+		try {
+			Utiles.log.infoLog("Eliminando permisos para la petición "+requestId);
+			CustomUserReqPermissionsDAO customUserReqPermissionsDAO = new CustomUserReqPermissionsDAO();
+			String query = customUserReqPermissionsDAO.getSelectFromRidUid(requestId, selectedUser);
+			Utiles.log.infoLog("getSelectFromRidUid: "+query);
+		
+			UserReqPermissionsBean userReqPermissionsBean = (UserReqPermissionsBean)customUserReqPermissionsDAO.getBeanObject(query, 0);
+//			customUserReqPermissionsDAO.delete(null, 0);
+			
+			Utiles.log.infoLog("Obteniendo datos de la petición "+requestId);
+			SentRequestsDAO sentRequestsDAO = new SentRequestsDAO();
+			sentRequestsDAO.setSENT_REQUEST_PK_ID(requestId);
+			sentRequestsDAO.select(null, 0);
+			
+			if (userReqPermissionsBean != null && userReqPermissionsBean.getVISIBILITY() != 0){
+				Utiles.log.infoLog("Se elimina el permiso para el usuario");
+				customUserReqPermissionsDAO.setUSER_REQ_PERM_ID(userReqPermissionsBean.getUSER_REQ_PERM_ID());
+				customUserReqPermissionsDAO.delete(null, 0);
+			}
+			else if (userReqPermissionsBean == null){
+
+				Utiles.log.infoLog("Eliminando permisos para la petición "+requestId+ " para el usuario "+selectedUser);
+				UserReqPermissionsDAO userReqPermissionsDAO = new UserReqPermissionsDAO(0, selectedUser, requestId, AuditConstants.HIA_MODULE, 0);
+				userReqPermissionsDAO.insert(null, 0);
+			}
+			
+		} catch (RdhiDAOException e) {
+			Utiles.logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiManagerException(e.getMessage());
+		} catch (Exception e) {
+			Utiles.logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiManagerException(e.getMessage());
+		}
+	}
+	
+	public void deleteHi1RequestsPermissions(int requestId, String selectedUser, String connectedUserName, String connectedUserGroup) throws RdhiManagerException{
+		try {
+			Utiles.log.infoLog("Eliminando permisos para la petición "+requestId);
+			CustomUserReqPermissionsDAO customUserReqPermissionsDAO = new CustomUserReqPermissionsDAO();
+			String query = customUserReqPermissionsDAO.getSelectFromRidUid(requestId, selectedUser);
+			Utiles.log.infoLog("getSelectFromRidUid: "+query);
+		
+			UserReqPermissionsBean userReqPermissionsBean = (UserReqPermissionsBean)customUserReqPermissionsDAO.getBeanObject(query, 0);
+//			customUserReqPermissionsDAO.delete(null, 0);
+			Utiles.log.infoLog("Obteniendo datos de la petición "+requestId);
+			Hi1RequestsDAO hi1RequestsDAO = new Hi1RequestsDAO();
+			hi1RequestsDAO.setHI1_REQUEST_PK_ID(requestId);
+			hi1RequestsDAO.select(null, 0);
+			
+			if (userReqPermissionsBean != null && userReqPermissionsBean.getVISIBILITY() != 0){
+				Utiles.log.infoLog("Se elimina el permiso para el usuario");
+				customUserReqPermissionsDAO.setUSER_REQ_PERM_ID(userReqPermissionsBean.getUSER_REQ_PERM_ID());
+				customUserReqPermissionsDAO.delete(null, 0);
+			}
+			else if (userReqPermissionsBean == null){
+
+					Utiles.log.infoLog("Eliminando permisos para la petición "+requestId+ " para el usuario "+selectedUser);
+					UserReqPermissionsDAO userReqPermissionsDAO = new UserReqPermissionsDAO(0, selectedUser, requestId, AuditConstants.HI1_MODULE, 0);
+					userReqPermissionsDAO.insert(null, 0);
+			}
+
+
+		} catch (RdhiDAOException e) {
+			Utiles.logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiManagerException(e.getMessage());
+		} catch (Exception e) {
+			Utiles.logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiManagerException(e.getMessage());
+		}
+	}
+	
+	public void addSentRequestsPermissions(int requestId, String selectedUser, String connectedUserName, String connectedUserGroup) throws RdhiManagerException{
+		try {
+			Utiles.log.infoLog("Añadiendo permisos para la petición "+requestId);
+			CustomUserReqPermissionsDAO customUserReqPermissionsDAO = new CustomUserReqPermissionsDAO();
+			String query = customUserReqPermissionsDAO.getSelectFromRidUid(requestId, selectedUser);
+			Utiles.log.infoLog("getSelectFromRidUid: "+query);
+		
+			UserReqPermissionsBean userReqPermissionsBean = (UserReqPermissionsBean)customUserReqPermissionsDAO.getBeanObject(query, 0);
+//			customUserReqPermissionsDAO.delete(null, 0);
+			
+			Utiles.log.infoLog("Obteniendo datos de la petición "+requestId);
+			SentRequestsDAO sentRequestsDAO = new SentRequestsDAO();
+			sentRequestsDAO.setSENT_REQUEST_PK_ID(requestId);
+			sentRequestsDAO.select(null, 0);
+			
+			Utiles.log.infoLog("Obteniendo datos del usuario "+selectedUser);
+			UsersHiMgr usersHi1Mgr = new UsersHiMgr();
+			ADUsersBean selectedUserBean = usersHi1Mgr.loadUser(selectedUser, "");
+			
+			if (userReqPermissionsBean != null && userReqPermissionsBean.getVISIBILITY() == 0){
+				if (!sentRequestsDAO.getCOD_GRUPO().equals(selectedUserBean.getCOD_GRUPO())){
+					customUserReqPermissionsDAO.setUSER_REQ_PERM_ID(userReqPermissionsBean.getUSER_REQ_PERM_ID());	
+					customUserReqPermissionsDAO.setUSER_NAME(userReqPermissionsBean.getUSER_NAME());
+					customUserReqPermissionsDAO.setHI_REQUEST_ID(userReqPermissionsBean.getHI_REQUEST_ID());
+					customUserReqPermissionsDAO.setMODULE_REQ_ID(userReqPermissionsBean.getMODULE_REQ_ID());
+					customUserReqPermissionsDAO.setVISIBILITY(1);				
+					customUserReqPermissionsDAO.update(null, 0);
+				}
+				else{
+					Utiles.log.infoLog("Eliminamos la entrada de la tabla");
+					customUserReqPermissionsDAO.setUSER_REQ_PERM_ID(userReqPermissionsBean.getUSER_REQ_PERM_ID());
+					customUserReqPermissionsDAO.delete(null, 0);
+				}
+			}
+			else if (userReqPermissionsBean == null){
+				if (!sentRequestsDAO.getCOD_GRUPO().equals(selectedUserBean.getCOD_GRUPO())){
+					Utiles.log.infoLog("Añadiendo permisos para la petición "+requestId+ " para el usuario "+selectedUser);
+					UserReqPermissionsDAO userReqPermissionsDAO = new UserReqPermissionsDAO(0, selectedUser, requestId, AuditConstants.HIA_MODULE, 1);
+					userReqPermissionsDAO.insert(null, 0);
+				}
+			}
+			
+		} catch (RdhiDAOException e) {
+			Utiles.logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiManagerException(e.getMessage());
+		} catch (Exception e) {
+			Utiles.logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiManagerException(e.getMessage());
+		}
+	}
+	
+	public void addHi1RequestsPermissions(int requestId, String selectedUser, String connectedUserName, String connectedUserGroup) throws RdhiManagerException{
+		try {
+			Utiles.log.infoLog("Añadiendo permisos para la petición "+requestId);
+			CustomUserReqPermissionsDAO customUserReqPermissionsDAO = new CustomUserReqPermissionsDAO();
+			String query = customUserReqPermissionsDAO.getSelectFromRidUid(requestId, selectedUser);
+			Utiles.log.infoLog("getSelectFromRidUid: "+query);
+		
+			UserReqPermissionsBean userReqPermissionsBean = (UserReqPermissionsBean)customUserReqPermissionsDAO.getBeanObject(query, 0);
+//			customUserReqPermissionsDAO.delete(null, 0);
+			
+			Utiles.log.infoLog("Obteniendo datos de la petición "+requestId);
+			Hi1RequestsDAO hi1RequestsDAO = new Hi1RequestsDAO();
+			hi1RequestsDAO.setHI1_REQUEST_PK_ID(requestId);
+			hi1RequestsDAO.select(null, 0);
+			
+			Utiles.log.infoLog("Obteniendo datos del usuario "+selectedUser);
+			UsersHiMgr usersHi1Mgr = new UsersHiMgr();
+			ADUsersBean selectedUserBean = usersHi1Mgr.loadUser(selectedUser, "");
+			
+			if (userReqPermissionsBean != null && userReqPermissionsBean.getVISIBILITY() == 0){
+				if (!hi1RequestsDAO.getCOD_GRUPO().equals(selectedUserBean.getCOD_GRUPO())){
+					customUserReqPermissionsDAO.setUSER_REQ_PERM_ID(userReqPermissionsBean.getUSER_REQ_PERM_ID());	
+					customUserReqPermissionsDAO.setUSER_NAME(userReqPermissionsBean.getUSER_NAME());
+					customUserReqPermissionsDAO.setHI_REQUEST_ID(userReqPermissionsBean.getHI_REQUEST_ID());
+					customUserReqPermissionsDAO.setMODULE_REQ_ID(userReqPermissionsBean.getMODULE_REQ_ID());
+					customUserReqPermissionsDAO.setVISIBILITY(1);				
+					customUserReqPermissionsDAO.update(null, 0);
+				}
+				else{
+					Utiles.log.infoLog("Eliminamos la entrada de la tabla");
+					customUserReqPermissionsDAO.setUSER_REQ_PERM_ID(userReqPermissionsBean.getUSER_REQ_PERM_ID());
+					customUserReqPermissionsDAO.delete(null, 0);
+				}
+			}
+			else if (userReqPermissionsBean == null){
+				if (!hi1RequestsDAO.getCOD_GRUPO().equals(selectedUserBean.getCOD_GRUPO())){
+					Utiles.log.infoLog("Añadiendo permisos para la petición "+requestId+ " para el usuario "+selectedUser);
+					UserReqPermissionsDAO userReqPermissionsDAO = new UserReqPermissionsDAO(0, selectedUser, requestId, AuditConstants.HI1_MODULE, 1);
+					userReqPermissionsDAO.insert(null, 0);
+				}
+			}
+
+		} catch (RdhiDAOException e) {
+			Utiles.logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiManagerException(e.getMessage());
+		} catch (Exception e) {
+			Utiles.logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiManagerException(e.getMessage());
+		}
+	}
+}

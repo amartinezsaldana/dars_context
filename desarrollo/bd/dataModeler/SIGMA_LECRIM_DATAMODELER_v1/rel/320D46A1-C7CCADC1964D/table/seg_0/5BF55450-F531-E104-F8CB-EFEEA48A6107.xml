@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5BF55450-F531-E104-F8CB-EFEEA48A6107" name="COURT_TYPES">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>COURT_TYPES</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:03 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="COURT_TYPE_ID" id="F077FDB6-FC84-9D2D-47DA-91E43C4FC71A">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>COURT_TYPES</sourceObjSchema>
+<sourceObjName>COURT_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COURT_TYPE_NAME" id="FA562030-7DB1-644F-88D0-EB19C4BB6AE2">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>COURT_TYPES</sourceObjSchema>
+<sourceObjName>COURT_TYPE_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COURT_TYPE_CODE" id="8019C5B6-D329-255B-9E5E-291CF72599A7">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>COURT_TYPES</sourceObjSchema>
+<sourceObjName>COURT_TYPE_CODE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COURT_INITIALS" id="BF20EB10-9191-7D58-A488-CEDBF25BFCAB">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>COURT_TYPES</sourceObjSchema>
+<sourceObjName>COURT_INITIALS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:06 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="244E2252-CD1B-B3FD-9564-9EF602A4758A" name="COURT_TYPES_PK">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>COURT_TYPES_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:14 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F077FDB6-FC84-9D2D-47DA-91E43C4FC71A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="67F3EF7E-35FE-352B-987A-6E5908E5E65D" name="COURT_TYPES_PK">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>COURT_TYPES_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F077FDB6-FC84-9D2D-47DA-91E43C4FC71A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

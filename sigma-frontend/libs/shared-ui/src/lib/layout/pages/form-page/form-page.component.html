@@ -1,0 +1,14 @@
+<div class="page-container">
+  <div select="[header]">
+    <h1 *ngIf="title" class="title">{{ title }}</h1>
+    <ng-content select="[header-extra]"></ng-content>
+  </div>
+
+  <div class="blocks">
+    <ng-content select="[block]"></ng-content>
+  </div>
+
+  <div class="footer">
+    <ng-content select="[footer]"></ng-content>
+  </div>
+</div>

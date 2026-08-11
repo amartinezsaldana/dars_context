@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="1CFE0E92-8289-63EE-789A-8CA6FB83DDE4" name="LC010_CSPS_IMP_CR">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>LC010_CSPS_IMP_CR</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:04 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC010_CSP_PK_ID" id="DB05948D-0595-7F46-9E4B-623818ABBB1A">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC010_CSPS_IMP_CR</sourceObjSchema>
+<sourceObjName>LC010_CSP_PK_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="961BFC1D-0B4D-901D-27C6-5AB26441B159" referredColumn="085D53E5-21C5-B5F2-58D0-1F7C9C0A7CEA"/>
+</associations>
+</Column>
+<Column name="LC010_LC009_ID" id="F3785F87-C5A2-7A2F-C13B-7395E8367E5D">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC010_CSPS_IMP_CR</sourceObjSchema>
+<sourceObjName>LC010_LC009_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="91F69720-863F-01AB-4BCC-26789CCF03A6" referredColumn="E3FDA2F8-44E9-64A3-30F2-430F46F47FE4"/>
+</associations>
+</Column>
+<Column name="LC010_IMPLEMENTS" id="C5D40423-6DBA-6A64-0492-8F7B85F9323F">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC010_CSPS_IMP_CR</sourceObjSchema>
+<sourceObjName>LC010_IMPLEMENTS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="600CC7AA-136F-EA4C-9F9B-F2BF0C1ED3CE" name="PK_LC010">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_LC010</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:15 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DB05948D-0595-7F46-9E4B-623818ABBB1A"/>
+<colUsage columnID="F3785F87-C5A2-7A2F-C13B-7395E8367E5D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B809BABE-47F8-F84D-F91D-117A1446EA45" name="IDX_LC010">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>IDX_LC010</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DB05948D-0595-7F46-9E4B-623818ABBB1A"/>
+<colUsage columnID="F3785F87-C5A2-7A2F-C13B-7395E8367E5D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="786BBE93-248E-1778-3344-686DEA3463FB" name="FK_LC010_CSPS">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DB05948D-0595-7F46-9E4B-623818ABBB1A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="286D58BF-D1D3-4FA0-A231-13A1EFC11597" name="FK_LC010_LC009">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F3785F87-C5A2-7A2F-C13B-7395E8367E5D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,199 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EE34C7CF-E9D1-4669-7522-EA8141D55EF5" name="RESPONSES">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>RESPONSES</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:48:59 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="RESPONSE_ID" id="45183340-296E-52E6-F924-8638BC8B1AE9">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>RESPONSE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SENT_REQUEST_PK_ID" id="F73CD72E-6F83-1D56-B955-997C616C2563">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>SENT_REQUEST_PK_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESPONSE_RECEPTION_DATE" id="E44A4EE7-B594-D65A-4674-3A9BD42C8F56">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>RESPONSE_RECEPTION_DATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESPONSE_STATUS_ID" id="4F7C183A-67BD-8448-70A3-1D0097A3CD98">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>RESPONSE_STATUS_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESPONSE_TYPE" id="F5E93355-212F-02C9-E5B4-1B863B423211">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>RESPONSE_TYPE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>*</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,*,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESPONSE_FILENAME" id="2676DB55-F0E0-58A2-D5FE-55C544D4C0F7">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>RESPONSE_FILENAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_HEADER_ID" id="1CD722A1-E835-D645-063D-BB081858AD56">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>DATA_HEADER_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ADDITIONAL_OTHER_INFO" id="07EB12E4-5714-10F2-2826-A812C102074F">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>ADDITIONAL_OTHER_INFO</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ADDITIONAL_CONTACT_INFO" id="DB5DA1C1-3CC9-A187-A18F-015465C83D7C">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>ADDITIONAL_CONTACT_INFO</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESPONSE_PROCESS_STATE_ID" id="170C6E00-7F50-892F-4B97-24876126BCA4">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>RESPONSE_PROCESS_STATE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FILEPATH" id="D6CEBE46-BF1E-A01A-35F9-A9EFA237A2D1">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>RESPONSES</sourceObjSchema>
+<sourceObjName>FILEPATH</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F4B3881B-28AE-B110-34FF-74114ADB174A" name="RESPONSES_PK">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>RESPONSES_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:12 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45183340-296E-52E6-F924-8638BC8B1AE9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="385705AF-2088-EC26-DF91-81155BE554C8" name="RESPONSES_PK">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>RESPONSES_PK</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:08 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45183340-296E-52E6-F924-8638BC8B1AE9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

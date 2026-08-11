@@ -1,0 +1,29 @@
+
+
+<nz-menu nz-menu nzMode="inline" class="sg-sidebar-menu">
+  <ng-container *ngFor="let comp of components">
+    <!-- Si tiene subitems -->
+    <nz-submenu nz-submenu *ngIf="comp.children" [nzTitle]="comp.name">
+      <nz-menu-item nz-menu-item *ngFor="let child of comp.children" (click)="select(child.key)">
+        <div class="sg-sidebar-menu-item">
+          <span class="sg-sidebar-menu-icon">
+            <fa-icon *ngIf="comp.icon" [icon]="comp.icon"></fa-icon>
+          </span>
+          <a [routerLink]="child.route" routerLinkActive="active">{{ child.name }}</a>
+        </div>
+      </nz-menu-item>
+    </nz-submenu>
+
+    <!-- Si no tiene subitems -->
+    <nz-menu-item nz-menu-item *ngIf="!comp.children" (click)="select(comp.key)" >
+      <div class="sg-sidebar-menu-item">
+        <span class="sg-sidebar-menu-icon">
+          <fa-icon *ngIf="comp.icon" [icon]="comp.icon"></fa-icon>
+        </span>
+        <a [routerLink]="comp.route" routerLinkActive="active" (click)="select(comp.key)">
+          {{ comp.name }}
+        </a>
+      </div>
+    </nz-menu-item>
+  </ng-container>
+</nz-menu>

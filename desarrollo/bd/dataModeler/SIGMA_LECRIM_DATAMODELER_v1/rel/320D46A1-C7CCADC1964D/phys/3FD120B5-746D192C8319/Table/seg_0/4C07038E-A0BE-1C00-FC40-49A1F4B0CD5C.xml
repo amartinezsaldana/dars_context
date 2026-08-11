@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC014_IN_FIELD_IP_PORT" directorySegmentName="seg_0" id="4C07038E-A0BE-1C00-FC40-49A1F4B0CD5C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:04 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC014_LC019_ID" id="1005632A-5E26-4E59-1F72-ABE705AFEFB9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_IP_TEXT_ADD" id="A05B2AFB-AA92-2B18-B55B-877538BD43D0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_IP_V6_BINARY_ADD" id="C3C00B47-0904-FA27-25AB-7819BD4B2109">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_LC020_ID" id="D7219533-530C-4C16-89A0-16588071F646">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_IP_V4_BINARY_ADD" id="DADFE743-9CE2-81E8-F33E-1AF58C268D6F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_PORT_NUMBER" id="F3E7FA02-4693-CF1A-3256-5FF2B5352E17">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC014" id="34BD686A-561F-B021-0F56-B8E1BDB8A6BD">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>9A6466F9-7C53-A5F0-7BC1-D2210E6741E0</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC014_LC020" id="8D0B2973-F7BA-5DFE-C317-61FC388D796C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC014_LC019" id="BDC63723-C757-0C5E-1CF2-7E405A257AC9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC014" id="65F1B368-7476-8446-59D5-80A53D788796">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:15 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>9A6466F9-7C53-A5F0-7BC1-D2210E6741E0</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<existingIndex>34BD686A-561F-B021-0F56-B8E1BDB8A6BD</existingIndex>
+<indexSegment>9A6466F9-7C53-A5F0-7BC1-D2210E6741E0</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

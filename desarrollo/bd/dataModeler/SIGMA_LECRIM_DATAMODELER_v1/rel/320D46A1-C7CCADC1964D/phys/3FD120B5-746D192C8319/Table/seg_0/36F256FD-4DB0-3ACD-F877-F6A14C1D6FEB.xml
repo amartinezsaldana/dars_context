@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="INFO_PATH" directorySegmentName="seg_0" id="36F256FD-4DB0-3ACD-F877-F6A14C1D6FEB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:03 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>91CE7055-C773-C4F5-85A3-0B1F7EAE9B7F</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="INFO_FTP_ID" id="0A1CB534-90A0-AB2B-CC0A-16A3A15F0979">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PATH_TYPE_ID" id="1E673967-A73E-4152-2356-F0E05722CB7E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INFO_PATH_ID" id="292A91A6-3036-3728-DA0A-0C5FBCA3750E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PATH_STRING" id="4EF50368-492A-E626-2161-A0234717DF00">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="INFO_PATH_PK" id="BABA1371-A047-FEA0-2BD8-223940B818B6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>5557AF24-9021-9843-0387-9214231F902C</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="INFO_PATH_PK" id="9A651191-6FA7-E1FD-8CD4-74E92C6F6000">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:15 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>5557AF24-9021-9843-0387-9214231F902C</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<existingIndex>BABA1371-A047-FEA0-2BD8-223940B818B6</existingIndex>
+<indexSegment>5557AF24-9021-9843-0387-9214231F902C</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

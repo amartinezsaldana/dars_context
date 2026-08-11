@@ -1,0 +1,32 @@
+<nz-card >
+    <nz-spin [nzSpinning]="loading" nzTip="Cargando histórico...">
+      <nz-table *ngIf="!loading" 
+        [nzData]="historic" 
+        nzSize="small" 
+        [nzBordered]="false" 
+        [nzTableLayout]="'fixed'"  
+        [nzFrontPagination]="false"
+        [nzScroll]="{ x: '800px' }"
+        nzSort
+        >
+        <thead>
+            <tr>
+                <th nzWidth="80px" nzEllipsis appColumnResize>Estado</th>
+                <th nzWidth="120px" nzEllipsis appColumnResize>Usuario</th>
+                <th nzWidth="200px" nzEllipsis appColumnResize>Nombre de fichero generado</th>
+                <th nzWidth="140px" nzEllipsis appColumnResize>Fecha de modificación</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr *ngFor="let data of historic">
+                <td nzEllipsis>{{ data.estado }}</td>
+                <td nzEllipsis>{{ data.usuario }}</td>
+                <td nzEllipsis>{{ data.nombreFichero || '-' }}</td>
+                <td nzEllipsis>{{ data.fechaModEstado | customDate: 'short' }}</td>
+            </tr>
+        </tbody>
+
+        </nz-table>
+    </nz-spin>
+</nz-card>

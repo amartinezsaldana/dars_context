@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="SIGNATURES" directorySegmentName="seg_0" id="C743BD81-6C2D-88D6-5903-27AF202C900F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:48:59 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>F81E2B1E-3C7D-2D37-326D-FDA117645369</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="SIGNATURE_ID" id="AB2E8CE4-4839-DCE5-1C1E-5BC36CE1FF90">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SIGNATURE_DATE" id="BC3CD4C7-F28E-505F-325A-95CD8ACA5C95">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RESPONSE_ID" id="BEF212D1-D38E-EDDA-DEF6-066DFC750FFB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SIGNATURE_FILENAME" id="CB66E0F4-9E10-94CB-4DB5-C7A77E8CD8C4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SIGNATURE_TYPE_ID" id="E818F2F0-8D03-E610-B643-496295634964">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SIGNATURE_PATH" id="E92F4481-30FF-629D-589B-F6D2F06689DC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="SIGNATURES_PK" id="2E74541E-00B8-ABCD-C05E-04DE5CE09AD3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:08 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_SIGNATURE_TYPE_ID" id="6C95841F-1305-0C34-554C-75D0EDA637C1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:15 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="SIGNATURES_FK" id="CF46AEEE-ED30-CFFC-2644-82E326029487">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:15 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="SIGNATURES_PK" id="796DEC50-BF2F-4FCA-78C0-A8D2A5E24C3A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:12 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<existingIndex>2E74541E-00B8-ABCD-C05E-04DE5CE09AD3</existingIndex>
+<indexSegment>49822510-6727-8A48-EC3C-627BCBF4CA3A</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="SERVICE_BLOCKS" directorySegmentName="seg_0" id="ABF392AD-6109-1F6A-28F9-00B03394C50B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>8AEB0F09-8405-7083-573A-F73B021B717A</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="SERVICE_BLOCK_ID" id="01570D00-E566-D493-7E11-A277F0672454">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SERVICE_BLOCK_SHOW" id="13F2A4BD-056B-C3CA-712B-B8E618EB9D11">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SERVICE_BLOCK_VALUE" id="51B89135-9DE0-AA65-AE9D-934FA0FFCEB8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SB_ID" id="5484B27B-546A-835C-B8C3-A6CB5FB9ACBC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SERVICE_ID" id="B047B62F-AC4D-6A53-D464-B791F0D4E8A3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SERVICE_BLOCK_DESC" id="C8AE8700-0939-FF7A-932A-78FF1A90BC94">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UK_SERVICE_BLOCK_SERVICES" id="6DABE712-A90E-1BF6-2858-8FBA56CDFA24">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<computeStatistics>YES</computeStatistics>
+<logging></logging>
+<segment>C76106A6-9084-6319-B3AE-F7BD5D8B5E5E</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="SERVICE_BLOCK_PK" id="ABF7C009-3990-F75D-D920-97178BD286B1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<computeStatistics>YES</computeStatistics>
+<logging></logging>
+<segment>C76106A6-9084-6319-B3AE-F7BD5D8B5E5E</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="SERVICE_BLOCK_PK" id="FDF3E046-6FA0-3153-FB1D-3F1F676E78FF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<computeStatistics>YES</computeStatistics>
+<logging></logging>
+<segment>D83A86C7-EE2F-511E-152A-18F10DE66BB2</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+<indexSegment>D83A86C7-EE2F-511E-152A-18F10DE66BB2</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UK_SERVICE_BLOCK_SERVICES" id="41E95420-21AD-706B-A77C-5E60A78BDBA4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<computeStatistics>YES</computeStatistics>
+<logging></logging>
+<segment>D83A86C7-EE2F-511E-152A-18F10DE66BB2</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+<indexSegment>D83A86C7-EE2F-511E-152A-18F10DE66BB2</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev12c>

@@ -1,0 +1,68 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="INPUT_FIELD_COORDINATES" directorySegmentName="seg_1" id="B9663DA8-F789-0271-A3F6-2316EBDF9AD3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:35 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>6FDF8B26-616E-A3A8-3BC8-140A2154CEED</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LONGITUDE" id="17B2E09E-C313-7F29-46C8-7F02219BC2EC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_COORD_ID" id="38A49257-A7F1-512E-1C9F-BFD57034CC31">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MAP_DATUM" id="9988EF1D-E95E-061C-F744-3C27659E6AAD">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AZIMUTH" id="C4B98334-6AD6-2697-332C-DFFDF4CB187E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_TYPE_ID" id="E2B92371-A9A7-2E0C-B545-52F3A0117E3F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LATITUDE" id="FB830AEB-5903-CDBB-D70C-D31E719FC8F8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:44 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="INPUT_FIELD_UTM_COORD_PK" id="548CC8CE-040D-1F02-0A2C-A30C6135B8B8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:40 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="INPUT_FIELD_UTM_COORD_PK" id="FF5513F6-F928-CF0D-6A35-60B5D1710091">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:35 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>548CC8CE-040D-1F02-0A2C-A30C6135B8B8</existingIndex>
+<indexSegment>E2084E47-478A-5BBE-A6F9-1FE0FFD3C97D</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

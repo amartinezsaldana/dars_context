@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="WARRANT_ATTACHMENTS_TRG_AI" directorySegmentName="seg_0" id="1C1643BC-DC2C-F037-0FA0-6A1E58ECAD17">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>WARRANT_ATTACHMENTS_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:15 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.WARRANT_ATTACHMENT_ID is null or :NEW.WARRANT_ATTACHMENT_ID = &apos;0&apos;) then &lt;br/&gt;    :new.WARRANT_ATTACHMENT_ID := WARRANT_ATTACHMENTS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<table>5E3DFFBC-9A02-A48F-1085-659C065DB512</table>
+</TriggerOraclev10g>

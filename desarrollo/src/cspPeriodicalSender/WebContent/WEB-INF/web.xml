@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" id="WebApp_ID" version="2.5">
+  <servlet>
+    <description></description>
+    <display-name>ListenerCspPeriodicSender</display-name>
+    <servlet-name>ListenerCspPeriodicSender</servlet-name>
+    <servlet-class>servlets.ListenerCspPeriodicSenderServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ListenerCspPeriodicSender</servlet-name>
+    <url-pattern>/ListenerCspPeriodicSender</url-pattern>
+  </servlet-mapping>
+  <listener>
+    <listener-class>servlets.ListenerCspPeriodicSenderServlet</listener-class>
+  </listener>
+  <servlet>
+    <description></description>
+    <display-name>StopCspPeriodicalSender</display-name>
+    <servlet-name>StopCspPeriodicalSender</servlet-name>
+    <servlet-class>servlets.StopCspPeriodicalSenderServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StopCspPeriodicalSender</servlet-name>
+    <url-pattern>/StopCspPeriodicalSender</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>StateCspPeriodicalSender</display-name>
+    <servlet-name>StateCspPeriodicalSender</servlet-name>
+    <servlet-class>servlets.StateCspPeriodicalSenderServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StateCspPeriodicalSender</servlet-name>
+    <url-pattern>/StateCspPeriodicalSender</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>StartCspPeriodicalSender</display-name>
+    <servlet-name>StartCspPeriodicalSender</servlet-name>
+    <servlet-class>servlets.StartCspPeriodicalSenderServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StartCspPeriodicalSender</servlet-name>
+    <url-pattern>/StartCspPeriodicalSender</url-pattern>
+  </servlet-mapping>
+</web-app>

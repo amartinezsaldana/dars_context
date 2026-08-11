@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="WMS_STATUS" directorySegmentName="seg_1" id="9ECCC493-FE4F-9EB2-3AF6-6D6D331CF26C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:04 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>91CE7055-C773-C4F5-85A3-0B1F7EAE9B7F</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="WMS_STATUS_SHOW" id="0B2093EA-AA9A-778C-B040-364A0F0E9AB3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="WMS_STATUS_ID" id="3DCB93DA-3210-47AF-FADA-97450849E546">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="WMS_STATUS_VALUE" id="4DED43A7-A05D-4A26-0F03-975F638D58E9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="WMS_STATUS_DESC" id="759F80A5-34FF-969D-F92F-FE8BF31B6927">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:08 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="WMS_STATE_PK" id="98BAED36-2278-8647-AD38-FFAE995DA1BF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>5557AF24-9021-9843-0387-9214231F902C</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="WMS_STATE_PK" id="76F70881-05FE-593D-8263-4CD7212A8528">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:17 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>5557AF24-9021-9843-0387-9214231F902C</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<existingIndex>98BAED36-2278-8647-AD38-FFAE995DA1BF</existingIndex>
+<indexSegment>5557AF24-9021-9843-0387-9214231F902C</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

@@ -1,0 +1,3082 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Editado, Modificado y Validado por MIR,MDE y MEH.-->
+<xsd:schema xmlns:etsi="http://uri.etsi.org/01903/v1.3.2#" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns="http://uri.etsi.org/02657/v1.3.1#/RetainedData" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://uri.etsi.org/02657/v1.3.1#/RetainedData" elementFormDefault="qualified" id="EsquemadeRetenciondeDatos">
+	<xsd:import namespace="http://www.w3.org/2000/09/xmldsig#" schemaLocation="http://www.w3.org/TR/2002/REC-xmldsig-core-20020212/xmldsig-core-schema.xsd"/>
+	<xsd:import namespace="http://uri.etsi.org/01903/v1.3.2#" schemaLocation="https://uri.etsi.org/01903/v1.3.2/XAdES.xsd"/>
+ <xsd:annotation>
+		<xsd:documentation xml:lang="en">XSDtranslatedfromASN.1derivedfrom outcomeofLI#21(TS102657v1.3.1)</xsd:documentation>
+	</xsd:annotation>
+	<xsd:simpleType name="GeneralizedTime">
+		<xsd:annotation>
+			<xsd:documentation>
+				The time the message was created shall be included in the message.
+All timestamps shall contain the time and date, and an indication of the time zone.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:pattern value="\d{4}(0[1-9]|1[012])(0[1-9]|[12][0-9]|3[01])([01][0-9]|2[0-3])([0-5][0-9])([0-5][0-9])?(Z|[\+|\-][0-9]{4})"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="ObjectIdentifier">
+		<xsd:annotation>
+			<xsd:documentation>
+				Identificador de objeto</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:token">
+			<xsd:pattern value="[0-2](\.[1-3]?[0-9](\.\d+)*)?"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:element name="retainedDataMessage" type="RetainedDataMessage">
+		<xsd:annotation>
+			<xsd:documentation>
+				Mensaje de Retenci??n de Datos</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+ <xsd:complexType name="RetainedDataMessage">
+  <xsd:annotation>
+   <xsd:documentation>
+				Mensaje de Retenci??n de Datos</xsd:documentation>
+  </xsd:annotation>
+  <xsd:sequence>
+   <xsd:element name="rdHeaderId" type="ObjectIdentifier"/>
+   <xsd:element name="retainedDataHeader" type="RetainedDataHeader"/>
+   <xsd:element name="retainedDataPayload" type="RetainedDataPayload"/>
+   <xsd:element name="retainedDataDigest" type="xsd:hexBinary" minOccurs="0"/>
+   <xsd:element ref="ds:Signature" minOccurs="1">
+            <xsd:annotation>
+                  <xsd:documentation>Firma electronica formato XaDES perfil XL RSA/SHA2</xsd:documentation>
+            </xsd:annotation>
+   </xsd:element>
+   <xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+  </xsd:sequence>
+ </xsd:complexType>
+	<xsd:simpleType name="CSPID">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="sp">
+				A CSP ID shall be agreed on a national basis. CSP IDs shall not be repeated within the same country (i.e. shall not be
+repeated within the same country code, as given in the request ID). The Authorized Organization and CSP shall agree a
+CSPID before any RDHI requests are made. Each request shall contain the CSP ID. If a CSP receives a request which
+does not have their own CSPID, they shall signal an error.
+			</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:length value="3"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="CountryCode">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">
+				A country code (to indicate the country of the body making the request).
+			</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:length value="2"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="AuthorisedOrganisationID">
+		<xsd:annotation>
+			<xsd:documentation>
+				UTF8String- Assignable within the given country to distinguish between different Authorized Organizations.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="RequestNumber">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8String -- Codificacion de 25 caracteres con el siguiente formato: ORGANIZACION_OPE_RTTTT_IdNum_A??o
+					ORGANIZACION	--- 5 caracteres para la Organizaci??n como maximo.
+							guion bajo		--- 1 caracter
+					OPE						--- 3 caracteres para la Operadora.
+							guion bajo		--- 1 caracter
+					R							--- 1 caracter para la R de retenci??n.
+					TTTT						--- 4 caracteres para especificar el tipo de consulta. Completando con ceros a la izquierda si fuese necesario.
+							guion bajo		--- 1 caracter
+					IdNum					--- 6 caracteres para el identificador de la consulta. Completando con ceros a la izquierda si fuese necesario.		
+							guion bajo		--- 1 caracter
+					A??o						---	2 caracteres para el a??o.
+			UN TOTAL DE 25 CARACTERES.
+</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="25"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="DeliveryPointHIB">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8String -- The Authorized Organization and the CSP can use multiple addresses for messages sent over HI-A and HI-B. The set of addresses used must be prearranged between the Authorized Organization and the CSP. The messages in clause 6 can
+contain delivery points. These are used to avoid mentioning specific addresses.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="RequestPriority">
+		<xsd:annotation>
+			<xsd:documentation>				OCTET STRING -- In some situations it may be useful to signal a priority with a request. This is for use at a national level. The present document makes no statement about how to treat requests of a different priority, how to manage queues of requests or how to manage the use of priority considerations.
+	La codificacion elegida es la siguiente:
+			"00" : Normal
+			"01" : Urgente
+			"02" : De emergencia
+</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:hexBinary">
+			<xsd:enumeration value="00"/>
+			<xsd:enumeration value="01"/>
+			<xsd:enumeration value="02"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="ResponseAcknowledgement">
+		<xsd:annotation>
+			<xsd:documentation>
+				Acuse de recibo de una respuesta enviada.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="acknowledgeCompleteResults" type="NULL"/>
+			<xsd:element name="acknowledgePartialResults" type="NULL"/>
+			<xsd:any namespace="##other" processContents="lax"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="CancelMessage" final="#all">
+		<xsd:annotation>
+			<xsd:documentation>
+				Cancelar una solicitud activa</xsd:documentation>
+		</xsd:annotation>
+	</xsd:complexType>
+	<xsd:complexType name="CancelAcknowledgement" final="#all">
+		<xsd:annotation>
+			<xsd:documentation>
+				Acuse de recibo de un mensage de cancelaci??n.</xsd:documentation>
+		</xsd:annotation>
+	</xsd:complexType>
+	<xsd:complexType name="GetResultsMessage" final="#all">
+		<xsd:annotation>
+			<xsd:documentation/>
+		</xsd:annotation>
+	</xsd:complexType>
+	<xsd:simpleType name="RDRequestField">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="sp">				Este campo nos indicara que elemento en concreto solicitamos: IMSI, IMEI, ICCID, statusLineTraffic, activationDate, contractCopy, puk1puk2, rechargeData, MSISDN, cellid, IP, naConnections, emailAddress, statusEmail. El elemento pinpuk1puk2, se dejara como puk1puk2, ya que el pin como tal no esta en manos de la operadora. </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="IMSI"/>
+			<xsd:enumeration value="IMEI"/>
+			<xsd:enumeration value="ICCID"/>
+			<xsd:enumeration value="statusLineTraffic"/>
+			<xsd:enumeration value="activationDate"/>
+			<xsd:enumeration value="contractCopy"/>
+			<xsd:enumeration value="puk1puk2"/>
+			<xsd:enumeration value="rechargeData"/>
+			<xsd:enumeration value="MSISDN"/>
+			<xsd:enumeration value="cellid"/>
+			<xsd:enumeration value="IP"/>
+			<xsd:enumeration value="naConnections"/>
+			<xsd:enumeration value="emailAddress"/>
+			<xsd:enumeration value="statusEmail"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="RDServices">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="sp">				Este campo nos indicara que tipo de peticion es: rdTelephony, rdEmail, rdNetworkAccess, rdMultimediaServices</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="rdTelephony"/>
+			<xsd:enumeration value="rdEmail"/>
+			<xsd:enumeration value="rdNetworkAccess"/>
+			<xsd:enumeration value="rdMultimediaServices"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="RDDataCategory">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="sp">				Este campo nos indicara que tipo de categoria es: subscriberData, subscribedServices, billingDetails, rechargeDetails, serviceUsage, networkElement, device, naConections</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="subscriberData"/>
+			<xsd:enumeration value="subscribedServices"/>
+			<xsd:enumeration value="billingDetails"/>
+			<xsd:enumeration value="rechargeDetails"/>
+			<xsd:enumeration value="serviceUsage"/>
+			<xsd:enumeration value="networkElement"/>
+			<xsd:enumeration value="device"/>
+			<xsd:enumeration value="naConections"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="RDQueryType">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="sp">				Este campo nos indicara que tipo de consulta es: normalQuery, TelephonyjointQuery, particularResponseTelephony, particularResponseNwAccess, particularResponseEmail</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="normalQuery"/>
+			<xsd:enumeration value="TelephonyJointQuery"/>
+			<xsd:enumeration value="particularResponseTelephony"/>
+			<xsd:enumeration value="particularResponseNwAccess"/>
+			<xsd:enumeration value="particularResponseEmail"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalRequestParameters">
+		<xsd:annotation>
+			<xsd:documentation>				Parametros Nacionales de la solicitud</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" type="CountryCode" minOccurs="0"/>
+			<xsd:element name="rDServices" type="RDServices" minOccurs="0"/>
+			<xsd:element name="rDDataCategory" type="RDDataCategory" minOccurs="0"/>
+			<xsd:element name="rDRequestField" type="RDRequestField" minOccurs="0"/>
+			<xsd:element name="rDQueryType" type="RDQueryType" minOccurs="0"/>
+			<xsd:element name="deliveryPointHIA" type="DeliveryPointHIA" minOccurs="0"/>
+			<xsd:element name="additionalAttachment" type="AdditionalAttachment" minOccurs="0"/>
+			<xsd:element name="BeforeRequestID" type="RequestID" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="DeliveryPointHIA">
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalResponsePayload">
+		<xsd:annotation>
+			<xsd:documentation>				Secuencia de respuestas nacionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="additionalInformation" type="AdditionalInformation" minOccurs="0"/>
+			<xsd:element name="additionalAttachment" type="AdditionalAttachment" minOccurs="0" maxOccurs="unbounded"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalRecordPayload">
+		<xsd:annotation>
+			<xsd:documentation>
+				Secuencia de NationalRecord</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="additionalAttachment" type="AdditionalAttachment" minOccurs="0" maxOccurs="unbounded"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RequestID">
+		<xsd:annotation>
+			<xsd:documentation/>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" type="CountryCode"/>
+			<xsd:element name="authorisedOrganisationID" type="AuthorisedOrganisationID"/>
+			<xsd:element name="requestNumber" type="RequestNumber" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RDHWarrant">
+		<xsd:annotation>
+			<xsd:documentation>				Referente al mandamiento</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="rdhCreationDate" type="GeneralizedTime" minOccurs="0"/>
+				<xsd:element name="rdhWarrantID">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="16"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>		
+			<xsd:element name="rdhAttachment" type="xsd:base64Binary" minOccurs="0"/>
+			<xsd:element name="rdhFileName" type="xsd:string" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="CourtInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion del Juzgado</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="rdhProvince" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:annotation>
+						<xsd:documentation>				Provincia.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:restriction base="xsd:string"/>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="rdhCity" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:annotation>
+						<xsd:documentation>				Ciudad.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:restriction base="xsd:string"/>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="rdhType" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:annotation>
+						<xsd:documentation>				Tipo de juzgado.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:restriction base="xsd:string"/>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="rdhNumber" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:annotation>
+						<xsd:documentation>				Numero de juzgado.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:restriction base="xsd:string"/>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="rdhProcedureType" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:annotation>
+						<xsd:documentation>				Tipo de procedimiento.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:restriction base="xsd:string"/>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="rdhProcedureNumber" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:annotation>
+						<xsd:documentation>				Numero de procedimiento.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:restriction base="xsd:string"/>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="rdhIdentificador">
+				<xsd:simpleType>
+					<xsd:annotation>
+						<xsd:documentation>				Codigo del juzgado.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:restriction base="xsd:string"/>
+				</xsd:simpleType>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="AdditionalAttachment">
+		<xsd:annotation>
+			<xsd:documentation>				Elemento que contiene el archivo y su nombre.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="Attachment" type="xsd:base64Binary" minOccurs="0"/>
+			<xsd:element name="FileName" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="Comments" type="xsd:string" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalHeaderParameters">
+		<xsd:annotation>
+			<xsd:documentation>				Parametros nacionales de la cabecera</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="rDHWarrant" type="RDHWarrant" minOccurs="0"/>
+			<xsd:element name="courtInformation" type="CourtInformation" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RetainedDataHeader">
+		<xsd:annotation>
+			<xsd:documentation>				Cabecera Retencion Datos</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="requestID" type="RequestID"/>
+			<xsd:element name="cSPID" type="CSPID"/>
+			<xsd:element name="timeStamp" type="GeneralizedTime"/>
+			<xsd:element name="nationalHeaderParameters" type="NationalHeaderParameters" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="MultimediaSubscriberID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -- </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="MultimediaAuthID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -- Bloque Servicios Multimedia Sincronos - Identificador unico</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="MultimediaDeviceID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -- Bloque Servicios Multimedia Sincronos - Identificador de dispositivo</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="MultimediaProviderID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -- Bloque Servicios Multimedia Sincronos - Identificador unico para el proveedor de acceso a la red, e.g. company name or company registration number.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="MultimediaServiceID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -- Bloque Servicios Multimedia Sincronos - </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="MultimediaSubscription">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -- Bloque Servicios Multimedia Sincronos -Description of the subscription to a Multimedia.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="multimediaServiceID" type="MultimediaServiceID" minOccurs="0"/>
+			<xsd:element name="multimediaNetworkProviderID" type="MultimediaProviderID" minOccurs="0"/>
+			<xsd:element name="multimediaAuthID" type="MultimediaAuthID" minOccurs="0"/>
+			<xsd:element name="options" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="installationAddress" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="fixIpAddress" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="imsi" type="IMSI" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="AllocatedDeviceID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING - Identificador de dispositivo asociado</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="description" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="deviceIDType" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="multimediaDeviceID" type="MultimediaDeviceID" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="AllocatedDevicesID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -Identificacadores de dispositivos asociados.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence maxOccurs="unbounded">
+			<xsd:element name="allocatedDeviceID" type="AllocatedDeviceID" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalMultimediaSubscriberInfo">
+		<xsd:annotation>
+			<xsd:documentation/>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" type="CountryCode" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaSubscriberInfo">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - Information about the subscriber which is specific to multimedia services is contained in the multimediaSubscriberInfo
+structure. This is for further study.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="nationalMultimediaSubscriberInfo" type="NationalMultimediaSubscriberInfo" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="PartyIdentity">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8String OPTIONAL,-- E164 address of the node in international format, or
+-- SIP URL or TEL URL as in ETSI EN 300 356</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="ServiceID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8String OPTIONAL,-- Unique identifier for this service within the operator</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="ProviderID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8String OPTIONAL,-- Unique identifier for the service provider</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="RegisteredICCID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8String OPTIONAL,-- </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="LineStatus">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8String OPTIONAL,--CSP-specific description of current line status,-- e.g. "Active", "Ceased", etc. 
+			</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="MultimediaServiceType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="private"/>
+			<xsd:enumeration value="privatePABX"/>
+			<xsd:enumeration value="publicPayphone"/>
+			<xsd:enumeration value="geographicalfixed"/>
+			<xsd:enumeration value="geographicalindependent"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalMultimediaServices">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - NationalMultimediaServices</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" type="CountryCode" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SubscribedMultimediaServices">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - There shall be a subscribedMultimediaServices structure for each subscription the subscriber holds.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="serviceID" type="ServiceID" minOccurs="0"/>
+			<xsd:element name="providerID" type="ProviderID" minOccurs="0"/>
+			<xsd:element name="timeSpan" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="registeredIdentifiers">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyIdentity" type="PartyIdentity" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="registeredICCID" type="RegisteredICCID" minOccurs="0"/>
+			<xsd:element name="serviceType" type="MultimediaServiceType" minOccurs="0"/>
+			<xsd:element name="installationAddress" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="connectionDate" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="iMSI" type="IMSI" minOccurs="0"/>
+			<xsd:element name="carrierPreselect" type="xsd:boolean" minOccurs="0"/>
+			<xsd:element name="lineStatus" type="LineStatus" minOccurs="0"/>
+			<xsd:element name="nationalMultimediaServices" type="NationalMultimediaServices" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaSubscriber">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - Subscriptor</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="subscriberID" type="MultimediaSubscriberID" minOccurs="0"/>
+			<xsd:element name="genericSubscriberInfo" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:element name="multimediaSubscriberInfo" type="MultimediaSubscriberInfo" minOccurs="0"/>
+			<xsd:element name="subscribedMultimediaServices" type="SubscribedMultimediaServices" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="DNSAddress">
+		<xsd:annotation>
+			<xsd:documentation>				IP servidores DNS</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="addressType" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="unknown"/>
+						<xsd:enumeration value="internal"/>
+						<xsd:enumeration value="external"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="ipAddress" type="IPAddress" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaAssignedAddress">
+		<xsd:annotation>
+			<xsd:documentation>				IPs asignadas</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="addressType" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="unknown"/>
+						<xsd:enumeration value="internal"/>
+						<xsd:enumeration value="external"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="ipAddress" type="IPAddress" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="MultimediaNwElementID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - Identificador del servidor de acceso a la red</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="ContentServerID">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -- Bloque Servicios Multimedia Sincronos - Id. de los Servidores de Contenido accedidos</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="id" type="xsd:string"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaAccessAddresses">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos -Servidores de contenidos accedidos</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="MultimediaAccessAddress" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="addressSet" type="IPAddress" minOccurs="0"/>
+						<xsd:element name="addressRange" type="IPRange" minOccurs="0"/>
+						<xsd:element name="addressMask" type="IPMask" minOccurs="0"/>
+						<xsd:element name="portNumber" type="xsd:integer" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaAccessServices">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos -Servicios accedidos</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="MultimediaAccessService" type="xsd:string"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="CsyContentsNames">
+		<xsd:annotation>
+			<xsd:documentation>				Nombre de contenidos descargados</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="CsyContentName" type="xsd:string"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="MultimediaCommunicationType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Multimedia - Tipo de comunicacion. </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="multimediaFixed"/>
+			<xsd:enumeration value="multimediaWireless"/>
+			<xsd:enumeration value="multimediaNetworkIndependent"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="MultimediaBearerService">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Multimedia -  </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="speech"/>
+			<xsd:enumeration value="data"/>
+			<xsd:enumeration value="fax"/>
+			<xsd:enumeration value="video"/>
+			<xsd:enumeration value="emergencyCall"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="QualityOfService">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Multimedia - Free text description of the invoked quality of service. </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="MultimediaCallID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Multimedia - UTF8String. </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalMultimediaMediaComponent">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - NationalMultimediaMediaComponent</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" type="CountryCode" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MediaComponent">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - MediaComponent.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="time" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="mediaName" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="mediaDescription" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="mediaInitiator" type="PartyIdentity" minOccurs="0"/>
+			<xsd:element name="accessCorrelationID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="nationalMultimediaMediaComponent" type="NationalMultimediaMediaComponent" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MediaComponents">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - Secuencia de MediaComponent.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence maxOccurs="unbounded">
+			<xsd:element name="mediaComponent" type="MediaComponent" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="MultimediaPartyRole">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Multimedia -  MultimediaPartyRole. </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="calling"/>
+			<xsd:enumeration value="calledAssertedIdentity"/>
+			<xsd:enumeration value="calledApplicationServer"/>
+			<xsd:enumeration value="originalCalled"/>
+			<xsd:enumeration value="redirecting"/>
+			<xsd:enumeration value="multimediaNetworkIndependent"/>
+			<xsd:enumeration value="directory"/>
+			<xsd:enumeration value="broadcastReceiver"/>
+			<xsd:enumeration value="broadcastSender"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalMultimediaPartyInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - NationalMultimediaPartyInformation</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" type="CountryCode" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="ImsServiceInfo">
+		<xsd:sequence>
+			<xsd:element name="serviceData" type="xsd:hexBinary" minOccurs="0"/>
+			<xsd:element name="serviceType" type="xsd:integer" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalMultimediaServiceUsage">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - NationalMultimediaServiceUsage. </xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" type="CountryCode" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="ImsInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - ImsInformation</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="service" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="session"/>
+						<xsd:enumeration value="message"/>
+						<xsd:enumeration value="refer"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="roleOfNode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="originating"/>
+						<xsd:enumeration value="terminating"/>
+						<xsd:enumeration value="proxy"/>
+						<xsd:enumeration value="b2bua"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="serviceInfo" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="imsServiceInfo" type="ImsServiceInfo" minOccurs="0"/>
+						<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaPartyInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - MultimediaPartyInformation - SEQUENCE OF MultimediaPartyInformation OPTIONAL,-- This parameter provides the concerned party (Originating, Terminating or -- forwarded party), the identity(ies) of the party and all the information -- provided by the party.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="partyRole" type="MultimediaPartyRole" minOccurs="0"/>
+			<xsd:element name="partyIdentity" type="PartyIdentity" minOccurs="0"/>
+			<xsd:element name="subscriberID" type="MultimediaSubscriberID" minOccurs="0"/>
+			<xsd:element name="communicationTime" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="iCCID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="iMSI" type="IMSI" minOccurs="0"/>
+			<xsd:element name="naturedOfAddress" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="uRI" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="partyNumber" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="naAssignedAddress" type="NAAssignedAddress" minOccurs="0"/>
+			<xsd:element name="forwardedTransferredIdentifier" type="PartyIdentity" minOccurs="0"/>
+			<xsd:element name="terminatingTransferredIdentifier" type="PartyIdentity" minOccurs="0"/>
+			<xsd:element name="nationalMultimediaPartyInformation" type="NationalMultimediaPartyInformation" minOccurs="0"/>
+			<xsd:element name="userAgent" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="octetsUploaded" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="octetsDownloaded" type="xsd:integer" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaServiceUsage">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos -Uso del servicio.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="partyInformation">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="multimediaPartyInformation" type="MultimediaPartyInformation" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="communicationTime" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="reasonCause" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="communicationType" type="MultimediaCommunicationType" minOccurs="0"/>
+			<xsd:element name="bearerService" type="MultimediaBearerService" minOccurs="0"/>
+			<xsd:element name="qualityOfService" type="QualityOfService" minOccurs="0"/>
+			<xsd:element name="ringDuration" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="callID" type="MultimediaCallID" minOccurs="0"/>
+			<xsd:element name="originalCallID" type="MultimediaCallID" minOccurs="0"/>
+			<xsd:element name="callState" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="bNotReached"/>
+						<xsd:enumeration value="bAlert"/>
+						<xsd:enumeration value="bAnswered"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="answerTime" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="contentType" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="mediaComponents">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="mediaComponents" type="MediaComponents" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="imsInformation" type="ImsInformation" minOccurs="0"/>
+			<xsd:element name="nationalMultimediaServiceUsage" type="NationalMultimediaServiceUsage" minOccurs="0"/>
+			<xsd:element name="serviceID" type="MultimediaServiceID" minOccurs="0"/>
+			<xsd:element name="providerID" type="MultimediaProviderID" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalMultimediaBillingDetails">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - Parametros nacionales de detalles del pago</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="linestatus" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="trafficstatus" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="subscriberIdentification" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="MultimediaBillingIdentifier">
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalMultimediaBillingRecords">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos - NationalMultimediaBillingRecords </xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" type="CountryCode" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaBillingRecords">
+		<xsd:sequence>
+			<xsd:element name="time" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="place" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="amount" type="xsd:double" minOccurs="0"/>
+			<xsd:element name="currency" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="3"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="method" minOccurs="0">
+				<xsd:simpleType>
+    				<xsd:restriction base="xsd:string">
+	    				<xsd:enumeration value="Prepago"/>
+		    			<xsd:enumeration value="Postpago"/>
+			   	  </xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="nationalMultimediaBillingRecords" type="NationalMultimediaBillingRecords" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaBillingDetails">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos -Informacion acerca de los detalles del pago.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="subscriberID" type="MultimediaSubscriberID" minOccurs="0"/>
+			<xsd:element name="serviceID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="billingAddress" type="ContactDetails" minOccurs="0"/>
+			<xsd:element name="billingIdentifier" type="MultimediaBillingIdentifier" minOccurs="0"/>
+			<xsd:element name="billingRecords" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="multimediaBillingRecords" type="MultimediaBillingRecords" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="nationalMultimediaBillingDetails" type="NationalNABillingDetails" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaNwElement">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Servicios Multimedia Sincronos -Elementos de red.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaDevice">
+		<xsd:annotation>
+			<xsd:documentation>				Implicit through service usage or subscriber data. Since this is CPE, the identity of which will not be known except in conjunction with usage, it is not relevant to query about it independently.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MultimediaRecord">
+		<xsd:annotation>
+			<xsd:documentation>				Registro de Servicios Multimedia Sincronos -</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="multimediaSubscriber" type="MultimediaSubscriber"/>
+			<xsd:element name="multimediaBillingDetails" type="MultimediaBillingDetails"/>
+			<xsd:element name="multimediaServiceUsage" type="MultimediaServiceUsage"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RetainedDataRecord">
+		<xsd:annotation>
+			<xsd:documentation>				Registro Retencion Datos</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="telephonyRecord" type="TelephonyRecord" minOccurs="0"/>
+			<xsd:element name="messageRecord" type="MessageRecord" minOccurs="0"/>
+			<xsd:element name="multimediaRecord" type="MultimediaRecord" minOccurs="0"/>
+			<xsd:element name="networkAccess" type="NetworkAccessRecord" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="RequestConstraints">
+		<xsd:annotation>
+			<xsd:documentation>				Restricciones de la solicitud</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="equals" type="RetainedDataRecord" minOccurs="0"/>
+			<xsd:element name="notEqualTo" type="RetainedDataRecord" minOccurs="0"/>
+			<xsd:element name="lessThan" type="RetainedDataRecord" minOccurs="0"/>
+			<xsd:element name="lessThanOrEqualTo" type="RetainedDataRecord" minOccurs="0"/>
+			<xsd:element name="greaterThan" type="RetainedDataRecord" minOccurs="0"/>
+			<xsd:element name="greaterThanOrEqualTo" type="RetainedDataRecord" minOccurs="0"/>
+			<xsd:element name="startsWith" type="RetainedDataRecord" minOccurs="0"/>
+			<xsd:element name="endsWith" type="RetainedDataRecord" minOccurs="0"/>
+			<xsd:element name="isAMemberOf" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="RetainedDataRecord" type="RetainedDataRecord"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RequestMessage">
+		<xsd:annotation>
+			<xsd:documentation>				Mensaje de solicitud</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="requestPriority" type="RequestPriority"/>
+			<xsd:element name="requestParameters" type="RequestConstraints"/>
+			<xsd:element name="deliveryPointHIB" type="DeliveryPointHIB" minOccurs="0"/>
+			<xsd:element name="nationalRequestParameters" type="NationalRequestParameters" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RequestAcknowledgement">
+		<xsd:annotation>
+			<xsd:documentation>				Acuse de recibo de la solicitud</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="suggestedCompletionTime" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="GeneralizedTime"/>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="FurtherInformation">
+		<xsd:sequence>
+			<xsd:element name="information" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:maxLength value="500"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>		
+			
+			<xsd:element name="contactInformation" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NULL" final="#all"/>
+	<xsd:complexType name="ResponseStatus">
+		<xsd:annotation>
+			<xsd:documentation>				Every response shall have a ResponseStatus. The response status will define whether it is complete or incomplete. In addition, for Authorized-Organization-initiated situations, it is possible to indicate a status of Unavailable</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="responseComplete" type="NULL" minOccurs="0"/>
+			<xsd:element name="responseIncomplete" type="NULL" minOccurs="0"/>
+			<xsd:element name="responseUnavailable" type="NULL" minOccurs="0"/>
+			<xsd:element name="responseFailed" type="FurtherInformation" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="AdditionalInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion adicional</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="contactInformation" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="otherInformation" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="ResponseRecord">
+		<xsd:annotation>
+			<xsd:documentation>				Registro repuesta</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="recordNumber" type="xsd:integer"/>
+			<xsd:element name="recordPayload" type="RetainedDataRecord"/>
+			<xsd:element name="additionalInformation" type="AdditionalInformation" minOccurs="0"/>
+			<xsd:element name="nationalRecordPayload" type="NationalRecordPayload" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="ResponseMessage">
+		<xsd:annotation>
+			<xsd:documentation>				Mensaje de Respuesta</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="responseStatus" type="ResponseStatus"/>
+			<xsd:element name="responsePayload" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="ResponseRecord" type="ResponseRecord"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="nationalResponsePayload" type="NationalResponsePayload" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="GetStatusMessage">
+		<xsd:annotation>
+			<xsd:documentation>				Obtener mensage de estado</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="RequestNumber" type="RequestNumber"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RequestStatus">
+		<xsd:annotation>
+			<xsd:documentation>				Peticion de estado</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="Ready" type="NULL" minOccurs="0"/>
+			<xsd:element name="Delivered" type="NULL" minOccurs="0"/>
+			<xsd:element name="notReady" type="NULL" minOccurs="0"/>
+			<xsd:element name="error" type="FurtherInformation" minOccurs="0"/>
+			<xsd:element name="invalidRequestID" type="NULL" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="StatusResponse">
+		<xsd:annotation>
+			<xsd:documentation>				Respuesta de estado</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="requestNumber" type="RequestNumber"/>
+			<xsd:element name="requestStatus" type="RequestStatus"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="StatusMessage">
+		<xsd:annotation>
+			<xsd:documentation>				Mensaje de estado</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="StatusResponse" type="StatusResponse"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RetainedDataPayload">
+		<xsd:choice>
+			<xsd:element name="requestMessage" type="RequestMessage"/>
+			<xsd:element name="requestAcknowledgement" type="RequestAcknowledgement"/>
+			<xsd:element name="responseMessage" type="ResponseMessage"/>
+			<xsd:element name="responseAcknowledgement" type="ResponseAcknowledgement"/>
+			<xsd:element name="errorMessage" type="FurtherInformation"/>
+			<xsd:element name="cancelMessage" type="CancelMessage"/>
+			<xsd:element name="cancelAcknowledgement" type="CancelAcknowledgement"/>
+			<xsd:element name="getStatusMessage" type="GetStatusMessage"/>
+			<xsd:element name="statusMessage" type="StatusMessage"/>
+			<xsd:element name="getResultsMessage" type="GetResultsMessage"/>
+			<xsd:element name="nationalRetainedDataPayload" type="NationalRetainedDataPayload"/>
+			<xsd:any namespace="##other" processContents="lax"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="RDHAdditionalDocumentBinMessage">
+		<xsd:annotation>
+			<xsd:documentation>Mensaje con documento adicional para varios formatos PDF,XLS,DOC</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="documentBin" type="xsd:hexBinary" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RDHAdditionalDocumentStrMessage">
+		<xsd:annotation>
+			<xsd:documentation>Mensaje con documento adicional con formato String como XML</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="documentStr" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalRetainedDataPayload">
+		<xsd:sequence>
+			<xsd:element name="rDHAdditionalDocumentBinMessage" type="RDHAdditionalDocumentBinMessage"/>
+			<xsd:element name="rDHAdditionalDocumentStrMessage" type="RDHAdditionalDocumentStrMessage"/>
+			<xsd:any namespace="##other" processContents="lax"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="TelephonySubscriberId">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8STRING -- Bloque Telephony - Identificador unico para TelephonySubscriber</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="TelephonySubscriberInfo" final="#all">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Informacion especifica sobre TelephonySubscriber</xsd:documentation>
+		</xsd:annotation>
+	</xsd:complexType>
+	<xsd:simpleType name="BillingIdentifier">
+		<xsd:annotation>
+			<xsd:documentation>				UTF8String - Used to correlate billing information</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:hexBinary">
+			<xsd:maxLength value="2"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="TelephonyServiceType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Tipo de servicio Telefonico. A??adido a la definici??n de ETSI, el valor de virtualPhone.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="private"/>
+			<xsd:enumeration value="privatePABX"/>
+			<xsd:enumeration value="publicPayphone"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="TelephonyCommunicationType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Tipo de comunicacion telefonica</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="telephonyFixedCS"/>
+			<xsd:enumeration value="telephonyWirelessCS"/>
+			<xsd:enumeration value="sMS"/>
+			<xsd:enumeration value="mMS"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="TelephonyBearerService">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Servicio utilizado en la llamada: speech, data, fax.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="speech"/>
+			<xsd:enumeration value="data"/>
+			<xsd:enumeration value="fax"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="TelephonyEventType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Tipo de evento telefonico.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="basicEventType" type="BasicEventType" minOccurs="0"/>
+			<xsd:element name="callConferenceEventType" type="CallConferenceEventType" minOccurs="0"/>
+			<xsd:element name="callForwardingEventType" type="CallForwardingEventType" minOccurs="0"/>
+			<xsd:element name="messagingEventType" type="MessagingEventType" minOccurs="0"/>
+			<xsd:element name="prepayServiceEventType" type="PrepayServiceEventType" minOccurs="0"/>
+			<xsd:element name="nationalTelephonyEventType" type="NationalTelephonyEventType" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:simpleType name="BasicEventType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Posibles elementos de llamadas basicas.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="handover"/>
+			<xsd:enumeration value="hold"/>
+			<xsd:enumeration value="retrieve"/>
+			<xsd:enumeration value="suspend"/>
+			<xsd:enumeration value="resume"/>
+			<xsd:enumeration value="ect"/>
+			<xsd:enumeration value="mpty"/>
+			<xsd:enumeration value="mptyHold"/>
+			<xsd:enumeration value="mptyRetrieve"/>
+			<xsd:enumeration value="mptySplit"/>
+			<xsd:enumeration value="uus1"/>
+			<xsd:enumeration value="uus2"/>
+			<xsd:enumeration value="uus3"/>
+			<xsd:enumeration value="serviceSpeech"/>
+			<xsd:enumeration value="serviceFax"/>
+			<xsd:enumeration value="tpyInvoke"/>
+			<xsd:enumeration value="tpyPrivateComm"/>
+			<xsd:enumeration value="serviceActivation"/>
+			<xsd:enumeration value="transit"/>
+			<xsd:enumeration value="mSOriginating"/>
+			<xsd:enumeration value="callForwarding"/>
+			<xsd:enumeration value="mSTerminating"/>
+			<xsd:enumeration value="callAttempt"/>
+			<xsd:enumeration value="callStart"/>
+			<xsd:enumeration value="callEnd"/>
+			<xsd:enumeration value="cliWithheld"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="CallForwardingEventType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Posibles eventos de llamadas con desvios.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="cfuActivation"/>
+			<xsd:enumeration value="cfuModification"/>
+			<xsd:enumeration value="cfuDe-activation"/>
+			<xsd:enumeration value="cfcNoReplyActivation"/>
+			<xsd:enumeration value="cfcNoReplyModification"/>
+			<xsd:enumeration value="cfcNoReplyDe-activation"/>
+			<xsd:enumeration value="cfcBusyActivation"/>
+			<xsd:enumeration value="cfcBusyModification"/>
+			<xsd:enumeration value="cfcBusyDe-activation"/>
+			<xsd:enumeration value="cfcOutOfRangeActivation"/>
+			<xsd:enumeration value="cfcOutOfRangeModification"/>
+			<xsd:enumeration value="cfcOutOfRangeDe-activation"/>
+			<xsd:enumeration value="cfcUnavailableActivation"/>
+			<xsd:enumeration value="cfcUnavailableModification"/>
+			<xsd:enumeration value="cfcUnavailableDe-activation"/>
+			<xsd:enumeration value="cfuFaxActivation"/>
+			<xsd:enumeration value="cfuFaxModification"/>
+			<xsd:enumeration value="cfuFaxDe-activation"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="CallConferenceEventType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Posibles eventos de llamadas con conferencia.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="confBeginSeizure"/>
+			<xsd:enumeration value="confAdd"/>
+			<xsd:enumeration value="confSplit"/>
+			<xsd:enumeration value="confIsolate"/>
+			<xsd:enumeration value="confReattach"/>
+			<xsd:enumeration value="confDrop"/>
+			<xsd:enumeration value="confBeginActive"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="MessagingEventType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Posibles eventos de llamadas con mensajes.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="mSOriginatingSMSinMSC"/>
+			<xsd:enumeration value="mSTerminatingSMSinMSC"/>
+			<xsd:enumeration value="shortMessageDelivery"/>
+			<xsd:enumeration value="mMMessage"/>
+			<xsd:enumeration value="mMNotification"/>
+			<xsd:enumeration value="mMDeliveryReport"/>
+			<xsd:enumeration value="mMReadReply"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="PrepayServiceEventType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Posibles eventos de llamadas de prepago</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="serviceActivation"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalTelephonyEventType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Posibles eventos nacionales</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="TelephonyPartyRole">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony -</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="originating-Party"/>
+			<xsd:enumeration value="terminating-Party"/>
+			<xsd:enumeration value="forwarded-to-Party"/>
+			<xsd:enumeration value="originalCalled"/>
+			<xsd:enumeration value="redirecting"/>
+			<xsd:enumeration value="connected"/>
+			<xsd:enumeration value="userProvidedCalling"/>
+			<xsd:enumeration value="roaming"/>
+			<xsd:enumeration value="translated"/>
+			<xsd:enumeration value="singlePersonalNumber"/>
+			<xsd:enumeration value="smsOriginator"/>
+			<xsd:enumeration value="smsRecipient"/>
+			<xsd:enumeration value="smsOriginatorTrn"/>
+			<xsd:enumeration value="smsRecipientTrn"/>
+			<xsd:enumeration value="mmsOriginator"/>
+			<xsd:enumeration value="mmsRecipient"/>
+			<xsd:enumeration value="mmsOriginatorTrn"/>
+			<xsd:enumeration value="mmsRecipientTrn"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="TelephonyDeviceID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Identificador unico para el dispositivo telefonico.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:hexBinary"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="TelephonyNetworkID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Identificador unico para el elemento de red.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:hexBinary"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="PartyNumber">
+		<xsd:annotation>
+			<xsd:documentation>				Numero telefonico de interes en la llamada</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="TelephoneNumber">
+		<xsd:annotation>
+			<xsd:documentation/>
+		</xsd:annotation>
+		<xsd:restriction base="PartyNumber"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="IMEI">
+		<xsd:annotation>
+			<xsd:documentation>				Imei</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:minLength value="14"/>
+			<xsd:maxLength value="20"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="IMSI">
+		<xsd:annotation>
+			<xsd:documentation>				Imsi</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:minLength value="14"/>
+			<xsd:maxLength value="20"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="SubscribedTelephonyServices">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony --- a subscriber (or account) may have more than one service listed against then</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="serviceID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="providerID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="timeSpan" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="registeredNumbers" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="PartyNumber" type="PartyNumber"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="registeredICCID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="serviceType" type="TelephonyServiceType" minOccurs="0"/>
+			<xsd:element name="installationAddress" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="connectionDate" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="iMSI" type="IMSI" minOccurs="0"/>
+			<xsd:element name="carrierPreselect" type="xsd:boolean" minOccurs="0"/>
+			<xsd:element name="lineStatus" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="allocatedDeviceIDs" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="TelephonyDeviceID" type="TelephonyDeviceID"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="pUKCode" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="pUK2Code" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="iMEI" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="IMEI" type="IMEI"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="nationalTelephonySubscriptionInfo" type="NationalTelephonySubscriptionInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonySubscriptionInfo">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony -</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonySubscriber">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony -Subscriber ID, name address phone number (originating/terminating), national registration identifier. El elemento "subscriberID" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="subscriberID" type="TelephonySubscriberId" minOccurs="0"/>
+			<xsd:element name="genericSubscriberInfo" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:element name="telephonySubscriberInfo" type="TelephonySubscriberInfo" minOccurs="0"/>
+			<xsd:element name="subscribedTelephonyServices" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="SubscribedTelephonyServices" type="SubscribedTelephonyServices"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="nationalTelephonySubscriberInfo" type="NationalTelephonySubscriberInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonySubscriberInfo">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony -</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="countryCode">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="roaming" type="xsd:boolean" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="BillingRecords">
+		<xsd:annotation>
+			<xsd:documentation>				Registro de pagos</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="time" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="place" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="amount" type="xsd:double" minOccurs="0"/>
+			<xsd:element name="currency" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="3"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="method" minOccurs="0">
+				<xsd:simpleType>
+    				<xsd:restriction base="xsd:string">
+	    				<xsd:enumeration value="Prepago"/>
+		    			<xsd:enumeration value="Postpago"/>
+			   	  </xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="nationalTelephonyBillingRecords" type="NationalTelephonyBillingRecords" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="CashPayment">
+		<xsd:annotation>
+			<xsd:documentation>				Pago en efectivo.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="placePayment" type="AddressInformation" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="PaymentMethod">
+		<xsd:annotation>
+			<xsd:documentation>				Metodo de pago ( domiciliado, targeta, efectivo).</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="directDebitBank" type="DirectDebitBank" minOccurs="0"/>
+			<xsd:element name="cardPayment" type="CardPayment" minOccurs="0"/>
+			<xsd:element name="cashPayment" type="CashPayment" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonyBillingRecords">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="paymentMethod" type="PaymentMethod" minOccurs="0"/>
+			<xsd:element name="rechargeRecord" type="RechargeRecord" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="BankInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion de la entidad Bancaria.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="bankName" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="bankOffice" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="bankAddress" type="AddressInformation" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RechargeRecord">
+		<xsd:sequence>
+			<xsd:element name="rechargeSalePoint" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="rechargeDate" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="rechargePaymentMethod" type="PaymentMethod" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="AccountNumber">
+		<xsd:annotation>
+			<xsd:documentation>				Define una serie numerica de al menos 20 digitos de longitud.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:pattern value="[0-9]{20}([0-9])*"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="DirectDebitBank">
+		<xsd:annotation>
+			<xsd:documentation>				Pago domiciliado.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="bankInformation" type="BankInformation" minOccurs="0"/>
+			<xsd:element name="accountNumber" type="AccountNumber" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="CardPayment">
+		<xsd:annotation>
+			<xsd:documentation>				Pago con targeta.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="cardType" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="cardNumber" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="cardIssuer" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="bankInformation" type="BankInformation" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonyBillingDetails">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Detalles del pago</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="subscriberID" type="TelephonySubscriberId" minOccurs="0"/>
+			<xsd:element name="serviceID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="billingAddress" type="ContactDetails" minOccurs="0"/>
+			<xsd:element name="billingIdentifier" type="BillingIdentifier" minOccurs="0"/>
+			<xsd:element name="billingRecords" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="BillingRecords" type="BillingRecords"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="nationalTelephonyBillingDetails" type="NationalTelephonyBillingDetails" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonyBillingDetails">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="userIdentification" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:element name="targetNumber" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="targetIMEI" type="IMEI" minOccurs="0"/>
+			<xsd:element name="targetIMSI" type="IMSI" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonyLocation">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Localizacion</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="telephonyNetworkID" type="TelephonyNetworkID" minOccurs="0"/>
+			<xsd:element name="timeSpan" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="nationalTelephonyLocation" type="NationalTelephonyLocation" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonyLocation">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="nationalLocation" type="Location" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonyPartyInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Los elementos "partyRole", "patyNumber", "deviceID" e "iMSI" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="partyRole" type="TelephonyPartyRole" minOccurs="0"/>
+			<xsd:element name="partyNumber" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="subscriberID" type="TelephonySubscriberId" minOccurs="0"/>
+			<xsd:element name="deviceID" type="TelephonyDeviceID" minOccurs="0"/>
+			<xsd:element name="locations" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="TelephonyLocation" type="TelephonyLocation"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="communicationTime" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="iCCID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="iMSI" type="IMSI" minOccurs="0"/>
+			<xsd:element name="natureOfAddress" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="forwardedTransferredNumber" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="terminatingTransferredNumber" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="emailAddress" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="iMEI" type="IMEI" minOccurs="0"/>
+			<xsd:element name="detailedLocation" type="TelephonyNetworkElement" minOccurs="0"/>
+			<xsd:element name="nationalTelephonyPartyInformation" type="NationalTelephonyPartyInformation" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonyPartyInformation">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="userIdentification" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonyEventInformation">
+		<xsd:sequence>
+			<xsd:element name="time" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="type" type="TelephonyEventType" minOccurs="0"/>
+			<xsd:element name="party" type="TelephonyPartyRole" minOccurs="0"/>
+			<xsd:element name="location" type="TelephonyLocation" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SmsInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion SMS</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="smsEvent" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="shortMessage"/>
+						<xsd:enumeration value="shortPartMessage"/>
+						<xsd:enumeration value="compositeMessage"/>
+						<xsd:enumeration value="notificationMessage"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="smsType" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="deliverSCtoMS"/>
+						<xsd:enumeration value="deliverReportMStoSC"/>
+						<xsd:enumeration value="statusReportSCtoMS"/>
+						<xsd:enumeration value="commandMStoSC"/>
+						<xsd:enumeration value="submitMStoSC"/>
+						<xsd:enumeration value="submitReportSCtoMS"/>
+						<xsd:enumeration value="reservedMTIValue"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="smsStatus" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="delivered"/>
+						<xsd:enumeration value="expired"/>
+						<xsd:enumeration value="deleted"/>
+						<xsd:enumeration value="replaced"/>
+						<xsd:enumeration value="submitted"/>
+						<xsd:enumeration value="incomplete-submission"/>
+						<xsd:enumeration value="incomplete-delivery"/>
+						<xsd:enumeration value="undeliverable"/>
+						<xsd:enumeration value="passed-on"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="smsCmRefNr" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:minLength value="1"/>
+						<xsd:maxLength value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="smsNumOfSM" type="xsd:unsignedShort" minOccurs="0"/>
+			<xsd:element name="smsNotifyInd" type="xsd:boolean" minOccurs="0"/>
+			<xsd:element name="smsProtocolId" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:length value="1"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MmsInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion MMS</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="mmsEvent" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="message"/>
+						<xsd:enumeration value="notificationMessage"/>
+						<xsd:enumeration value="deliveryReportMessage"/>
+						<xsd:enumeration value="readReplyMessage"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="mmsStatus" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="delivered"/>
+						<xsd:enumeration value="expired"/>
+						<xsd:enumeration value="deleted"/>
+						<xsd:enumeration value="replaced"/>
+						<xsd:enumeration value="submitted"/>
+						<xsd:enumeration value="undeliverable"/>
+						<xsd:enumeration value="passed-on"/>
+						<xsd:enumeration value="delivery-rejection"/>
+						<xsd:enumeration value="delivery-forward"/>
+						<xsd:enumeration value="delivery-copy"/>
+						<xsd:enumeration value="submission-rejection"/>
+						<xsd:enumeration value="submission-failure"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="mmsNotifInd" type="xsd:boolean" minOccurs="0"/>
+			<xsd:element name="mmsMsgMod" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="none"/>
+						<xsd:enumeration value="modified"/>
+						<xsd:enumeration value="stripped"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonyServiceUsage">
+		<xsd:annotation>
+			<xsd:documentation>				Numero telefonico ( origen/destino ). Los elementos "partyInformation" y "communicationTime" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="partyInformation" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="TelephonyPartyInformation" type="TelephonyPartyInformation"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="communicationTime" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="eventInformation" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="TelephonyEventInformation" type="TelephonyEventInformation"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="endReason" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="communicationType" type="TelephonyCommunicationType" minOccurs="0"/>
+			<xsd:element name="bearerService" type="TelephonyBearerService" minOccurs="0"/>
+			<xsd:element name="smsInformation" type="SmsInformation" minOccurs="0"/>
+			<xsd:element name="ringDuration" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="mmsInformation" type="MmsInformation" minOccurs="0"/>
+			<xsd:element name="nationalTelephonyServiceUsage" type="NationalTelephonyServiceUsage" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonyServiceUsage">
+		<xsd:sequence>
+			<xsd:element name="countryCode">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonyDevice">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Dispositivo. Los elementos "deviceIDType" y "telephonyDeviceID" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="deviceIDType" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="unknown"/>
+						<xsd:enumeration value="imei"/>
+						<xsd:enumeration value="macAddress"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="telephonyDeviceID" type="TelephonyDeviceID" minOccurs="0"/>
+			<xsd:element name="subscriberID" type="TelephonySubscriberId" minOccurs="0"/>
+			<xsd:element name="nationalTelephonyDevice" type="NationalTelephonyDevice" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonyDevice">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="TransmitterTechnology">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - .</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="gen2G"/>
+			<xsd:enumeration value="gen3G"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalTransmitterDetails">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TransmitterDetails">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - .</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="alternativeID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="beamWidth" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="radiatedPower" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="antennaHeight" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="range" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="frequency" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="technology" type="TransmitterTechnology" minOccurs="0"/>
+			<xsd:element name="nationalTransmitterDetails" type="NationalTransmitterDetails" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonyNetworkElement">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Elementos de la red telefonica. El elemento "cellInformation" es obligatorio segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="telephonyNetworkID" type="TelephonyNetworkID" minOccurs="0"/>
+			<xsd:element name="cellInformation" type="Location" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="nationalTelephonyNetworkElement" type="NationalTelephonyNetworkElement" minOccurs="0"/>
+			<xsd:element name="transmitterDetails" type="TransmitterDetails" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalTelephonyNetworkElement">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="radio" type="xsd:float" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TelephonyRecord">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Telephony - Registro de telefonia</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="telephonySubscriber" type="TelephonySubscriber" minOccurs="0"/>
+			<xsd:element name="telephonyBillingDetails" type="TelephonyBillingDetails" minOccurs="0"/>
+			<xsd:element name="telephonyServiceUsage" type="TelephonyServiceUsage" minOccurs="0"/>
+			<xsd:element name="telephonyDevice" type="TelephonyDevice" minOccurs="0"/>
+			<xsd:element name="telephonyNetworkElement" type="TelephonyNetworkElement" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="GenericSubscriberInfo">
+		<xsd:annotation>
+			<xsd:documentation>				Estructura que encapsula la informacion de un subscriptor de manera generica.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="organizationInfo" type="OrganizationInfo" minOccurs="0"/>
+			<xsd:element name="individualInfo" type="IndividualInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="OrganizationInfo">
+		<xsd:annotation>
+			<xsd:documentation>				Informaci??n de organizaci??n. Los elementos "name" y "contactDetails" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="name" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="contactDetails" type="ContactDetails" minOccurs="0"/>
+			<xsd:element name="nationalRegistrationType" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="nationalRegistrationID" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="ContactDetails">
+		<xsd:annotation>
+			<xsd:documentation>				Detalles de contacto.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="address" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="emailAddress" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="contactNumber" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="PartyNumber" type="PartyNumber" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="additionalEmailaddress" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="emailAddress" type="xsd:string" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="AddressInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion de la direcci??n.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="flatNumber" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="buildingName" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="buildingNumber" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="streetName" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="poBox" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="postalCode" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="region" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="province" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="language" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="city" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="country" type="CountryCode" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TimeSpan">
+		<xsd:annotation>
+			<xsd:documentation>				Fecha y hora de inicio - Fecha y hora de fin.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="startTime" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="endTime" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="durationTime" type="xsd:integer" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="IndividualInfo">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion Individualizada. Los elementos "name" y "contactAddress" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="name" type="PersonName" minOccurs="0"/>
+			<xsd:element name="contactAddress" type="ContactDetails" minOccurs="0"/>
+			<xsd:element name="dateOfBirth" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="gender" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="male"/>
+						<xsd:enumeration value="female"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="authenticationInfo" type="AuthenticationInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="AuthenticationInfo">
+		<xsd:sequence>
+			<xsd:element name="authenticationType" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="authenticationNumber" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="PersonName">
+		<xsd:annotation>
+			<xsd:documentation>				Firstname-&gt;nombre, middleNames-&gt;segundo nombre, surname-&gt;apellido 1, secondsurname-&gt;apellido 2</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="salutation" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="surname" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="surnamePrefix" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="surnameSuffix" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="middleNames" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="firstname" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="secondsurname" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="secondsurnamePrefix" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="secondsurnameSuffix" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="MapDatum">
+		<xsd:annotation>
+			<xsd:documentation>				Marco de referencia geodesico de las coordenadas UTM.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="wGS84"/>
+			<xsd:enumeration value="wGS72"/>
+			<xsd:enumeration value="eD50"/>
+			<xsd:enumeration value="rD"/>
+			<xsd:enumeration value="potsdamDatum"/>
+			<xsd:enumeration value="datumAustria"/>
+			<xsd:enumeration value="eTRS89"/>
+			<xsd:enumeration value="nAD27"/>
+			<xsd:enumeration value="oSGB36"/>
+			<xsd:enumeration value="oSNI52"/>
+			<xsd:enumeration value="tM65"/>
+			<xsd:enumeration value="iTM"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="GSMLocation">
+		<xsd:annotation>
+			<xsd:documentation>				Location gsm.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="geoCoordinates" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="latitude" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="10"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="longitude" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="11"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="mapDatum" type="MapDatum" minOccurs="0"/>
+						<xsd:element name="azimuth" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:unsignedShort">
+									<xsd:minInclusive value="0"/>
+									<xsd:maxInclusive value="359"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="utmCoordinates" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="utm_Zone" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="3"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="utm_East" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="6"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="utm_North" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="7"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="mapDatum" type="MapDatum" minOccurs="0"/>
+						<xsd:element name="azimuth" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:unsignedShort">
+									<xsd:minInclusive value="0"/>
+									<xsd:maxInclusive value="359"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="utmRefCoordinates" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="utm_GridZone" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:unsignedShort">
+									<xsd:minInclusive value="1"/>
+									<xsd:maxInclusive value="60"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="utm_GridBand" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:pattern value="([C-X])"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="squareID" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:pattern value="([A-Z][A-Z])"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="numericalLocationEasting" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="5"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="numericalLocationNorthing" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="5"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="mapDatum" type="MapDatum" minOccurs="0"/>
+						<xsd:element name="azimuth" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:unsignedShort">
+									<xsd:minInclusive value="0"/>
+									<xsd:maxInclusive value="359"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="wGS84Coordinates" type="xsd:hexBinary" minOccurs="0"/>
+			<xsd:element name="geoCoordinatesDec" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="latitudeDec" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:minLength value="3"/>
+									<xsd:maxLength value="12"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="longitudeDec" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:minLength value="4"/>
+									<xsd:maxLength value="13"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="mapDatum" type="MapDatum" minOccurs="0"/>
+						<xsd:element name="azimuth" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:unsignedShort">
+									<xsd:minInclusive value="0"/>
+									<xsd:maxInclusive value="359"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="GA_Point">
+		<xsd:choice>
+			<xsd:element name="geographicalCoordinates" type="GeographicalCoordinates" minOccurs="0"/>
+			<xsd:element name="utmCoordinates" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="utm_Zone" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="3"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="utm_East" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="6"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="utm_North" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:string">
+									<xsd:length value="7"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:element name="mapDatum" type="MapDatum" minOccurs="0"/>
+						<xsd:element name="azimuth" minOccurs="0">
+							<xsd:simpleType>
+								<xsd:restriction base="xsd:unsignedShort">
+									<xsd:minInclusive value="0"/>
+									<xsd:maxInclusive value="359"/>
+								</xsd:restriction>
+							</xsd:simpleType>
+						</xsd:element>
+						<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="GeographicalCoordinates">
+		<xsd:annotation>
+			<xsd:documentation>				Coordenadas geograficas.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="latitudeSign" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="north"/>
+						<xsd:enumeration value="south"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="latitude" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:unsignedInt">
+						<xsd:minInclusive value="0"/>
+						<xsd:maxInclusive value="8388607"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="longitude" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:int">
+						<xsd:minInclusive value="-8388608"/>
+						<xsd:maxInclusive value="8388607"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="GA_PointWithUnCertainty">
+		<xsd:sequence>
+			<xsd:element name="geographicalCoordinates" type="GeographicalCoordinates" minOccurs="0"/>
+			<xsd:element name="uncertaintyCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:unsignedByte">
+						<xsd:minInclusive value="0"/>
+						<xsd:maxInclusive value="127"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="GA_Polygon_Elements">
+		<xsd:sequence>
+			<xsd:element name="geographicalCoordinates" type="GeographicalCoordinates" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="GA_Polygon">
+		<xsd:sequence maxOccurs="15">
+			<xsd:element name="GA_Polygon_Elements" type="GA_Polygon_Elements" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="UMTSLocation">
+		<xsd:annotation>
+			<xsd:documentation>				Umts location.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="point" type="GA_Point" minOccurs="0"/>
+			<xsd:element name="pointWithUnCertainty" type="GA_PointWithUnCertainty" minOccurs="0"/>
+			<xsd:element name="polygon" type="GA_Polygon" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="Location">
+		<xsd:annotation>
+			<xsd:documentation>				Localizacion de la red de acceso, si es aplicable. Los elementos "globalCellID", "gsmLocation" y "umstsLocation" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="e164_Number" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:minLength value="1"/>
+						<xsd:maxLength value="25"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="globalCellID" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:minLength value="5"/>
+						<xsd:maxLength value="20"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="rAI" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:length value="6"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="gsmLocation" type="GSMLocation" minOccurs="0"/>
+			<xsd:element name="umtsLocation" type="UMTSLocation" minOccurs="0"/>
+			<xsd:element name="sAI" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:length value="7"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="oldRAI" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:length value="6"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="postalLocation" type="AddressInformation" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MsgStoreOperation">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Manipulation of a message store. Los elementos "dateTime", "subscriberID", "operation", "senderAddress", "recipients" y "clientID" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="dateTime" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="subscriberID" type="MsgSubscriberID" minOccurs="0"/>
+			<xsd:element name="msgStore" type="MsgStoreID" minOccurs="0"/>
+			<xsd:element name="operation" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="connect"/>
+						<xsd:enumeration value="disconnect"/>
+						<xsd:enumeration value="retrieveMsg"/>
+						<xsd:enumeration value="partialretrieveMsg"/>
+						<xsd:enumeration value="deleteMsg"/>
+						<xsd:enumeration value="addMsg"/>
+						<xsd:enumeration value="editMsg"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="senderAddress" type="MsgAddress" minOccurs="0"/>
+			<xsd:element name="recipients" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="MsgAddress" type="MsgAddress" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="protocol" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="pop"/>
+						<xsd:enumeration value="imap"/>
+						<xsd:enumeration value="webmail"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="clientID" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="serverID" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="messageID" type="MessageID" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="IPAddress">
+		<xsd:annotation>
+			<xsd:documentation>				Direccion IP</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="iPv4BinaryAddress" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:length value="4"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="iPv6BinaryAddress" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:length value="16"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="iPTextAddress" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:minLength value="7"/>
+						<xsd:maxLength value="45"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:simpleType name="MessageID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -UTF8STRING -- Identificador unico para este mensaje</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="MsgTransmission">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Enviando un mensaje saliente, o recepcion de un mensaje entrante. Los elementos "dateTime", "subscriberID", "senderAddress", "recipients" y "clientID" son obligatorios segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="dateTime" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="subscriberID" type="MsgSubscriberID" minOccurs="0"/>
+			<xsd:element name="senderAddress" type="MsgAddress" minOccurs="0"/>
+			<xsd:element name="recipients" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="MsgAddress" type="MsgAddress" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="msgStores" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="MsgStoreID" type="MsgStoreID" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="deliveryStatus" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="unknown"/>
+						<xsd:enumeration value="succeeded"/>
+						<xsd:enumeration value="failed"/>
+						<xsd:enumeration value="retried"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="protocol" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="smtp"/>
+						<xsd:enumeration value="x400"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="clientID" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="serverID" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="messageID" type="MessageID" minOccurs="0"/>
+			<xsd:element name="sourceServerName" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="destinationServerName" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MsgServiceUsage">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Subscriber ID, sender address, recipient address</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<xsd:element name="msgTransmission" type="MsgTransmission" minOccurs="0"/>
+			<xsd:element name="msgStoreOperation" type="MsgStoreOperation" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:simpleType name="MsgProviderID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Un identificador unico.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="MsgAddress">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Messaging address, an address to which messages can be sent. In the case of Internet e-mail this will be an RFC822-style address.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="MsgStoreID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Identificador del repositorio de mensajes.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:hexBinary"/>
+	</xsd:simpleType>
+	<xsd:complexType name="MsgStore">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Detalles de un repositorio privado de mensajes asociado con este subscriptor. El elemento "aliases" es obligatorio segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="msgStoreID" type="MsgStoreID" minOccurs="0"/>
+			<xsd:element name="aliases" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="MsgAddress" type="MsgAddress"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="providerID" type="MsgProviderID" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="MsgSubscriberID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Identificador</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:hexBinary"/>
+	</xsd:simpleType>
+	<xsd:complexType name="MsgSubscriber">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email -Subscriber ID, name, address, message store ID, national registration identifier. El elemento "subscriber" es obligatorio segun estandar ETSI, CONDICIONADOS a la capacidad tecnica de la red, por lo que en la especificacion se dejan como opcionales.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="subscriberID" type="MsgSubscriberID" minOccurs="0"/>
+			<xsd:element name="msgStores" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="MsgStore" type="MsgStore" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="subscriber" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="MsgBillingIdentifier">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email - Used to correlate billing information. Useful if the bill-payer es not the subscriber,e.g. company mobiles.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:hexBinary"/>
+	</xsd:simpleType>
+	<xsd:complexType name="NationalMsgBillingRecords">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MsgBillingRecords">
+		<xsd:sequence>
+			<xsd:element name="time" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="place" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="amount" type="xsd:double" minOccurs="0"/>
+			<xsd:element name="currency" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="3"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="method" minOccurs="0">
+				<xsd:simpleType>
+    				<xsd:restriction base="xsd:string">
+	    				<xsd:enumeration value="Prepago"/>
+		    			<xsd:enumeration value="Postpago"/>
+			   	  </xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="nationalMsgBillingRecords" type="NationalMsgBillingRecords" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalMsgBillingDetails">
+		<xsd:sequence>
+			<xsd:element name="countryCode" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MsgBillingDetails">
+		<xsd:sequence>
+			<xsd:element name="subscriberID" type="MsgSubscriberID" minOccurs="0"/>
+			<xsd:element name="serviceID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="billingAddress" type="ContactDetails" minOccurs="0"/>
+			<xsd:element name="billingIdentifier" type="MsgBillingIdentifier" minOccurs="0"/>
+			<xsd:element name="billingRecords" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="msgBillingRecords" type="MsgBillingRecords" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="nationalMsgBillingDetails" type="NationalMsgBillingDetails" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="MessageRecord">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque email - y - Registro de mensajes</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="msgSubscriber" type="MsgSubscriber" minOccurs="0"/>
+			<xsd:element name="msgServiceUsage" type="MsgServiceUsage" minOccurs="0"/>
+			<xsd:element name="msgBillingDetails" type="MsgBillingDetails" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalNABillingDetails">
+		<xsd:sequence>
+			<xsd:element name="linestatus" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="trafficstatus" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="subscriberIdentification" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NABillingDetails">
+		<xsd:annotation>
+			<xsd:documentation>				Information about the network access subscriber`s billing history for a particular subscription.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="subscriberID" type="NaSubscriberID" minOccurs="0"/>
+			<xsd:element name="serviceID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="billingAddress" type="ContactDetails" minOccurs="0"/>
+			<xsd:element name="billingIdentifier" type="BillingIdentifier" minOccurs="0"/>
+			<xsd:element name="billingRecords" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="BillingRecords" type="BillingRecords" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="nationalNABillingDetails" type="NationalNABillingDetails" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalNANwElement">
+		<xsd:sequence>
+			<xsd:element name="naInstallationAddress" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="naNwElementType" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NANwElement">
+		<xsd:annotation>
+			<xsd:documentation>				Implicit through service usage. Since this is equipment in the network, which is not specific to any individual user, it is not relevant to query about it independently.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="naNwElementID" type="NANwElementID" minOccurs="0"/>
+			<xsd:element name="naProviderID" type="NAProviderID" minOccurs="0"/>
+			<xsd:element name="supportedAccessTypes" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="NwAccessType" type="NwAccessType" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="location" type="Location" minOccurs="0"/>
+			<xsd:element name="nationalNANwElement" type="NationalNANwElement" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NationalNADevice">
+		<xsd:sequence>
+			<xsd:element name="DeviceIDType" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="userIdentification" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:element name="naFixIPAddress" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="naInstallationAddress" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="naAuthID" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="NAAuthID" type="NAAuthID"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="targetNumber" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="targetIMEI" type="IMEI" minOccurs="0"/>
+			<xsd:element name="targetIMSI" type="IMSI" minOccurs="0"/>
+			<xsd:element name="targetICCID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="subscriberID" type="TelephonySubscriberId" minOccurs="0"/>
+			<xsd:element name="cellInformation" type="Location" minOccurs="0"/>
+			<xsd:element name="cSPID" type="CSPID" minOccurs="0"/>
+			<xsd:element name="deviceSellingPoint" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="saleTime" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="amount" type="xsd:double" minOccurs="0"/>
+			<xsd:element name="currency" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:length value="3"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="devicePaymentMethod" type="PaymentMethod" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NADevice">
+		<xsd:annotation>
+			<xsd:documentation>				Implicit through service usage or subscriber data. Since this is CPE, the identity of which will not be known except in conjunction with usage, it is not relevant to query about it independently.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="naDeviceId" type="NADeviceId" minOccurs="0"/>
+			<xsd:element name="description" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="location" type="Location" minOccurs="0"/>
+			<xsd:element name="macAddress" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:length value="6"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="dslID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="imei" type="IMEI" minOccurs="0"/>
+			<xsd:element name="nationalNADevice" type="NationalNADevice" minOccurs="0"/>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="IPMask">
+		<xsd:annotation>
+			<xsd:documentation>				Mascara de una IP</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="base" type="IPAddress"/>
+			<xsd:element name="mask" type="IPAddress"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="IPRange">
+		<xsd:annotation>
+			<xsd:documentation>				Rango IP</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="prefix" type="IPAddress"/>
+			<xsd:element name="subnetlength">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:unsignedShort">
+						<xsd:minInclusive value="1"/>
+						<xsd:maxInclusive value="128"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="IPAddressSetOrRangeOrMask">
+		<xsd:choice>
+			<xsd:element name="set">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="IPAddress" type="IPAddress"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="range" type="IPRange"/>
+			<xsd:element name="mask" type="IPMask"/>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="NAAssignedAddress">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - </xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+			<xsd:element name="addressSetOrRangeOrMask" type="IPAddressSetOrRangeOrMask" minOccurs="0"/>
+			<xsd:element name="portNumber" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="addressType" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="unknown"/>
+						<xsd:enumeration value="internal"/>
+						<xsd:enumeration value="external"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="assignedTime" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="destinationAddress" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="destinationPort" type="xsd:integer" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="GPRSEvent">
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="pDPContextActivation"/>
+			<xsd:enumeration value="pDPContextDeactivation"/>
+			<xsd:enumeration value="gPRSAttach"/>
+			<xsd:enumeration value="gPRSDetach"/>
+			<xsd:enumeration value="locationInfoUpdate"/>
+			<xsd:enumeration value="pDPContextModification"/>
+			<xsd:enumeration value="servingSystem"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="GprsInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion especifica de un acceso gprs</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="iMSI" type="IMSI" minOccurs="0"/>
+			<xsd:element name="mSISDN" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="sgsnAddress" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="IPAddress" type="IPAddress"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="ggsnAddress" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="pDP-address-allocated" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="aPN" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="pDP-type" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:hexBinary">
+						<xsd:length value="2"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="gPRSEvent" type="GPRSEvent" minOccurs="0"/>
+			<xsd:element name="iCCID" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="DialUpInformation">
+		<xsd:annotation>
+			<xsd:documentation>				Informacion especifica de un acceso dial up</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="diallingNumber" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="dialledNumber" type="PartyNumber" minOccurs="0"/>
+			<xsd:element name="callback" type="PartyNumber" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="NANwElementID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="NwAccessType">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - Tipo de la red de internet de acceso</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="undefined"/>
+			<xsd:enumeration value="dialUp"/>
+			<xsd:enumeration value="xDSL"/>
+			<xsd:enumeration value="cableModem"/>
+			<xsd:enumeration value="lAN"/>
+			<xsd:enumeration value="wirelessLAN"/>
+			<xsd:enumeration value="wimax"/>
+			<xsd:enumeration value="mobilePacketData"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="NaAliasUser">
+		<xsd:annotation>
+			<xsd:documentation>				Usuario o Alias utilizado. - </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="NaAccessConnections">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - </xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="naAccessURL" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="naAliasUser" type="NaAliasUser" minOccurs="0"/>
+			<xsd:element name="naAccessIP" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="naAccessServicesType" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="interval" type="TimeSpan" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NAServiceUsage">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - Device ID, location (of access point), MAC address, DSL ID</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="naAccessTime" type="GeneralizedTime" minOccurs="0"/>
+			<xsd:element name="naAuthID" type="NAAuthID" minOccurs="0"/>
+			<xsd:element name="nwAccessType" type="NwAccessType" minOccurs="0"/>
+			<xsd:element name="naStatus" minOccurs="0">
+				<xsd:simpleType>
+					<xsd:restriction base="xsd:string">
+						<xsd:enumeration value="unknown"/>
+						<xsd:enumeration value="succeeded"/>
+						<xsd:enumeration value="failed"/>
+						<xsd:enumeration value="rejected"/>
+					</xsd:restriction>
+				</xsd:simpleType>
+			</xsd:element>
+			<xsd:element name="interval" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="naDeviceId" type="NADeviceId" minOccurs="0"/>
+			<xsd:element name="naNwElementID" type="NANwElementID" minOccurs="0"/>
+			<xsd:element name="naAssignedAddress" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="NAAssignedAddress" type="NAAssignedAddress"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="location" type="Location" minOccurs="0"/>
+			<xsd:element name="dialUpInformation" type="DialUpInformation" minOccurs="0"/>
+			<xsd:element name="gprsInformation" type="GprsInformation" minOccurs="0"/>
+			<xsd:element name="octetsDownloaded" type="xsd:integer" minOccurs="0"/>
+			<xsd:element name="octetsUploaded" type="xsd:integer" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="NAAuthID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - UTF8STRING -- A unique identifier for this particular subscription, e.g. logon name.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="NAProviderID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - UTF8STRING -- A unique identifier for the network access provider, e.g. company name or company registration number.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="NAServiceSubscription">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - Description of the subscription to a Network Access service.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="naServiceID" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="naProviderID" type="NAProviderID" minOccurs="0"/>
+			<xsd:element name="naAuthID" type="NAAuthID" minOccurs="0"/>
+			<xsd:element name="options" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="installationAddress" type="AddressInformation" minOccurs="0"/>
+			<xsd:element name="fixIpAddress" type="IPAddress" minOccurs="0"/>
+			<xsd:element name="imsi" type="IMSI" minOccurs="0"/>
+			<xsd:element name="allocatedDeviceIDs" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="NADeviceId" type="NADeviceId"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="naServiceStatus" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="registeredICCID" type="xsd:string" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="NADeviceId">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - Device used to access the service.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="NaSubscriberID">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - UTF8STRING -- </xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string"/>
+	</xsd:simpleType>
+	<xsd:complexType name="NASubscriber">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - Subscriber ID, sender adress, NA device id, National registration identifier, location (of access point), Mac address, DSL ID</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="validity" type="TimeSpan" minOccurs="0"/>
+			<xsd:element name="subscriberID" type="NaSubscriberID" minOccurs="0"/>
+			<xsd:element name="naSubscriptions" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="NAServiceSubscription" type="NAServiceSubscription" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="allocatedDeviceIDs" minOccurs="0">
+				<xsd:complexType>
+					<xsd:sequence minOccurs="0" maxOccurs="unbounded">
+						<xsd:element name="NADeviceId" type="NADeviceId" minOccurs="0"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="subscriber" type="GenericSubscriberInfo" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="NetworkAccessRecord">
+		<xsd:annotation>
+			<xsd:documentation>				Bloque Acceso a Redes Internet - Registro de acceso a red</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="naSubscriber" type="NASubscriber" minOccurs="0"/>
+			<xsd:element name="naServiceSubscription" type="NAServiceSubscription" minOccurs="0"/>
+			<xsd:element name="naServiceUsage" type="NAServiceUsage" minOccurs="0"/>
+			<xsd:element name="naDevice" type="NADevice" minOccurs="0"/>
+			<xsd:element name="naNetworkElement" type="NANwElement" minOccurs="0"/>
+			<xsd:element name="naBillingDetails" type="NABillingDetails" minOccurs="0"/>
+			<xsd:any namespace="##other" processContents="lax" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+</xsd:schema>
+
+

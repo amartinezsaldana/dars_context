@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<PackageOracle class="oracle.dbtools.crest.model.design.storage.oracle.PackageOracle" name="WARRANTS_PKG" directorySegmentName="seg_0" id="45EEA51B-96F2-428B-F7FC-FE39C7D7BEF4">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<source>CREATE OR REPLACE EDITIONABLE PACKAGE WARRANTS_PKG AS procedure reset_warrants_seq; END;</source>
+<body class="oracle.dbtools.crest.model.design.storage.oracle.PackageBodyOracle" name="WARRANTS_PKG" id="45EEA51B-96F2-428B-F7FC-FE39C7D7BEF4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<source>CREATE OR REPLACE EDITIONABLE PACKAGE BODY WARRANTS_PKG AS warrants_lock_handle number := 10737418461073741846169;&lt;br&gt;&lt;br&gt;	procedure reset_warrants_seq is&lt;br&gt;		lock_status integer;		&lt;br&gt;		ln_curr_val integer;&lt;br&gt;		ln_reset_increment integer;&lt;br&gt;		ln_reset_val integer;&lt;br&gt;	begin&lt;br&gt;		-- Bloquear la ejecucion para los demas&lt;br&gt;		lock_status := sys.dbms_lock.request(lockhandle =&gt; warrants_lock_handle, lockmode =&gt; dbms_lock.x_mode);&lt;br&gt;&lt;br&gt;		-- determine the increment value required to reset the sequence&lt;br&gt;		-- from the next fetched value to 0&lt;br&gt;		select -1 - WARRANTS_SEQ.nextval into ln_reset_increment from dual;&lt;br&gt;&lt;br&gt;		-- fetch the next value (to make it the current value)&lt;br&gt;		select WARRANTS_SEQ.nextval into ln_curr_val from dual;&lt;br&gt;&lt;br&gt;		-- change the increment value of the sequence to&lt;br&gt;		execute immediate &apos;alter sequence WARRANTS_SEQ increment by &apos;|| ln_reset_increment ||&apos; minvalue 1&apos;;&lt;br&gt;&lt;br&gt;		-- advance the sequence to set it to 0&lt;br&gt;		select WARRANTS_SEQ.nextval into ln_reset_val from dual;&lt;br&gt;&lt;br&gt;		-- set increment back to the default value&lt;br&gt;		execute immediate &apos;alter sequence WARRANTS_SEQ increment by 1&apos; ;&lt;br&gt;&lt;br&gt;		-- Liberamos el bloqueo&lt;br&gt;		lock_status := sys.dbms_lock.release(lockhandle =&gt; warrants_lock_handle);&lt;br&gt;	end;&lt;br&gt;&lt;br&gt;END;</source>
+</body>
+</PackageOracle>

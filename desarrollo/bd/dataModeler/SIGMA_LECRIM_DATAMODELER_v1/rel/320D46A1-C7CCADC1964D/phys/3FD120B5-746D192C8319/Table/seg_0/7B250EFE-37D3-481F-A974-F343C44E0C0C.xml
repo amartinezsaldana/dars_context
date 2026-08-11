@@ -1,0 +1,208 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC006_PERMISSIONS" directorySegmentName="seg_0" id="7B250EFE-37D3-481F-A974-F343C44E0C0C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:04 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g" name="PL5" id="1CCC6569-7362-E2A2-C629-C9C397F5FAC6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<columnIDs>16AB13EC-8CBF-142C-CC59-ED73E4D1FDE7</columnIDs>
+<partitionType>REFERENCE</partitionType>
+<refConstraint>BE025AB1-5D72-0A1D-8D82-F97FCBEA6E36</refConstraint>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC006_LC003_ID" id="16AB13EC-8CBF-142C-CC59-ED73E4D1FDE7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC006_VISIBILITY" id="7C583509-11EA-FE05-F5D7-00F01C9914FF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC006_USER_ID" id="D997F9A9-6E74-72CA-EF6A-05A1C7DEA4FC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC006V1" id="1475D6A8-439F-80F3-BD9A-2A58B8967544">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>9A6466F9-7C53-A5F0-7BC1-D2210E6741E0</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_LC006" id="CCF0B5CD-2FF5-D2CA-464F-83391E461351">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>9A6466F9-7C53-A5F0-7BC1-D2210E6741E0</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC006" id="FA5EBE2C-374E-D402-FEC0-F6D53C91AAF4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>9A6466F9-7C53-A5F0-7BC1-D2210E6741E0</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC006_USERS" id="241B067A-F556-7883-93D2-58258A792AD9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC006_LC003" id="BE025AB1-5D72-0A1D-8D82-F97FCBEA6E36">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24371" id="8EF57BC1-305B-7CC7-08C1-FBED6710CDEB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>1</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24372" id="F5DD6485-4821-E1A3-09DB-E6D524AE5F83">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>2</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24373" id="BF2BA1EB-6BBB-1FD9-C0D7-B5C5213BD9B6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>3</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24374" id="3237122B-DFAE-0341-2A49-956A02950079">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>4</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24375" id="EEAE5696-F59E-D9B6-A64D-29E32A144550">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>5</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24376" id="4D12BA56-369F-4B66-8F31-412119A79FC9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>6</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24377" id="E560958C-0C81-ECC3-630B-87F38CB93997">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>7</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24378" id="4CAB02C7-933F-135E-C677-C6EEE238E1D8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>8</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24379" id="1992756C-F859-03E3-B016-D55353BB7055">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>9</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24380" id="79B08251-6025-F62A-E693-F242992EEF19">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>10</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24381" id="4646BEAB-A372-0BDB-320E-93167359E0CA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>11</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P24382" id="293D527A-8944-063A-5233-3DE96C6D3FD9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:21 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>12</position>
+<segment>F6F463BC-C516-1CA5-3F8A-5AB5F53CA02B</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC006" id="364642D1-BA98-57DB-4F1C-630378EC1740">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:15 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<segment>9A6466F9-7C53-A5F0-7BC1-D2210E6741E0</segment>
+<tableSpace>6FCB58BD-1EBB-79FF-7C77-6F02E3BB3A31</tableSpace>
+<existingIndex>CCF0B5CD-2FF5-D2CA-464F-83391E461351</existingIndex>
+<indexSegment>9A6466F9-7C53-A5F0-7BC1-D2210E6741E0</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

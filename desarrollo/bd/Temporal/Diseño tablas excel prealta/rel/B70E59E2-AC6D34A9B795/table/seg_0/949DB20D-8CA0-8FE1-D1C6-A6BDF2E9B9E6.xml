@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="949DB20D-8CA0-8FE1-D1C6-A6BDF2E9B9E6" name="RS001_TEMPLATES">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-07-25 08:57:42 UTC</createdTime>
+<ownerDesignName>Diseño tablas excel prealta</ownerDesignName>
+<ordsAlias>table_1</ordsAlias>
+<abbreviation>RS001</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="RS001_ID" id="880D3543-7A94-C2C1-2334-56B400E665D5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-07-25 11:29:50 UTC</createdTime>
+<ownerDesignName>Diseño tablas excel prealta</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RS001_INFO_PATH_ID" id="6F43700C-BE43-E022-C596-34A2BF3BD275">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-07-25 11:29:50 UTC</createdTime>
+<ownerDesignName>Diseño tablas excel prealta</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RS001_FILE_NAME" id="09A3FA98-6977-EFA6-070E-88F79D843E39">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-07-25 11:33:42 UTC</createdTime>
+<ownerDesignName>Diseño tablas excel prealta</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9DDE085C-A0AD-B2EF-4765-15FA0A0BBBC1" name="PK_RS001">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-07-25 11:33:58 UTC</createdTime>
+<ownerDesignName>Diseño tablas excel prealta</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="880D3543-7A94-C2C1-2334-56B400E665D5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

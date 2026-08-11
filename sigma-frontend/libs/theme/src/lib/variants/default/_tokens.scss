@@ -1,0 +1,199 @@
+/* ========================================
+   VARIABLES GLOBALES - SISTEMA SIGMA
+   ======================================== */
+
+/* ========================================
+   COLORES
+   ======================================== */
+
+/* Colores de marca (sincronizados con theme.css) */
+$color-brand-primary: #157fcc;
+$color-brand-primary-hover: #1269a8;
+$color-brand-primary-light: #dbeafe;
+
+/* Grises */
+$color-gray-50: #f9fafb;
+$color-gray-100: #f3f4f6;
+$color-gray-200: #e5e7eb;
+$color-gray-300: #d1d5db;
+$color-gray-400: #9ca3af;
+$color-gray-500: #6b7280;
+$color-gray-600: #4b5563;
+$color-gray-700: #374151;
+$color-gray-800: #1f2937;
+$color-gray-900: #111827;
+
+/* Blancos y fondos */
+$color-white: #ffffff;
+$color-bg-main: #f9fafb;
+$color-bg-card: #ffffff;
+
+/* Estados (colores puros sin transparencia) */
+$color-success: rgb(34, 197, 94);
+$color-success-dark: #16a34a;
+$color-warning: #f59e0b;
+$color-warning-dark: #ea580c;
+$color-error: rgb(255, 104, 104);
+$color-error-dark: #dc2626;
+$color-info: #1da7d2;
+$color-info-dark: #2563eb;
+
+/* ALIASES para contexto semántico (apuntan a los colores base) */
+$color-status-active: $color-success;      /* Estado "Activo" usa verde success */
+$color-status-pending: $color-warning;     /* Estado "Pendiente" usa naranja warning */
+$color-status-rejected: $color-error;      /* Estado "Rechazado" usa rojo error */
+$color-status-tramitado: $color-info;      /* Estado "Tramitado" usa azul info */
+
+/* Colores legacy (eliminados, usar los principales) */
+$color-pending: $color-warning;            /* DEPRECADO: usar $color-warning */
+$color-pending-dark: $color-warning-dark;  /* DEPRECADO: usar $color-warning-dark */
+
+/* ========================================
+   COLORES RECURRENTES HARDCODEADOS
+   (Migrados desde estilos inline)
+   ======================================== */
+
+/* Overlays y fondos translúcidos */
+$color-overlay-modal: rgba(0, 0, 0, 0.2);
+$color-overlay-dark: rgba(0, 0, 0, 0.5);
+
+/* Backgrounds de secciones */
+$color-bg-section-light: rgba(207, 240, 235, 0.29);
+$color-bg-history-item: #f4f4f49e;
+
+/* Colores de notificación/alerta */
+$color-notification-red: rgba(251, 24, 24, 0.71);
+$color-notification-red-solid: rgb(251, 24, 24);
+
+/* Colores hardcodeados de marca (temporales hasta migración) */
+$color-brand-blue-hard: #157fcc;
+$color-brand-blue-hover-hard: #1269a8;
+$color-brand-gray: #b2b2b2;
+
+/* Colores de notificaciones por tipo */
+$color-notification-success: #22c55e;
+$color-notification-warning: #eab308;
+$color-notification-info: #3b82f6;
+
+/* Hover states (sincronizados con theme.css) */
+$hover-subtle: #f9fafb;    /* Filas de tabla, items de lista, cards */
+$hover-medium: #f3f4f6;    /* Encabezados colapsables, navegación */
+$hover-strong: #e5e7eb;    /* Botones de acción, paginación */
+$hover-upload: #eff6ff;    /* Zonas de upload/drag-and-drop */
+
+/* ========================================
+   TIPOGRAFÍA
+   ======================================== */
+
+/* Tamaños de fuente */
+$font-size-xs: 0.75rem;      /* 12px */
+$font-size-sm: 0.875rem;     /* 14px */
+$font-size-base: 1rem;       /* 16px */
+$font-size-lg: 1.125rem;     /* 18px */
+$font-size-xl: 1.25rem;      /* 20px */
+$font-size-2xl: 1.5rem;      /* 24px */
+$font-size-3xl: 1.875rem;    /* 30px */
+
+/* Pesos de fuente */
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+/* Line heights */
+$line-height-tight: 1.25;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+
+/* ========================================
+   ESPACIADO
+   ======================================== */
+
+/* Espaciado base */
+$spacing-xs: 0.25rem;    /* 4px */
+$spacing-sm: 0.5rem;     /* 8px */
+$spacing-md: 0.75rem;    /* 12px */
+$spacing-lg: 1rem;       /* 16px */
+$spacing-xl: 1.5rem;     /* 24px */
+$spacing-2xl: 2rem;      /* 32px */
+$spacing-3xl: 3rem;      /* 48px */
+
+/* Espaciado específico de componentes */
+$spacing-badge-x: 0.5rem;           /* 8px */
+$spacing-badge-y: 0.5rem;         /* 8px */
+$spacing-btn-compact-x: 0.75rem;    /* 12px */
+$spacing-btn-compact-y: 0.375rem;   /* 6px */
+$spacing-btn-normal-x: 1rem;        /* 16px */
+$spacing-btn-normal-y: 0.59375rem;  /* 9.5px - Para altura total de 32px con font 13px */
+$spacing-btn-large-x: 1.5rem;       /* 24px */
+$spacing-btn-large-y: 0.75rem;      /* 12px */
+
+/* ========================================
+   BORDES Y RADIOS
+   ======================================== */
+
+/* Border radius */
+$radius-sm: 0.25rem;     /* 4px */
+$radius-md: 0.375rem;    /* 6px */
+$radius-lg: 0.5rem;      /* 8px */
+$radius-xl: 0.75rem;     /* 12px */
+$radius-2xl: 1rem;       /* 16px */
+$radius-full: 9999px;    /* Círculo completo */
+
+/* Border widths */
+$border-width-thin: 1px;
+$border-width-medium: 2px;
+$border-width-thick: 4px;
+
+/* Border colors */
+$border-color-light: $color-gray-200;
+$border-color-medium: $color-gray-300;
+$border-color-dark: $color-gray-400;
+
+/* ========================================
+   SOMBRAS
+   ======================================== */
+
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+$shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+$shadow-header: 2px 3px 4px rgba(0, 0, 0, 0.25);
+
+/* ========================================
+   TRANSICIONES
+   ======================================== */
+
+$transition-fast: 0.15s ease;
+$transition-normal: 0.2s ease;
+$transition-slow: 0.3s ease;
+
+/* ========================================
+   Z-INDEX
+   ======================================== */
+
+$z-index-base: 1;
+$z-index-dropdown: 10;
+$z-index-sticky: 20;
+$z-index-modal-backdrop: 40;
+$z-index-modal: 50;
+$z-index-toast: 60;
+
+/* ========================================
+   BREAKPOINTS (para futuro responsive)
+   ======================================== */
+
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+/* ========================================
+   TAMAÑOS DE MODALES
+   ======================================== */
+
+$modal-sm: 480px;   /* Confirmaciones, alertas */
+$modal-md: 672px;   /* Formularios simples (2-4 campos) */
+$modal-lg: 896px;   /* Formularios medianos (5-10 campos) */
+$modal-xl: 1200px;  /* Formularios complejos o tablas */

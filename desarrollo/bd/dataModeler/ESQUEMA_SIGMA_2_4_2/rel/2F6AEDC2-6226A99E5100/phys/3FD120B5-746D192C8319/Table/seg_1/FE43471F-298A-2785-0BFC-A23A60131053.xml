@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="DWMS_LEGAL_EVIDENCES" directorySegmentName="seg_1" id="FE43471F-298A-2785-0BFC-A23A60131053">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:10 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LE_PK_ID" id="0D20999F-71E8-2D21-FE48-00981477942D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_GRUPO" id="126733BC-BF04-6EF2-07A4-B1D69A8E321E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LE_USER_NAME" id="1DB763DD-33ED-B245-5A77-26B4E275B603">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LE_DATE" id="26DC0897-71D7-98A7-20A0-DD51F54FE396">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LE_STATE_ID" id="5363601D-C0B1-F4C8-D465-1CA9BEC93742">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LE_REFERENCE_NUMBER" id="8BEF46AC-F991-D7F5-FE36-81E152B37F9B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LE_FILE_NAME" id="B7A74F62-E376-B36B-1BEB-EE0CBF646F96">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AD_H_NODE_ID" id="DE57B9E5-1E42-DCFF-7E48-11D0EDF39B00">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LE_FILE_PATH" id="F7BBCF51-7D30-C7C9-D17A-654F11A3E532">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:19 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="DWMS_LEGAL_EVIDENCES_PK" id="1347C5B5-1470-DDA1-1219-D5E2BDEC511D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:33 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_AD_H_NODE_ID_LE" id="6B6C337D-0513-B370-9D9C-BC39F855EE9B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="DWMS_LEGAL_EVIDENCES_PK" id="AA2637A3-D950-B87E-E660-9096A6BA1566">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:41 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>1347C5B5-1470-DDA1-1219-D5E2BDEC511D</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

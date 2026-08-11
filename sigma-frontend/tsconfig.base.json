@@ -1,0 +1,60 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": ".",
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "node",
+    "lib": ["ES2022", "DOM"],
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "sourceMap": true,
+    "declaration": false,
+    "importHelpers": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "typeRoots": ["libs/shared-types/src/types", "node_modules/@types"],
+    "skipLibCheck": true,
+    "paths": {
+      "@shared-services": ["libs/shared-services/src/index.ts"],
+      "@shared-types": ["libs/shared-types/src/index.ts"],
+      "@shared-ui": ["libs/shared-ui/src/index.ts"],
+      "@shared-widgets": ["libs/shared-widgets/src/index.ts"],
+      "@theme": ["libs/theme/src/index.ts"],
+      "court-orders/Routes": [
+        "apps/mfe-court-orders/src/app/remote-entry/entry.routes.ts"
+      ],
+      "data-retention/Routes": [
+        "apps/mfe-data-retention/src/app/remote-entry/entry.routes.ts"
+      ],
+      "incidents-management/Routes": [
+        "apps/mfe-incidents-management/src/app/remote-entry/entry.routes.ts"
+      ],
+      "interventions/Routes": [
+        "apps/mfe-interventions/src/app/remote-entry/entry.routes.ts"
+      ],
+      "login/Routes": ["apps/mfe-login/src/app/remote-entry/entry.routes.ts"],
+      "mocks": ["libs/mocks/src"],
+      "police-reports/Routes": [
+        "apps/mfe-police-reports/src/app/remote-entry/entry.routes.ts"
+      ],
+      "portability-node/Routes": [
+        "apps/mfe-portability-node/src/app/remote-entry/entry.routes.ts"
+      ],
+      "safeguards/Routes": [
+        "apps/mfe-safeguards/src/app/remote-entry/entry.routes.ts"
+      ]
+    }
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  }
+}

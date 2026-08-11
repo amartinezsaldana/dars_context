@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+  <Appenders>
+     <RollingFile name="fileInfo" 	fileName="C:/RDHI_LOGS/rdhiSignInfoLog.log"
+                 filePattern="C:/RDHI_LOGS/backupInfo/rdhiSignInfoLog-%d{yyyy-MM-dd-HH-mm}-%i.log">
+                 <!-- BACKUP mensual  rdhiSignInfoLog-%d{yyyy-MM}-%i-->
+                 <!-- BACKUP diario rdhiSignInfoLog-%d{yyyy-MM-dd}-%i -->
+                 <!-- BACKUP hora rdhiSignInfoLog-%d{yyyy-MM-dd-HH}-%i -->
+                 <!-- BACKUP minuto rdhiSignInfoLog-%d{yyyy-MM-dd-HH-mm}-%i -->
+      <PatternLayout>
+        <Pattern>>> %d{dd/MM/yyyy HH:mm:ss} %p %m %ex%n </Pattern>
+      </PatternLayout>
+      <Policies>
+        <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+      </Policies>
+    </RollingFile>
+    <RollingFile name="fileError" 
+    		fileName="C:/RDHI_LOGS/rdhiSignErrorLog.log"  
+            filePattern="C:/RDHI_LOGS/backupError/rdhiSignErrorLog-%d{yyyy-MM-dd-HH-mm-ss}-%i.log">
+      <PatternLayout>
+        <Pattern> %d{dd/MM/yyyy HH:mm:ss} %p >> Message : %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+             <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+      </Policies>
+    </RollingFile>
+  </Appenders>
+  <Loggers>
+  	<Root level="DEBUG" additivity="false">
+    </Root>
+	<Logger name = "utilities.Log4jGenerator" additivity="false">
+		<AppenderRef ref="fileInfo" level="ERROR"/>
+		<AppenderRef ref="fileInfo" level="INFO"/>
+	</Logger>
+	<Logger name = "utilities.Log4jGeneratorError" additivity="false">
+		<AppenderRef ref="fileError" level="ERROR"/>
+	</Logger>
+  </Loggers>
+</Configuration>

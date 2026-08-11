@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="USER_REQ_PERMISSIONS_TRG_AI" directorySegmentName="seg_0" id="1A164AF1-0F1F-CB42-4E9D-AF4D1A274AE4">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>USER_REQ_PERMISSIONS_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.USER_REQ_PERM_ID is null or :NEW.USER_REQ_PERM_ID = &apos;0&apos;) then &lt;br/&gt;    :new.USER_REQ_PERM_ID := USER_REQ_PERMISSIONS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<table>7F713017-FEF1-E0B3-FB1C-0A04E947C193</table>
+</TriggerOraclev10g>

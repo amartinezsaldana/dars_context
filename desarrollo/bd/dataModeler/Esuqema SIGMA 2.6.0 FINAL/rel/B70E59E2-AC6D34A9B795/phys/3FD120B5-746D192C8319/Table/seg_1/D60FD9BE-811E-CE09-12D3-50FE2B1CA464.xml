@@ -1,0 +1,195 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC002_OFICIOS" directorySegmentName="seg_1" id="D60FD9BE-811E-CE09-12D3-50FE2B1CA464">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:35 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g" name="PL6" id="EDBB1366-B3AD-3CF7-68DC-D21BDA07DDBB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<columnIDs>6D18BFD0-4076-FFF6-3B2E-FAF4820C49F3</columnIDs>
+<subPartitionsColumnIDs>5DE218B8-70A1-7B5B-8748-3952F2805CEC</subPartitionsColumnIDs>
+<subpartitionType>HASH</subpartitionType>
+<intervalExpression>NUMTOYMINTERVAL(1,&apos;MONTH&apos;)</intervalExpression>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>6FDF8B26-616E-A3A8-3BC8-140A2154CEED</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC002_PROC_NUMBER" id="372160A2-B68D-F7F3-B294-03B3AD7C366D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_EDITING_USER" id="5A677DF8-7F7D-9934-86B4-143183D0FBC1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_ID" id="5DE218B8-70A1-7B5B-8748-3952F2805CEC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<autoIncrementDDL>TRIGGER</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="LC002_PARTITION_DATE" id="6D18BFD0-4076-FFF6-3B2E-FAF4820C49F3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_LC001_ID" id="6E1EDE28-1329-D83F-69EA-22642877412B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_CREATION_DATE" id="86864532-FDCC-B1B5-B007-A695F88D5AA8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_DOCUMENT_DATE" id="893F8101-41C9-E36F-65F9-5AFD858152BC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_IS_DELETED" id="9C9E7828-A6EE-1EAB-05E6-9F547BE67E40">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_PROC_TYPE_PK_ID" id="B769F36F-83BE-A18F-DCB1-2D5DFF525C03">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_LEA_ID" id="BA8EC7C0-850D-38D5-4FFB-7E12B6E886A5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_CSP_ID" id="D2E112D2-8579-330E-E474-B1D19626C3C7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_OFICIO_XML_ID" id="D53AFCFB-FDA5-E69C-1F3B-6C6BE24D21F7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_AD_H_NODE_ID" id="E089532E-CFAF-14A6-8A8D-F429E40C02F5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_COURT_ID" id="FE9DC60B-0F9A-6209-514B-002E872A3720">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC002V2" id="01EB5CC6-7E35-AD30-5CB8-0689DCB82AE8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:48 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC002V1" id="0529FC67-2221-CABD-FE3F-056BD42C3BFC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:48 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC002V3" id="14978217-4A7A-D504-EA3E-A5D2EE323635">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:48 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_LC002" id="20E9CB57-2058-3A57-2B35-047CA12E6375">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:48 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC002" id="66BE949A-02B6-309E-CA78-F64183F310F6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:21:48 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_PROC_TYPES" id="287080C9-6944-5AAB-F3C1-7EA1D2BDBF83">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_COURTS" id="336EDF74-0AE0-6B60-5C11-6970A36CE6C6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_CSPS" id="3C75F272-4067-3805-0246-EE938DA375D3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_LC001" id="5EFB81F8-2B45-5798-AA7A-BAE9093C91F5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_LEA_ID" id="A4180B58-2260-D9DF-2297-B01A43DC09FA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="LC001_200001" id="9597200D-AB84-1EDC-5B81-18843FFA3F19">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<position>1</position>
+<segment>6FDF8B26-616E-A3A8-3BC8-140A2154CEED</segment>
+<subPartitionsQuantity>1</subPartitionsQuantity>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<valueList>TO_DATE(&apos; 2000-02-01 00:00:00&apos;, &apos;SYYYY-MM-DD HH24:MI:SS&apos;, &apos;NLS_CALENDAR=GREGORIAN&apos;)</valueList>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_P21329" id="E5B18856-60A3-DD93-F8DD-D2D1A7005015">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:45 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<position>2</position>
+<segment>6FDF8B26-616E-A3A8-3BC8-140A2154CEED</segment>
+<subPartitionsQuantity>1</subPartitionsQuantity>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<valueList>TO_DATE(&apos; 2019-03-01 00:00:00&apos;, &apos;SYYYY-MM-DD HH24:MI:SS&apos;, &apos;NLS_CALENDAR=GREGORIAN&apos;)</valueList>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC002" id="575AD5DD-4B0B-C662-3982-3BA69A7D3249">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:35 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<segment>6765E7A6-6498-A534-266D-A7CA433DD229</segment>
+<tableSpace>227DA3AD-C0A3-FD32-1B5A-289BA8648D11</tableSpace>
+<existingIndex>20E9CB57-2058-3A57-2B35-047CA12E6375</existingIndex>
+<indexSegment>6765E7A6-6498-A534-266D-A7CA433DD229</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

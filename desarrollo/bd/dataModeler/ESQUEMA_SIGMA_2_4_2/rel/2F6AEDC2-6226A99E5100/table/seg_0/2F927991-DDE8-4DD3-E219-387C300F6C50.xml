@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2F927991-DDE8-4DD3-E219-387C300F6C50" name="AD_USER_HIERARCHY_RELS">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>AD_USER_HIERARCHY_RELS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:10 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="USER_ID" id="191C0556-CD9F-C61C-5D7A-2D9CFAD70102">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>AD_USER_HIERARCHY_RELS</sourceObjSchema>
+<sourceObjName>USER_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:16 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="67879B14-561F-C390-CF58-CB4D571517E0" referredColumn="1F92488B-8BB5-FAF3-E9D0-E3003E424AEE"/>
+</associations>
+</Column>
+<Column name="H_NODE_ID" id="ADD10493-D0B6-DB38-AD31-C491F49A7099">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>AD_USER_HIERARCHY_RELS</sourceObjSchema>
+<sourceObjName>H_NODE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:16 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E465AD06-98F9-68FA-CCB4-A71EA817DEEA" referredColumn="8E46C22A-D474-F1F8-EAA1-59738D88F229"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DF094BE5-66A1-AB94-AF74-4A1A8094E485" name="USER_GROUPS_RELS">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>USER_GROUPS_RELS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:38 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="191C0556-CD9F-C61C-5D7A-2D9CFAD70102"/>
+<colUsage columnID="ADD10493-D0B6-DB38-AD31-C491F49A7099"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6D32BEB8-B323-18F0-24B1-29BBAEB1399B" name="USER_GROUPS_RELS">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>USER_GROUPS_RELS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:33 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="191C0556-CD9F-C61C-5D7A-2D9CFAD70102"/>
+<colUsage columnID="ADD10493-D0B6-DB38-AD31-C491F49A7099"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4BABD73D-F587-A629-25F8-20B26DFE40AF" name="SYS_C0032079">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="191C0556-CD9F-C61C-5D7A-2D9CFAD70102"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1ED039E3-E207-1289-7BE5-5511753C1561" name="SYS_C0032080">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ADD10493-D0B6-DB38-AD31-C491F49A7099"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

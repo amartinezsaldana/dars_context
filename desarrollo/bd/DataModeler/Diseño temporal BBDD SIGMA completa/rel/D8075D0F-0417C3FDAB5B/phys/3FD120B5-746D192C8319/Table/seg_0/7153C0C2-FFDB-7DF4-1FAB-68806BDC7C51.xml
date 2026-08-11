@@ -1,0 +1,204 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC022_OFICIO_ATTACHMENT" directorySegmentName="seg_0" id="7153C0C2-FFDB-7DF4-1FAB-68806BDC7C51">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g" name="PL8" id="B37492FB-4800-7DDC-3278-C2EE7BE6293A">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<partitionType>REFERENCE</partitionType>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC022_ID" id="20516B77-B2D8-9BC2-56A8-1D92A5B51605">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC022_LC002_ID" id="536AD48D-548E-C6A3-4C62-02636513AE82">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC022_ATT_FILENAME" id="8FEF6281-649F-A1B8-953A-82D236364F9B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC022_ATT_FILEPATH" id="B6FF491C-4607-AAB1-4955-495D57BC12FF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC022" id="5A49DDDF-9991-7E1C-7294-620191CA2877">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<computeStatistics>YES</computeStatistics>
+<logging></logging>
+<segment>5B346E2C-4096-6F87-4EFD-8971D0A3B96C</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC022_LC002" id="64F1736E-6A7D-48B8-5D04-C3C7315942EC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24347" id="60A41777-0509-8F75-B8AD-3E5B0882B9EF">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>1</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24348" id="B87A2AA2-1B04-9D02-83E7-A9D34A021B21">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>2</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24349" id="1BC97445-3457-FB7E-D952-FBFBBE7894FC">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>3</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24350" id="9F28A545-D8C6-2457-CDB9-FD6E0EB29883">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>4</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24351" id="26F1B2BA-F3C5-0D44-47AA-4E11B4A5AF70">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>5</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24352" id="E876C5A2-23B4-2771-5C1A-BA62FA96C5B8">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>6</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24353" id="89D8866F-4278-DA1D-B525-59864CC1F7E3">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>7</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24354" id="E2A6AC72-460A-9604-2243-63AB0B72E357">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>8</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24355" id="65E54112-00A5-466B-A15B-6DC2BA41ECA7">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>9</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24356" id="57ADFC1B-5118-FE48-6D47-FF17822DD9D5">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>10</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24357" id="B47236B2-9445-7D9C-CF33-DB4490B1B104">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>11</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP24358" id="C521687D-E826-AC50-713F-7698AF917A65">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>12</position>
+<segment>CDFF71E9-80E8-8D90-D7AF-3ECBCCBD86EB</segment>
+<tableSpace>B79CBE8A-1B93-176C-D54D-EDA5C0A70FD9</tableSpace>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC022" id="1666EEA6-0217-C071-1526-359DE26D26C9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY CREATE INDEX STATEMENT</usingIndex>
+<createIndexStatement>CREATE UNIQUE INDEX &quot;IDX_LC022&quot; ON &quot;LC022_OFICIO_ATTACHMENT&quot; (&quot;LC022_ID&quot;) PCTFREE 10 INITRANS 2 MAXTRANS 255 COMPUTE STATISTICS TABLESPACE &quot;DWMS_LECRIM&quot;</createIndexStatement>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

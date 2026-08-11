@@ -1,0 +1,319 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="3E9B68F4-5E4B-16A9-238C-207A37193313" name="LC009_CATALOGUE">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>LC009_CATALOGUE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:04 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC009_ID" id="E3FDA2F8-44E9-64A3-30F2-430F46F47FE4">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_CATALOG_TYPE_ID" id="41BE5FC0-3618-70D6-45A7-41CC000DA225">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_CATALOG_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_CATALOG_VALUE" id="12FD3DA7-F386-56AF-432F-86048981B6F4">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_CATALOG_VALUE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_CATALOG_SHOW" id="7DFCDF02-F95E-46C1-AA08-878AA1A01BF2">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_CATALOG_SHOW</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_CATALOG_DESC" id="0C3A5D69-D1C4-3B36-BA53-7A84E6B822CC">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_CATALOG_DESC</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_IN_FIELD_TYP_ID" id="CE919BFA-F682-2C94-F25B-EEBE9BDFFA22">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_IN_FIELD_TYP_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B25EF58A-5264-EAAE-98E5-83B0FA0F1A82" referredColumn="D9A8F975-9839-75FF-2600-DF1B090161ED"/>
+</associations>
+</Column>
+<Column name="LC009_SERVICE_ID" id="5BFDF419-EF5A-C42B-2BF3-A079C498D4DE">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_SERVICE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3982A12A-0162-CDB6-DEEB-5CF65259F6BC" referredColumn="AF58711D-1749-8876-D297-B9DA03A7FC55"/>
+</associations>
+</Column>
+<Column name="LC009_SERVICE_BLOCK_ID" id="CB77A113-87DD-456A-D647-6FDAA24B3C09">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_SERVICE_BLOCK_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BFAF1731-3D66-5A6D-A86B-83AA3081AAAB" referredColumn="7A945F39-DF68-68FF-8E92-798936AF60D4"/>
+</associations>
+</Column>
+<Column name="LC009_DATA_CATEGORY_ID" id="654112AB-DC48-BE4D-3015-08F9AA2D225F">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_DATA_CATEGORY_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0C55ACF8-2436-1AA0-E54C-43AEF7ACBA1D" referredColumn="3CA97E75-F9AC-D425-5650-FA628DC6CD0B"/>
+</associations>
+</Column>
+<Column name="LC009_QUERY_TYPE_ID" id="EB13C46D-CB60-D1A9-D48F-09B7CC655C57">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_QUERY_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B4FC5633-F59B-EF09-9D36-EE18AF836721" referredColumn="EFAD8EFA-C41D-A352-7488-1930708DE552"/>
+</associations>
+</Column>
+<Column name="LC009_REQ_FIELD_TYPE_ID" id="2EFDA653-A3B1-96D5-B7CB-DB38F2C67078">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_REQ_FIELD_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2342CB4E-4719-0F64-9324-269BCBD4A14C" referredColumn="54407547-4662-C5BD-96A2-820117748547"/>
+</associations>
+</Column>
+<Column name="LC009_REQ_RSP_DATA_TYPE_ID" id="4C89EC6A-F8F4-B19F-88C9-7B678961A608">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_REQ_RSP_DATA_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A17B37DB-4EDB-D9C0-CF88-18649F4DCB35" referredColumn="4FBCFAE9-16AB-9F86-667D-476B70AE48BD"/>
+</associations>
+</Column>
+<Column name="LC009_CATALOGUE_CODE" id="B9C81B8E-7AA8-F35D-089C-63EA33D59BED">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC009_CATALOGUE</sourceObjSchema>
+<sourceObjName>LC009_CATALOGUE_CODE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>4 BYTE</dataTypeSize>
+<ownDataTypeParameters>4 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DA30C568-FE7D-BE1D-E711-09D83A7A7F33" name="PK_LC009">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_LC009</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:15 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E3FDA2F8-44E9-64A3-30F2-430F46F47FE4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7F32F2E4-2248-5042-48FC-CC76FDDE43A0" name="IDX_LC009">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>IDX_LC009</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E3FDA2F8-44E9-64A3-30F2-430F46F47FE4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5081FF80-F409-FDF2-77F0-3E7E09A9C884" name="FK_LC009_DATA_CATEGORIES">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="654112AB-DC48-BE4D-3015-08F9AA2D225F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6A3F47C8-26A4-0FE4-4CAF-9242C58BE861" name="FK_LC009_IN_FIELD_TYPE">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CE919BFA-F682-2C94-F25B-EEBE9BDFFA22"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4065B195-35E6-1511-CDCB-3070C632034E" name="FK_LC009_QUERY_TYPES">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB13C46D-CB60-D1A9-D48F-09B7CC655C57"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9BCD3CA9-53E5-FC03-4309-D738B5813D7C" name="FK_LC009_REQ_FIELD_TYPES">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2EFDA653-A3B1-96D5-B7CB-DB38F2C67078"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="679909C5-E4C7-C93B-91DF-43D35E3FA889" name="FK_LC009_REQ_RSP_DATA_TYPES">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4C89EC6A-F8F4-B19F-88C9-7B678961A608"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E40928C3-7601-E836-C5CB-0141DE759B6D" name="FK_LC009_SERVICE_BLOCKS">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CB77A113-87DD-456A-D647-6FDAA24B3C09"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="50577835-21D8-B0F9-F36D-E753BA67B462" name="FK_LC009_SERVICES">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5BFDF419-EF5A-C42B-2BF3-A079C498D4DE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

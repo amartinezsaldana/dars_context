@@ -1,0 +1,16 @@
+<nz-card>
+  <legend nz-typography *ngIf="showTitle">{{title}}</legend>
+    <ng-template #renderTemplate let-item>
+        {{ item.title }}
+    </ng-template>
+
+    <nz-transfer
+      [nzDataSource]="dataSource"
+      [nzSelectedKeys]="selectedKeys"
+      (nzChange)="handleChange($event)"
+      [nzTitles]="['Disponibles', 'Seleccionadas']"
+      [nzRender]="renderTemplate"
+      [nzListStyle]="{ width: '100%', height: '300px' }"
+      [nzShowSearch]="true">
+    </nz-transfer>
+</nz-card>

@@ -1,0 +1,11 @@
+ <div>
+    <nz-dropdown nz-dropdown [nzDropdownMenu]="menu" nzTrigger="click">
+      <i title="Configuración" style="color: #000; font-size: 18px;" nz-icon nzType="question-circle" nzTheme="fill" ></i> 
+    </nz-dropdown>
+    <nz-dropdown-menu #menu="nzDropdownMenu">
+      <ul nz-menu nzSelectable>
+        <li nz-menu-item (click)="openUserManual()">Manual de usuario</li>
+        <li nz-menu-item (click)="openProductInfo()">Sobre el producto</li>
+      </ul>
+    </nz-dropdown-menu>
+  </div>

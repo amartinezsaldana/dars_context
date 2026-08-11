@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" output="build/release" path="src">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry including="**/*.java" kind="src" path="resources"/>
+	<classpathentry kind="src" output="build/test" path="test">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry including="**/*.java" kind="src" path="testres"/>
+	<classpathentry kind="src" path="certificados"/>
+	<classpathentry kind="con" path="org.eclipse.m2e.MAVEN2_CLASSPATH_CONTAINER">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/jre6"/>
+	<classpathentry kind="lib" path="D:/DARS/Proyecto RDHI/Firma digital/MITyCLib/componentes-1.1.7-with-deps/componentes-1.1.7/deps/commons-httpclient-3.0.1.jar"/>
+	<classpathentry kind="lib" path="D:/DARS/Proyecto RDHI/Firma digital/MITyCLib/componentes-1.1.7-with-deps/componentes-1.1.7/deps/commons-logging-1.1.1.jar"/>
+	<classpathentry kind="lib" path="D:/DARS/Proyecto RDHI/Firma digital/MITyCLib/componentes-1.1.7-with-deps/componentes-1.1.7/deps/bcprov-jdk16-1.45.jar"/>
+	<classpathentry kind="lib" path="D:/DARS/Proyecto RDHI/Firma digital/MITyCLib/componentes-1.1.7-with-deps/componentes-1.1.7/core/MITyCLibAPI-1.1.7.jar"/>
+	<classpathentry kind="lib" path="D:/DARS/Proyecto RDHI/Firma digital/MITyCLib/componentes-1.1.7-with-deps/componentes-1.1.7/core/MITyCLibTrust-1.1.7.jar"/>
+	<classpathentry kind="lib" path="D:/DARS/Proyecto RDHI/Firma digital/MITyCLib/componentes-1.1.7-with-deps/componentes-1.1.7/deps/bctsp-jdk16-1.45.jar"/>
+	<classpathentry kind="output" path="build/release"/>
+</classpath>

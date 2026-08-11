@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-reverse-engineering PUBLIC "-//Hibernate/Hibernate Reverse Engineering DTD 3.0//EN" "http://hibernate.sourceforge.net/hibernate-reverse-engineering-3.0.dtd" >
+
+<hibernate-reverse-engineering>
+
+	<type-mapping>
+		<sql-type jdbc-type="NUMERIC" hibernate-type="double"
+			scale="8">
+		</sql-type>
+		<sql-type jdbc-type="INTEGER" hibernate-type="int" />
+		<sql-type jdbc-type="NUMERIC" hibernate-type="long" />
+		<sql-type jdbc-type="SMALLINT" hibernate-type="short" />
+		<sql-type jdbc-type="TINYINT" hibernate-type="int" />
+		<sql-type jdbc-type="BIGINT" hibernate-type="long" />
+		<sql-type jdbc-type="BIT" hibernate-type="int" />
+		<sql-type jdbc-type="CHAR" hibernate-type="string" />
+		<sql-type jdbc-type="OTHER"
+			hibernate-type="java.sql.Timestamp" />
+	</type-mapping>
+	
+	
+		<table-filter match-name="MLOG$_SENT_REQUESTS" exclude="true"></table-filter>
+		<table-filter match-name="RUPD$_SENT_REQUESTS" exclude="true"></table-filter>
+		<table-filter match-name="SYS_IOT_OVER_187871" exclude="true"></table-filter>
+		<table-filter match-name="SYS_IOT_OVER_187897" exclude="true"></table-filter>
+		<table-filter match-name="SYS_IOT_OVER_187923" exclude="true"></table-filter>
+
+	<!-- Se excluyen las tablas relacionadas con las colas. -->
+	<table-filter match-name="QT_.*" exclude="true"></table-filter>
+	<table-filter match-name="AQ$QT_.*" exclude="true"></table-filter>
+	<table-filter match-name="AQ$_QT_.*" exclude="true"></table-filter>
+	<table-filter match-name="MDRT_.*" exclude="true"></table-filter>
+	
+	
+		<!-- ESQUEMA RSP -->
+	<!-- ************************************************************************ -->
+	
+<!-- 		<table-filter match-name="ADDITIONAL_ATTACHMENTS" exclude="true"></table-filter>
+		<table-filter match-name="COUNTRIES" exclude="true"></table-filter>
+		<table-filter match-name="COURT_TYPES" exclude="true"></table-filter> -->
+		<table-filter match-name="COURTS" exclude="true"></table-filter>
+		<table-filter match-name="CSPS" exclude="true"></table-filter>
+		<table-filter match-name="DATA_HEADERS" exclude="true"></table-filter>
+		<table-filter match-name="DB_VERSION" exclude="true"></table-filter>
+		<table-filter match-name="ERROR_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="GENERATED_ERRORS" exclude="true"></table-filter>
+		<table-filter match-name="GENERATED_EXCELS" exclude="true"></table-filter>
+		<table-filter match-name="LC025_RESPONSES" exclude="true"></table-filter>
+		<table-filter match-name="LC026_RESPONSE_ATTACHMENTS" exclude="true"></table-filter>
+		<table-filter match-name="LC027_RESPONSES_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="LC028_RESPONSE_ERROR_INFO" exclude="true"></table-filter>
+		<table-filter match-name="PROCEDURE_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="PROVINCES" exclude="true"></table-filter>
+		<table-filter match-name="RECEIVED_ERRORS" exclude="true"></table-filter>
+		<table-filter match-name="RESPONSE_API_PROCESS_STATE" exclude="true"></table-filter>
+		<table-filter match-name="RESPONSE_PROCESS_STATE" exclude="true"></table-filter>
+		<table-filter match-name="RESPONSE_STATUS" exclude="true"></table-filter>
+		<table-filter match-name="RESPONSES" exclude="true"></table-filter>
+		<table-filter match-name="RESPONSES_API" exclude="true"></table-filter>
+		<table-filter match-name="SIGNATURES" exclude="true"></table-filter>
+		<table-filter match-name="SIGNATURES_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_01_TITULAR_TELEFONIA" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_02_TITULAR_Y_MSISDN" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_03_CONTRATO" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_04_PUK" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_05_MSISDN" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_06_ESTADO_LINEA" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_07_FACT_Y_PAGO" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_08_FACTURA" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_09_TRAFICO" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_10_TRAFICO_Y_LOC" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_11_TRAFICO_DATOS" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_12_TRAF_DATOS_Y_LOC" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_13_TRAFICO_BTS" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_14_TRAFICO_ABONADOS" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_15_LOCALIZACION" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_16_TITULAR_INTERNET" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_17_INFO_IP_Y_PUERTOS" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_18_EMAIL" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_19_TRAFICO_EMAIL" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_20_TRAFICO_IN_EMAIL" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_21_TRAFICO_OUT_EMAIL" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_22_TITULAR_EMAIL" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_23_ESTADO_SERVICIO" exclude="true"></table-filter>
+		<table-filter match-name="TIPO_24_FECHA_ACT_SERVICIO" exclude="true"></table-filter>
+		<table-filter match-name="TOWNS" exclude="true"></table-filter>
+		<table-filter match-name="WARRANT_ATTACHMENTS" exclude="true"></table-filter>
+		<table-filter match-name="WARRANTS" exclude="true"></table-filter>
+	
+		<!-- FIN ESQUEMA RSP -->
+	<!-- ************************************************************************ -->
+	
+</hibernate-reverse-engineering>

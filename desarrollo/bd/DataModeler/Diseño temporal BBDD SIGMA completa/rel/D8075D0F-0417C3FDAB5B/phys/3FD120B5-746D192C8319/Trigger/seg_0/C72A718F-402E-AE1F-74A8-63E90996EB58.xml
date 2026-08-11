@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="AD_USERS_TGR_AI" directorySegmentName="seg_0" id="C72A718F-402E-AE1F-74A8-63E90996EB58">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.AD_USER_PK_ID is null or :NEW.AD_USER_PK_ID = &apos;0&apos;) then &lt;br&gt;    :new.AD_USER_PK_ID := AD_USERS_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>AFA5CE9E-6DEA-DD58-AD2A-E7A3108E43EB</table>
+</TriggerOraclev10g>

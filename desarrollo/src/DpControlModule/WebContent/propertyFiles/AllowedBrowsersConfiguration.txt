@@ -1,0 +1,40 @@
+-- 		"browser": "Chrome", 	-- Navegador que aceptamos, este nombre debera coincidir con uno del listado de http://docs.sencha.com/extjs/5.0.0/api/Ext.env.Browser.html#method-is ya que se utiliza Extjs para la validacion
+--		"show":"Google Chrome",	-- Nombre que se mostrara en el mensaje de navegadores soportados
+--		"interval": {	 		-- intervalo de versiones que soportamos
+--			"begin": "40.0",	-- Versión inicial que soportamos ( -1 si no se debe tener en cuenta)
+--			"end": "54.0"		-- Versión final que soportamos (-1 si no se debe tener en cuenta)
+--		},
+--	 	"exact": "-1",	 		-- Indicara la version exacta del navegador que admitimos ( -1 si no se debe tener en cuenta)
+--		"exactMode": false 		-- indicador que nos indicara en que atributo debemos fijarnos: true = exact , false = interval
+[
+	{
+		"browser": "Chrome",
+		"show":"Chrome (<strong>Recomendado</strong>)",
+		"interval": {
+			"begin": "38.0.2125.104",
+			"end": "54.0.2840.71"
+		},
+		"exact": "-1",
+		"exactMode": false
+	},
+	{
+		"browser": "Firefox",
+		"show":"Firefox (<strong>Recomendado</strong>)",
+		"interval": {
+			"begin": "40.0",
+			"end": "49.0"
+		},
+		"exact": "-1",
+		"exactMode": false
+	},
+	{
+		"browser": "IE",
+		"show":"Internet Explorer",
+		"interval": {
+			"begin": "-1",
+			"end": "-1"
+		},
+		"exact": "10.0",
+		"exactMode": true
+	}
+]

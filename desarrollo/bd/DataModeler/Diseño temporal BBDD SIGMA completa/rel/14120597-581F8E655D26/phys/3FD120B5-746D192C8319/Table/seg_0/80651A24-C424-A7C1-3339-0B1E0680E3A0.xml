@@ -1,0 +1,1276 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="FC004_FILE_GEN_MODES" directorySegmentName="seg_0" id="80651A24-C424-A7C1-3339-0B1E0680E3A0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<schemaObject>830D2AF1-AC86-BE54-F437-4078D133D00B</schemaObject>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g" name="PL3" id="D8AD4BCD-5F00-77F8-D2E7-1D071653F63F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<columnIDs>426831E3-C3DB-7A64-1DBC-FD1ECDF91C89</columnIDs>
+<partitionType>REFERENCE</partitionType>
+<refConstraint>376E5543-743F-500A-1BE7-5F705820FBBF</refConstraint>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="FC004_FC001_ID" id="426831E3-C3DB-7A64-1DBC-FD1ECDF91C89">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:57 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FC004_FC002_ID" id="7AC64F6B-BEEB-ED21-E3CD-1DCEB376F2BF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:57 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FC004_CSP_INFO_VALUE" id="A5228595-DA00-C6AD-D9E5-827606BEE253">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:57 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_FC004" id="9C8332E9-3995-560E-E266-8BA951BFC09D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:07 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<schemaObject>830D2AF1-AC86-BE54-F437-4078D133D00B</schemaObject>
+<segment>81EAAA15-80C5-FACA-4C66-7C0A49E46DFC</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_FC004_FC001" id="376E5543-743F-500A-1BE7-5F705820FBBF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:22 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_FC004_FC002" id="B938C142-0EE1-1A45-B0C5-816379C2CA15">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:22 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21126" id="60A44176-E020-3427-9277-07EE9CD239D4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>1</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21127" id="34B16A36-A49C-D0AD-D98B-630E8AF21402">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>2</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21128" id="A8F481C7-0F08-8537-91A6-771E273F4DEF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>3</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21129" id="C38329EC-5F83-40AC-CBDD-89903BF0BE9F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>4</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21130" id="E357DEBD-2961-7FC9-89AE-28CF5A4B7559">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>5</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21131" id="FE496DA6-11B3-455D-91CA-A04883E8547C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>6</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21132" id="493EA65A-84F5-2AA7-32D2-25D563CD27B4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>7</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21133" id="964E4193-6523-A878-2A66-E875A14B017B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>8</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21134" id="5C958624-0B5E-816B-6418-1E83FFB619E1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>9</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21135" id="FF4E0F26-D777-899D-9E75-3037B6ADE0AC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>10</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21136" id="4BAAEEE1-750E-75A0-D8CC-4AEA7354B735">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:32 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>11</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21137" id="184619FE-56CA-0F0F-4E75-74B199105FA1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>12</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21138" id="483D5CFE-8A2D-19C0-5623-7BDD93C529B2">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>13</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21139" id="E5C9D3D6-9695-C71D-FB37-977651CDE9A7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>14</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21140" id="A5815340-31DE-EB80-015C-EE71CD3BF465">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>15</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21141" id="247631C7-6DE1-7323-7380-15AD11A8C0C7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>16</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21142" id="122F9C2F-48A0-D865-A124-BF93B8EEEC5D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>17</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21143" id="9BF0C27D-F2E0-6D54-958A-AA202D5CC3BC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>18</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21144" id="F1A807BC-DED0-4251-9DEB-BD0D96B1ABE1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>19</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21145" id="49EABB7E-CD79-5B37-7A93-D828BDA7EE37">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>20</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21146" id="A3438620-3D76-B6EF-10C1-BC5B2769D21B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>21</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21147" id="5D4B13E9-94E3-30F3-0FE7-D0C802D62A37">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>22</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21148" id="8A13BA0F-9B0D-4C4B-5D20-2DAD517EF449">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>23</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21149" id="4F1A333A-697A-1468-5D18-858FE0D13AB7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>24</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21150" id="66EEFDC1-409B-03EC-CF57-EA47A938EF7C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>25</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21151" id="804D7530-2BA9-6BEC-1CAB-B8706F5C6125">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>26</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21152" id="8F4A8FDE-12E7-C933-0663-3D29AC146E34">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>27</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21153" id="CA9556C1-0861-DA55-6278-CD3305C91BD6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>28</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21154" id="A66DC60B-8C1B-B464-9F60-69AAB8BF0984">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>29</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21155" id="D7F286B2-0786-416E-CE44-48406AE7E981">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>30</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21156" id="E16C0D99-2886-47DE-4A14-C538CCE54BE9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>31</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21157" id="6B6FE7E0-47BF-7970-8B12-FEAFA535EFB7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>32</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21158" id="BC182CB7-33C7-CD85-43B9-A0E8FD8BEE60">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>33</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21159" id="979EA1B0-09B6-BE20-3D38-F70B8F5E1944">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>34</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21160" id="2B55C572-BECC-C8FB-6201-42111D3745E9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>35</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21161" id="FAF587A0-E3A6-F421-243F-FC1A46F78130">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>36</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21162" id="F10B0E1C-A662-FEF1-1B96-51231B8923C3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>37</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21163" id="E43DC033-893B-532C-BA4D-FE7867D7D033">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>38</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21164" id="704731B5-ECF3-1BFA-C5A6-156FBF7BC1D8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>39</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21165" id="39680B7A-05A9-970E-C7A3-CADE0A3CCC98">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>40</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21166" id="72BC8E04-F5DE-3ACF-FCCA-5B3B4CFF804D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>41</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21167" id="7EEC00AA-1711-0160-FDAB-6F38979B0D01">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>42</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21168" id="82FCF231-97A2-A8CF-AEE5-EA54820CAD04">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>43</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21169" id="EDF65467-4E26-84AD-E589-1E2B94134FEC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>44</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21170" id="377E412B-A529-0E2A-643A-33705FCFC1E6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>45</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21171" id="1E3B1417-4FE3-9DE1-8653-77CCBAC005D7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:33 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>46</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21172" id="F7B5EE5F-D8F4-4A83-BC23-1AAC36D0C4F6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>47</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21173" id="3F2646DD-B219-97AB-08AA-C074223E10C7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>48</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21174" id="005D5AA0-5ECB-B20E-493B-575F7F9520A7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>49</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21175" id="EC30E934-A3C7-8F1C-6867-94E7019DD503">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>50</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21176" id="F5BB682F-09BF-9D41-034E-56870AD716BC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>51</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21177" id="3C5BA869-E029-C2FE-954F-D98C2DD194E1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>52</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21178" id="11C45654-3EFE-2AE0-89AD-1DB5EFE45B82">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>53</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21179" id="4FDE61D6-D038-B51E-0EBC-080E6E1DF22B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>54</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21180" id="B7F2EED3-E908-C42B-85A3-454BAAB25D62">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>55</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21181" id="2187EB8F-AB7B-8257-D736-D762D60C01AA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>56</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21182" id="BC95B4CB-53EF-29D9-CC86-CEC1BF8BC5D6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>57</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21183" id="65CAE956-5F61-CE77-BE9E-57DFA32F8FDC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>58</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21184" id="53277F72-B943-CAF3-B3C6-0C17A745E6AA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>59</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21185" id="B21ED8C7-07D1-EDE0-2287-00B86C7C6554">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>60</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21186" id="97556D43-186C-5066-1545-26EF09E542AB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>61</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21187" id="39C4783F-8419-9F83-8634-E2CA164F7B4F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>62</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21188" id="E15BDCC7-E31C-3DA3-65D9-29A83F260621">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>63</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21189" id="2BBCBBC0-7ECC-EA6F-A3A1-0D022E39778A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>64</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21190" id="CE318756-A8BD-04AB-C457-FE93987661CA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>65</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21191" id="41EF649B-0B0C-47E7-70F9-8F4C0B4B3ED5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>66</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21192" id="82B9BA97-B2E7-5366-886C-898FC29C2903">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>67</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21193" id="63DF5C20-F9F1-5244-C683-D3B94091ABD7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>68</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21194" id="9DAB1937-4B94-8F68-A262-773438C2FFC1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>69</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21195" id="E140BA9E-213F-F453-3018-0198A68EEE93">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>70</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21196" id="4CFAA47B-0AEC-A6FE-B33A-BC95982E0861">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>71</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21197" id="110E8879-0497-2C85-ED6B-3C65CDC06E53">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>72</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21198" id="755A3A1E-9DC3-E04B-B8ED-233914330659">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:34 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>73</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21199" id="227C05D0-B780-F7F3-1481-72C490A9EC13">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>74</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21200" id="93EE5B7F-7D9F-9F72-E8C5-A65888A10257">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>75</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21201" id="F423E39A-DDC0-96CE-4029-B824F7E18E2D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>76</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21202" id="40C84840-1C90-C1FD-EFE2-3E34D68A4FF9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>77</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21203" id="3EF689B2-22CF-C92E-3144-51E86C879C3D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>78</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21204" id="5BDEE36E-AA61-E6F0-8E4B-80FB6E2A669C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>79</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21205" id="F9E612FC-7EBE-3922-B860-4454530EF495">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>80</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21206" id="13147EB1-473F-F598-50B0-2B65CA0CAE31">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>81</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21207" id="B6DFFE20-6603-EAB1-2BB8-2A605E801F90">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>82</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21208" id="EA5D9C67-2ABF-42EC-E459-7356E5629C3E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>83</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21209" id="DED1E7E5-404A-33A2-2EDD-ABFBAE6CBAB1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>84</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21210" id="06D8EF17-D9AF-74DE-0247-2AFACFA391D2">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>85</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21211" id="C0D36C8F-1ED2-230E-1F79-B6E3E441F782">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>86</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21212" id="14281D14-E9CE-772D-BE08-5AC910088579">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>87</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21213" id="75A929EB-933C-D067-C999-905F5FB2D075">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>88</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21214" id="A2C85226-98BD-3B77-583C-B7EB1C73B3B7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>89</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21215" id="37103395-FB0D-EF39-BADD-93B9ED547F14">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>90</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21216" id="66441C05-56BC-213E-FAD1-E6C576A7313E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>91</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21217" id="81C87E4D-70C2-D831-89AE-76F7A489A70F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>92</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21218" id="012EEE21-C8A9-AFCD-B02A-BD1ED57D44B3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>93</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21219" id="2FA697B5-D5B5-EDBE-B7C2-9B9943AA3C66">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>94</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21220" id="B6480957-B5A8-FFBB-CC55-A99F77FF38CC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>95</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21221" id="E7E18A28-AA8E-52E0-9E31-3BEAB6164690">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>96</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21222" id="3EE5B8E0-0E5D-602D-3F88-57B0FF595B74">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>97</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21223" id="4E1FFD52-8EAE-52EA-2215-133C0CEBF3D1">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>98</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21224" id="E9AC42A3-2C9D-9999-28CE-BF81EB5F6BF3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>99</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21225" id="B092A8C7-E485-17F6-CD1C-1B6C9D8D3AFD">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>100</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21226" id="3A19C2A8-95FF-1E3F-C760-21A06ADDDA92">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>101</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21227" id="DE31A107-056B-73B6-59DF-557B3B7A246E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>102</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21228" id="E6290939-DD78-8A37-24CB-5109D4268ED2">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>103</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21229" id="0454E726-D3CA-0AC1-025C-9F5ED40CB7E8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:35 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>104</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21230" id="5D74C8C4-9242-CBB4-1185-68EAFBA7ECE7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>105</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21231" id="E24D5D22-0E8F-505F-4C54-31D320FE3FA9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>106</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21232" id="0E7454EF-86EB-F2B9-E6EB-F79C127D3E13">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>107</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21233" id="B0B57972-46F9-EBD9-382A-ABA6F72CF1E0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>108</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21234" id="FE3BF27D-C37C-EB4C-3721-A76FF1652919">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>109</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21235" id="963C2158-08FA-8184-74F6-704F40AEC227">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>110</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21236" id="8A9BA3AE-568F-08C4-B871-9693060360B8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>111</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21237" id="999258FE-B44F-C6FA-0B9F-B1C64D794515">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>112</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21238" id="3E9507AE-BF3C-FFE3-C6DF-A1D57B6AFA07">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>113</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21239" id="BDFF6714-F3F0-91E0-2E57-65356121063E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>114</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21240" id="B323612A-76BF-4207-72DA-AFD8CA999E1A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>115</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21241" id="7997B3A5-935B-39BB-21C2-E841E0489727">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>116</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21242" id="A11406B0-EBBF-09A8-82DC-2E6D715FA6F4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>117</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21243" id="7F2930CE-7BDC-A271-4178-51374EEA8A66">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>118</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21244" id="2053F31D-0EEA-A13A-6561-6188558CA33F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>119</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="SYS_SUBP21245" id="93A17827-F88C-4287-6B61-AE25BC112610">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:36 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>120</position>
+<segment>75E7F99C-1BE0-683B-B037-0F8D94BC358F</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_FC004" id="16C5E5C5-670B-2405-6A21-E6E302E066C7">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:11 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<segment>81EAAA15-80C5-FACA-4C66-7C0A49E46DFC</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+<existingIndex>9C8332E9-3995-560E-E266-8BA951BFC09D</existingIndex>
+<indexSegment>81EAAA15-80C5-FACA-4C66-7C0A49E46DFC</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="TIPO_21_TRAFICO_OUT_EMAIL" directorySegmentName="seg_0" id="25098743-851C-2877-D81B-3571B13E4079">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:48:59 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>F81E2B1E-3C7D-2D37-326D-FDA117645369</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="FECHA_ENVIO" id="12311A03-4187-2AA5-5E15-75159CB09536">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RECORD_NUMBER" id="3E72D515-CC36-23C5-934A-704DB27C8A6F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TIPO_21_ID" id="4225ECD7-033F-9616-8562-570ABDCC65F3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RESPONSE_ID" id="62D3035B-40C3-3238-1EEB-FC13F10F04B8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ADDITIONAL_OTHER_INFO" id="66915929-C182-A54F-70F3-F5E9BB19DA06">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ADDITIONAL_CONTACT_INFO" id="C328EB78-9EF6-52D0-D0F3-739C8507C342">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="EMAIL_DESTINO" id="DF655AA4-CE30-687C-928E-C5B2B18CE37F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="TIPO_21_TRAFICO_OUT_EMAIL_PK" id="45ACC3A2-F8AC-A3B0-681F-FC3AE145562C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:09 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="TIPO_21_TRAFICO_OUT_EMAIL_PK" id="ABAEF0FB-6336-5402-B3D3-2A7994D9A89A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:12 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<segment>49822510-6727-8A48-EC3C-627BCBF4CA3A</segment>
+<tableSpace>E03EAD64-0BC0-29A0-FBA6-3DF159FC110A</tableSpace>
+<existingIndex>45ACC3A2-F8AC-A3B0-681F-FC3AE145562C</existingIndex>
+<indexSegment>49822510-6727-8A48-EC3C-627BCBF4CA3A</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

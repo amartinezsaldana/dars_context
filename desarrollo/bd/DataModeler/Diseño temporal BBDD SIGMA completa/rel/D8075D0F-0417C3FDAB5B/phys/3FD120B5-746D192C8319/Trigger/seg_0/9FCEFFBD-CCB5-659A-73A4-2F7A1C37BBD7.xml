@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="HI_STATES_BCK_TMP_AI" directorySegmentName="seg_0" id="9FCEFFBD-CCB5-659A-73A4-2F7A1C37BBD7">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  &lt;br&gt;   if inserting then &lt;br&gt;      if (:NEW.&quot;HI_STATES_BCK_TMP_ID&quot; is null or :NEW.&quot;HI_STATES_BCK_TMP_ID&quot; = &apos;0&apos;) then &lt;br&gt;         select HI_STATES_BCK_SEQ.nextval into :NEW.&quot;HI_STATES_BCK_TMP_ID&quot; from dual; &lt;br&gt;      end if; &lt;br&gt;   end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>5D9E9A10-C9B9-543A-27E3-9A2317F9B4DB</table>
+</TriggerOraclev10g>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+  <Appenders>
+  	<Console name="Console" target="SYSTEM_OUT">
+      <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+    </Console>
+    <RollingFile name="fileInfo" fileName="E:/SIGMA/LOGS/DARSUTILS/darsUtilsModuleInfoLog.log"  filePattern="E:/SIGMA/LOGS/DARSUTILS/backupInfo/%d{yyyy}/%d{MM}/darsUtilsModuleInfoLog_%d{yyyy-MM-dd}-%i.log">
+      <PatternLayout>
+        <Pattern>>> %d{dd/MM/yyyy HH:mm:ss} %p %m %ex%n</Pattern>   
+      </PatternLayout>
+           <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+			<SizeBasedTriggeringPolicy size="2mb" />         
+      </Policies>      
+    </RollingFile>
+    <RollingFile name="fileError" fileName="E:/SIGMA/LOGS/DARSUTILS/darsUtilsModuleErrorLog.log"  filePattern="E:/SIGMA/LOGS/DARSUTILS/backupError/%d{yyyy}/%d{MM}/darsUtilsModuleErrorLog_%d{yyyy-MM-dd}-%i.log">
+      <PatternLayout>
+        <Pattern> %d{dd/MM/yyyy HH:mm:ss} %p >> Message : %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>   
+            <SizeBasedTriggeringPolicy size="2mb" />         
+      </Policies>
+    </RollingFile>
+     <RollingFile name="fileAudit" fileName="E:/SIGMA/LOGS/DARSUTILS/darsUtilsModuleAuditLog.log" filePattern="E:/SIGMA/LOGS/DARSUTILS/backupAudit/%d{yyyy}/%d{MM}/darsUtilsModuleAuditLog_%d{yyyy-MM-dd}-%i.log">
+      <PatternLayout>
+        <Pattern>>> %d{dd/MM/yyyy HH:mm:ss} %p %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>  
+            <SizeBasedTriggeringPolicy size="2mb" />          
+      </Policies>
+    </RollingFile>
+  </Appenders>
+  <Loggers>
+  	<Root level="DEBUG" additivity="false">
+    </Root>
+	<Logger name = "utilities.Log4jGenerator" additivity="false">
+		<AppenderRef ref="fileInfo" level="ERROR"/>
+		<AppenderRef ref="fileInfo" level="INFO"/>
+		<AppenderRef ref="fileInfo" level="DEBUG"/>
+	</Logger>
+	<Logger name = "utilities.Log4jGeneratorAudit" additivity="false">
+		<AppenderRef ref="fileAudit" level="INFO"/>
+	</Logger>
+	<Logger name = "utilities.Log4jGeneratorError" additivity="false">
+		<AppenderRef ref="fileError" level="ERROR"/>
+	</Logger>
+  </Loggers>
+</Configuration>

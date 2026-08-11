@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="AD_USERS_TGR_AI" directorySegmentName="seg_0" id="58DAF1AC-3A5D-2629-C1D9-5FAFC1C0D377">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>AD_USERS_TGR_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.AD_USER_PK_ID is null or :NEW.AD_USER_PK_ID = &apos;0&apos;) then &lt;br/&gt;    :new.AD_USER_PK_ID := AD_USERS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>7F49A67B-E2EC-0E61-5676-0D713C91C04D</table>
+</TriggerOraclev10g>

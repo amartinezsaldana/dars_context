@@ -1,0 +1,43 @@
+.sg-dashboard {
+  height: 100%;
+
+  &-content {
+    height: calc(100% - 64px);
+  }
+  &-content__col {
+    display: flex; 
+    flex-direction: column; 
+    height: 100%;
+  }
+  &-content__row {
+    height: 100%; 
+    background-color: white;
+  }
+  &-content__card {
+    display: flex; flex-direction: row; gap: 24px; align-items: flex-start;
+  }
+  &-content__scroll-container {
+    flex: 1 1 auto;    
+    overflow-y: auto;  
+    padding: 8px;
+  }
+  &-content__notification {
+    padding: 8px;
+    border-bottom: 1px solid #c8c8c8;
+    display: flex;
+    flex-direction: column;
+    background-color: #fbfbfb;
+  }
+  &-content__notification-date {
+    font-size: 11px;
+    font-weight: 600;
+  }
+  &-content__notification-message {
+    font-size: 14px;
+  }
+  &-content__notification-title {
+    font-size: 16px;
+    font-weight: bold;
+  }
+}
+

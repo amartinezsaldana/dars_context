@@ -1,0 +1,101 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+	     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  		 <modelVersion>4.0.0</modelVersion>
+  		 
+  <groupId>es.dars.sigma</groupId>
+  <artifactId>sigma-all</artifactId>
+  
+  <packaging>pom</packaging>
+  
+  	<parent>
+	  	<groupId>es.dars</groupId>
+	  	<artifactId>pom-dars</artifactId>
+	  	<version>1.0.0</version>
+  	</parent>
+  
+  <modules>
+  	<!-- Maven -->
+  	<module>../sigma/pom.xml</module>
+  	<module>../sigma-war/pom.xml</module>
+  	
+  	<!-- Config -->
+  	<module>../DwmsConfig/pom.xml</module>
+  	
+  	<!-- Tools -->
+  	<module>../RdhiTools/pom.xml</module>
+  	<module>../SGIBeanLayer/pom.xml</module>
+  	<module>../SGIDAOLayer/pom.xml</module>
+  	<module>../RdhiBeanControlLayer/pom.xml</module>
+  	<module>../DpTools/pom.xml</module>
+  	<module>../ExecutorThreadTools/pom.xml</module>
+  	<module>../RdhiFileTools/pom.xml</module>
+  	<module>../cspSenderTools/pom.xml</module>
+  	<module>../SFItools/pom.xml</module>
+  	
+  	<!-- Auditoria -->
+  	<module>../AuditBeanLayer/pom.xml</module>
+  	<module>../AuditDAOLayer/pom.xml</module>
+  	<module>../AuditManagerLayer/pom.xml</module>
+  	<module>../AuditModule/pom.xml</module>
+  	
+  	<!-- Core -->
+  	<module>../CoverDocsModule/pom.xml</module>
+  	<module>../DpControlModule/pom.xml</module>
+  	<module>../DpRdhiRestService/pom.xml</module>
+  	<module>../RdhiDaoControlLayer/pom.xml</module>
+  	<module>../RdhiHistoricalFlowState/pom.xml</module>
+  	<module>../RdhiJaxbLayer/pom.xml</module>
+  	<module>../WmsIntegratorPeriodicalTask/pom.xml</module>
+  	<module>../WmsJaxbLayer/pom.xml</module>
+  	
+  	<!-- Evidencias Legal -->
+  	
+  	<!-- Firma Digital -->
+  	<module>../RdhiDigitalSignatureModule/pom.xml</module>
+  	<module>../SignatureWebServiceDars/pom.xml</module>
+  	<module>../SignatureWebServiceTrustedX/pom.xml</module>
+  	
+  	<!-- Gestion Usuarios -->
+  	<module>../ADManagerLayer/pom.xml</module>
+  	<module>../UserManagerLayer/pom.xml</module>
+  	<module>../UserManagementModule/pom.xml</module>
+  	
+  	<!-- Intervencion -->
+  	<module>../APIManagerLayer/pom.xml</module>
+  	<module>../Hi1JaxbLayer/pom.xml</module>
+  	<module>../Hi1ManagerLayer/pom.xml</module>
+  	<module>../Hi1PeriodicalCloser/pom.xml</module>
+  	
+  	<!-- LECRIM -->
+  	<module>../LECManagerLayer/pom.xml</module>
+  	
+  	<!-- Reception -->
+  	<module>../RdhiExcelGeneratorWithControlLayer/pom.xml</module>
+  	
+  	<!-- Sistema Incidencias -->
+  	<module>../SGIManager/pom.xml</module>
+  	
+  	<!-- Tareas Periodicas -->
+  	<module>../cspPeriodicalSender/pom.xml</module>
+  	<module>../DwmsPeriodicalSignature/pom.xml</module>
+  	<module>../ExcelRequestLoader/pom.xml</module>
+  	<module>../PeriodicalFileRelocator/pom.xml</module>
+  	<module>../RdhiLePeriodicalTask/pom.xml</module>
+  	<module>../RdhiPeriodicalPicker/pom.xml</module>
+  	<module>../SIGMAFileIntegration/pom.xml</module>
+  	
+  	<!-- Modulos -->
+  	<module>../FrontDAPI/pom.xml</module>
+  	<module>../RdhiControlModule/pom.xml</module>
+  	<module>../RdhiLeControlModule/pom.xml</module>
+  	<module>../Hi1ControlModule/pom.xml</module>
+  	<module>../LECControlModule/pom.xml</module>
+  	<module>../WarrantManagementModule/pom.xml</module>
+  	<module>../RdhiPreAltaModule/pom.xml</module>
+  	<module>../SGIControlModule/pom.xml</module>
+  	<module>../RdhiReceptionControlModule/pom.xml</module>
+  	<module>../RdhiManagerControlLayer/pom.xml</module>
+  	
+  </modules>
+</project>

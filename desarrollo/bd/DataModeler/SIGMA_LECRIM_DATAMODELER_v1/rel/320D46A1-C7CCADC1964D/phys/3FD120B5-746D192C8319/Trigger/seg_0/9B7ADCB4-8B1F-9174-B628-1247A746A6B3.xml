@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="HI1_REQUESTS_PK_TRG_AI" directorySegmentName="seg_0" id="9B7ADCB4-8B1F-9174-B628-1247A746A6B3">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>HI1_REQUESTS_PK_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.HI1_REQUEST_PK_ID is null or :NEW.HI1_REQUEST_PK_ID = &apos;0&apos;) then &lt;br/&gt;    :new.HI1_REQUEST_PK_ID := HI1_REQUESTS_PK_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>B5A549F7-40F4-7F64-6EF3-90E293AE9A93</table>
+</TriggerOraclev10g>

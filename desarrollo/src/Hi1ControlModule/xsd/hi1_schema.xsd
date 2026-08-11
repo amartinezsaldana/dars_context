@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2006 U (http://www.altova.com) by Tal (Verint) -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:gsa="http://www.verint.co.il/GSA/API" elementFormDefault="unqualified" attributeFormDefault="unqualified" version="0.010" xml:lang="EN">
+  <xs:element name="request">
+    <xs:complexType>
+      <xs:sequence>
+        <!-- Request id 
+        The request identifier will be generate by WMS system.
+        Must follows format - 
+        LLLL_Tssssss_AAAA
+        
+        Where: 
+        
+        LLLL (LEA identifier) is the abbreviation for the LEA group name as specified in the attached excel file
+        T - (Type) will always be A when sent from the WMS system, should be G when sent from GAITA
+        ssssss - serial number from 000000 to 999999
+        AAAA - year in 4 lettrs, e.g 1990
+        
+        -->
+        <xs:element name="request_id" type="xs:string" minOccurs="0" maxOccurs="1" />
+	<!-- Request mode
+        1 - New
+        2 - Extension
+        3 - Close -->
+        <xs:element name="request_mode" type="xs:int" minOccurs="1" maxOccurs="1" />
+        <!-- is_urgent
+        Specify whether the request is urgent 
+        0-	Normal
+        1-	Urgent -->
+        <xs:element name="is_urgent" type="xs:int" minOccurs="1" maxOccurs="1" />
+        <!-- original_warrant_exist
+        Indicates whether the original warrant from judge was received
+        0 - No
+        1 - Yes -->
+        <xs:element name="original_warrant_exist" type="xs:int" minOccurs="0" maxOccurs="1" />
+        <!-- warrant_creation_date 
+        Warrant creation date As stated by the Judge MM/DD/YYYYTHH:MM:ss.SSSZ -->
+        <xs:element name="warrant_creation_date" type="xs:dateTime" minOccurs="1" maxOccurs="1" />
+        <!-- created_by 
+        The user that created the request -->
+        <xs:element name="created_by" type="xs:string" minOccurs="0" maxOccurs="1" />
+        <!-- start_time 
+        Warrant activation date / time format MM/DD/YYYYTHH:MM:ss.SSSZ -->
+        <xs:element name="start_time" type="xs:dateTime" minOccurs="1" maxOccurs="1" />
+        <!-- end_time 
+        Warrant deactivation date / time M/DD/YYYYTHH:MM:ss.SSSZ -->
+        <xs:element name="end_time" type="xs:dateTime" minOccurs="1" maxOccurs="1" />
+        <!-- LEA_mc_name 
+        The LEA monitoring center the request assigned to. 
+        The MC names will be preconfigured on both communication sides. 
+        Currently the possible values for example TME operator are:
+        1.	DGGC1_TME
+        2.	DGGC2_TME
+        3.	DGGC3_TME
+        4.	DGAI1_TME
+        5.	DGAI2_TME
+        6.	DGAI3_TME
+
+        -->
+        <xs:element name="LEA_mc_name" type="xs:string" minOccurs="1" maxOccurs="1" />
+        <!-- CSP_name 
+        The Communication Service Provider the request assigned to, list of possible values provided as a seperate excel file
+        Possible values including the full name. This list can be updated by configuration (taking changes from GAITA). 
+          1. Movistar
+          2. Telefonica Fija
+	  3. Vodafone
+        -->
+        <xs:element name="CSP_name" type="xs:string" minOccurs="1" maxOccurs="1" />
+        <!-- request_case 
+        Specifies the case the request is assigned to -->
+        <xs:element name="request_case" type="xs:string" minOccurs="1" maxOccurs="1"/>
+        <!-- request_sub_case 
+        Specified the sub case the request assigned to -->
+        <xs:element name="request_sub_case" type="xs:string" minOccurs="0" maxOccurs="1"/>
+        
+        
+        
+        <!--ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI -->
+        <!-- CASO PARA ETI -->
+        <xs:element name="caso_ETI">
+         <xs:complexType>
+         <xs:sequence>
+		         <!--ETI CASO 1-->
+		        <xs:element name="caso_nivel_1" minOccurs="1" maxOccurs="1">
+		        	<xs:simpleType>
+		        		<xs:restriction base="xs:string">
+		        			<xs:maxLength value="40"/>
+		        		</xs:restriction>
+		        	</xs:simpleType>
+		        </xs:element>
+		       	 <!--ETI CASO 2-->
+		       	<xs:element name="caso_nivel_2" minOccurs="1" maxOccurs="1">
+		       	<xs:simpleType>
+		        		<xs:restriction base="xs:string">
+		        			<xs:maxLength value="4"/>
+		        		</xs:restriction>
+		        	</xs:simpleType>
+		        </xs:element>
+		       	<!--ETI CASO 3-->
+		       	<xs:element name="caso_nivel_3" minOccurs="1" maxOccurs="1">
+		       	<xs:simpleType>
+		        		<xs:restriction base="xs:string">
+		        			<xs:maxLength value="150"/>
+		        		</xs:restriction>
+		        	</xs:simpleType>
+		        </xs:element>
+		     </xs:sequence>
+         </xs:complexType>
+        </xs:element>
+       <!--ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI-ETI -->
+       
+       
+        <!-- Se añaden los usuarios pertenecientes al sistema SITEL o GOLF -->       
+        <xs:element name="usuarios_sistema" type="xs:string" minOccurs="0" maxOccurs="1"/> 
+        
+        <!-- LEA group name
+        The LEA group that created the request
+        One of the following:
+        
+      	1. ASUNTOS INTERNOS
+      	2. INFORMACION
+         -->
+        <xs:element name="LEA_group_name" type="xs:string" minOccurs="1" maxOccurs="1" />
+        <!-- manual_Delivery_destination
+        For requests where the delivery address will be manually typed within the request 
+        (Rather than provided as part of agreed configuration) as the MC -->
+        <xs:element name="manual_delivery_destination" type="xs:string" minOccurs="0" maxOccurs="1" />
+        <!-- is_special_assignment
+        Specifies whether the requet is private request. 
+        Private requests are visible only to the request creator or an administrator
+        The default value is no.
+              
+              0 - No
+              1 - Yes
+        -->
+        <xs:element name="is_special_assignment" type="xs:string" minOccurs="0" maxOccurs="1" />
+        <!-- comments
+        Enables the investigator/administrator to fill up some comments for CSP -->
+        <xs:element name="CSP_message" type="xs:string" minOccurs="0" maxOccurs="1" />
+        <!--  Include the warrant attachment file -->
+        <xs:element name="warrant_attachments">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="warrant_attachment" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="warrant_attachment_name" type="xs:string" />
+                    <xs:element name="is_warrant" type="xs:int" />
+                    <xs:element name="file_content" type="xs:base64Binary" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <!-- num_requests_in_warrant
+        Used to provide information regarding how many requests the attached warrant is related to -->
+        <xs:element name="num_requests_in_warrant" type="xs:string" minOccurs="0" maxOccurs="1" />
+        <!-- interception_mode
+	        0 - Call data only
+	        1 - Call data + call content -->
+        <xs:element name="interception_mode" type="xs:integer" minOccurs="1" maxOccurs="1" />
+        <!-- Specific_fields 
+        The following fields are considered customer specific fields and should be sent as such:  
+
+        1. Province - Mandatory, Court province, Full province name should be provided in UPPER CASE - list of possible values supplied as an additional excel file
+        2. Court Town - Mandatory, Court city, Full City name should be provided in UPPER CASE - list of possible values supplied as an additional excel file.                              Only cities that are under the specified Province should be selected. 
+        3. Type of Judiciary - Mandatory, The type of judicial court that issued the warrant in UPPER CASE - list of possible values supplied as an additional excel file.
+        4. Number of Judiciary - Optional, The number of the judicial court that issued the warrant-  Possible values 0-99
+        5. Type of Procedure - Mandatory, Procedure type as assigned by judge in UPPER CASE - list of possible values supplied as an additional excel file
+        6. Number of procedure - Mandatory, free text
+        7. Special follow Up - Optional, True/False
+        8. Location - Mandatory, It is mapped to GAITA UNIDAD Field (list will be delivered by customer) - in upper case
+        9. Department - Mandatory, It is mapped to GAITA GRUPO/ESPECIALIDAD field (list will be delivered by customer) - in upper case
+        10. Person of contact - Mandatory - list of possible values supplied as an additional excel file - in upper case
+        11. Person of contact number - Optional, Invetigator phone number
+        12. External Request ID - Mandatory, External request ID provider by GAITA and kept by WMS system.
+        13. Procedure Year - Optional, 4 digit number xpressing the year of the procedure
+ 
+	IMPORTANT NOTES: No need to send the "SEND_TO_CSP" parameter. It is recommended the usage of UPPER CASE in the field_value. 
+        -->
+        <xs:element ref="specific_fields" minOccurs="1" />
+        <xs:element name="request_type" minOccurs="1">
+          <xs:complexType>
+            <xs:choice>
+              <xs:element ref="target_key" minOccurs="1" />
+              <xs:element ref="query_element" minOccurs="0" />
+              <xs:element ref="information_request" minOccurs="0" />
+            </xs:choice>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="has_attachments" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="specific_fields">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="specific_field" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:attribute name="field_name" type="xs:string" />
+            <xs:attribute name="field_value" type="xs:string" />
+            <xs:attribute name="send_to_CSP" type="xs:int" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="target_key">
+    <xs:complexType>
+      <xs:sequence>
+      	<!-- target name
+        	Unique identifier for the target. FOr GAITA Purpose, the target key (phone number or other) can be sent -->
+        <xs:element name="name" type="xs:string"/>
+        <!-- case_id is the LIID
+	        Lawful interception identifier
+	        Will be generated by external system (GAITA)
+         -->
+        <xs:element name="case_id" type="xs:string" minOccurs="1"/>
+        <!-- network identifier 
+	        The types of network that need to be intercepted
+	        1 - GSM/GPRS
+	        3 - Fixed 
+	        8 - ISP (inluding ADSL Line interception)
+          	11 - Data retaintion
+          	13 - GPRS only
+          	14 - GSM only
+		
+		After long discussion with GAITA, only 3 network ID will be actually used. 
+		Verint leaves the option to use all netowrk IDs when GAITA adds this functionality. 
+		According to GAITA only the following num will be used (at the beginning):
+		1 - GSM/GPRS
+	        3 - Fixed 
+	        8 - ISP (inluding ADSL Line interception)
+         -->
+        <xs:element name="network_id" type="xs:integer" minOccurs="1"/>
+        <!-- network_num 
+          needed by system for defined network alias. Can sent always 1.
+        -->
+        <xs:element name="network_num" type="xs:integer" minOccurs="1"/>
+        <!-- interception criteria identifier 
+	        The type of criteria on the network to intercept the target by 
+	              1 - Phone number
+	              2 - IMSI
+	              4 - IMEI
+	              8 - MSISDN        
+	              524288 - Email 
+	              1048576 - IP Address/phone number (Phone number for ADSL lines)
+	      The interception Criteria should be matched to network_id according to the table sent by Verint.
+	      In general:
+		Network_id 3 (fixed) with Interception criteria 1 (Phone number)
+		Network_id 1 (GSM/GPRS) with Interception criteria 2, 4, 8 (IMSI, IMEI, MSISDN)
+		Network_id 8 (ISP) with interception critera 524288 (email), 1048576 (Phone number for ADSL)
+			        
+              -->
+        <xs:element name="interception_criteria" type="xs:integer" minOccurs="1"/>
+        <!-- interception_num
+          needed by system for defined interception alias name. Can sent always 1.
+          -->
+        <xs:element name="interception_num" type="xs:string" minOccurs="1"/>
+        <!-- interception identifier 
+	        The unique identifier which determines which target traffic should be monitored. 
+        For example, when intercepting target calls by phone number, this would be the actual phone number -->
+        <xs:element name="interception_id" type="xs:string" minOccurs="0"/>
+        <!-- is_stereo 
+	        Designates whether delivery from the should be done in mono or stereo
+	        Default value is stereo
+	        The parameter is only relevant for telephony traffic
+	     0 - Mono
+             1 - Stereo (only relevant when input from switch is stereo) 
+	According to agreed with GAITA, will always be sent as is_stereo = 1 (with value 1)
+
+	-->
+        <xs:element name="is_stereo" type="xs:integer" minOccurs="1"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="query_element">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="query_element_name" type="xs:string"/>
+        <xs:element name="query_type_id" type="xs:integer"/>
+        <xs:element name="caseId" type="xs:string"/>
+        <xs:element ref="input_values" minOccurs="0"/>
+        <xs:element ref="output_fields" minOccurs="0"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="input_fields">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="input_field" type="xs:string"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="output_fields">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="output_field" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="output_field">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="name" type="xs:string"/>
+        <xs:element name="query_field" type="xs:string"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="input_values">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="input_value" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="input_value">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="name" type="xs:string"/>
+        <xs:element name="input" type="xs:string"/>
+        <xs:element name="type" type="xs:string"/>
+        <xs:element name="display_text" type="xs:string"/>
+        <xs:element name="order" type="xs:int"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="information_request">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="information_id" type="xs:integer"/>
+        <xs:element name="information_type" type="xs:short"/>
+        <xs:element name="case_id" type="xs:string"/>
+        <xs:element name="interception_filter" type="xs:string"/>
+        <xs:element name="comments_to_csp" type="xs:string" />
+        <xs:element name="response_from_csp" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

@@ -1,0 +1,63 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  	<modelVersion>4.0.0</modelVersion>
+  	
+  <groupId>es.dars.sigma</groupId>
+  <artifactId>PeriodicalFileRelocator</artifactId>
+  <packaging>war</packaging>
+  <name>PeriodicalFileRelocator</name>
+  <description>PeriodicalFileRelocator</description>
+  
+  <parent>
+  	<version>2.10.0-SNAPSHOT</version>
+  	<groupId>es.dars</groupId>
+  	<artifactId>sigma-war</artifactId>
+  </parent>
+  
+  <dependencies>
+  	<!-- https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple -->
+	<dependency>
+	    <groupId>com.googlecode.json-simple</groupId>
+	    <artifactId>json-simple</artifactId>
+	</dependency>
+	
+	<!-- Dependencias de otros proyectos SIGMA -->
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>ExecutorThreadTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>Hi1ManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiBeanControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiDaoControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiFileTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiHistoricalFlowState</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiManagerControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>SFITools</artifactId>
+	</dependency>
+  </dependencies>
+</project>

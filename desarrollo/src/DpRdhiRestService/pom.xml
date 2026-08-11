@@ -1,0 +1,185 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    
+  <groupId>es.dars.sigma</groupId>
+  <artifactId>DpRdhiRestService</artifactId>
+  <packaging>war</packaging>
+  <name>DpRdhiRestService</name>
+  <description>DpRdhiRestService</description>
+  
+  <parent>
+  	<version>2.10.0-SNAPSHOT</version>
+  	<groupId>es.dars</groupId>
+  	<artifactId>sigma-war</artifactId>
+  </parent>
+  
+  <dependencies>
+  	<!-- https://mvnrepository.com/artifact/javax.activation/activation -->
+	<dependency>
+	    <groupId>javax.activation</groupId>
+	    <artifactId>activation</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/javax.mail/mail -->
+	<dependency>
+	    <groupId>javax.mail</groupId>
+	    <artifactId>mail</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/commons-cli/commons-cli -->
+	<dependency>
+	    <groupId>commons-cli</groupId>
+	    <artifactId>commons-cli</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/geronimo/geronimo-j2ee -->
+	<!-- <dependency>
+	    <groupId>geronimo</groupId>
+	    <artifactId>geronimo-j2ee</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/javax.xml.bind/jaxb-api -->
+	<!-- <dependency>
+	    <groupId>javax.xml.bind</groupId>
+	    <artifactId>jaxb-api</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/javax.xml/jaxb-impl -->
+	<!-- <dependency>
+	    <groupId>javax.xml</groupId>
+	    <artifactId>jaxb-impl</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/org.slf4j/jcl-over-slf4j -->
+	<!-- <dependency>
+	    <groupId>org.slf4j</groupId>
+	    <artifactId>jcl-over-slf4j</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/javax.ws.rs/jsr311-api -->
+	<dependency>
+	    <groupId>javax.ws.rs</groupId>
+	    <artifactId>jsr311-api</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-api -->
+	<dependency>
+	    <groupId>org.slf4j</groupId>
+	    <artifactId>slf4j-api</artifactId> 
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-simple -->
+	<dependency>
+	    <groupId>org.slf4j</groupId>
+	    <artifactId>slf4j-simple</artifactId>
+	</dependency>
+	<!-- <dependency>
+		<groupId>org.slf4j</groupId>
+		<artifactId>slf4j-log4j12</artifactId>
+	</dependency> -->
+	<!-- spring-core-4.3.4.jar -->
+	<dependency>
+		<groupId>org.springframework</groupId>
+		<artifactId>spring-core</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/stax/stax-api -->
+	<dependency>
+	    <groupId>stax</groupId>
+	    <artifactId>stax-api</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.apache.wink/wink-client -->
+	<!-- <dependency>
+	    <groupId>org.apache.wink</groupId>
+	    <artifactId>wink-client</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/org.apache.wink/wink-client-apache-httpclient -->
+	<!-- <dependency>
+	    <groupId>org.apache.wink</groupId>
+	    <artifactId>wink-client-apache-httpclient</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/org.apache.wink/wink-common -->
+	<!-- <dependency>
+	    <groupId>org.apache.wink</groupId>
+	    <artifactId>wink-common</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/org.apache.wink/wink-server -->
+	<!-- <dependency>
+	    <groupId>org.apache.wink</groupId>
+	    <artifactId>wink-server</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/org.apache.wink/wink-spring-support -->
+	<!-- <dependency>
+	    <groupId>org.apache.wink</groupId>
+	    <artifactId>wink-spring-support</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/org.apache.wink/wink-webdav -->
+	<!-- <dependency>
+	    <groupId>org.apache.wink</groupId>
+	    <artifactId>wink-webdav</artifactId>
+	</dependency> -->
+	<!-- https://mvnrepository.com/artifact/org.glassfish.jersey.core/jersey-client -->
+	<dependency>
+	    <groupId>org.glassfish.jersey.core</groupId>
+	    <artifactId>jersey-client</artifactId>
+	</dependency>
+			<!-- https://mvnrepository.com/artifact/org.glassfish.jersey.core/jersey-common -->
+	<dependency>
+	    <groupId>org.glassfish.jersey.core</groupId>
+	    <artifactId>jersey-common</artifactId>
+	</dependency>
+			<!-- https://mvnrepository.com/artifact/org.glassfish.jersey.containers/jersey-container-servlet-core -->
+	<dependency>
+	    <groupId>org.glassfish.jersey.containers</groupId>
+	    <artifactId>jersey-container-servlet-core</artifactId>
+	</dependency>
+			<!-- https://mvnrepository.com/artifact/org.glassfish.jersey.containers/jersey-container-servlet -->
+	<dependency>
+	    <groupId>org.glassfish.jersey.containers</groupId>
+	    <artifactId>jersey-container-servlet</artifactId>
+	</dependency>
+			<!-- https://mvnrepository.com/artifact/org.glassfish.jersey.core/jersey-server -->
+	<dependency>
+	    <groupId>org.glassfish.jersey.core</groupId>
+	    <artifactId>jersey-server</artifactId>
+	</dependency>
+	<dependency>
+	    <groupId>org.glassfish.jersey.inject</groupId>
+	    <artifactId>jersey-hk2</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/xerces/xercesImpl -->
+	<dependency>
+	    <groupId>xerces</groupId>
+	    <artifactId>xercesImpl</artifactId>
+	</dependency>
+	<!-- json-20180130.jar -->
+	<dependency>
+		<groupId>org.json</groupId>
+		<artifactId>json</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<!-- Dependencias de proyectos SIGMA -->
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>ADManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>Hi1ManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiBeanControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiDaoControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiManagerControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>UserManagerLayer</artifactId>
+	</dependency>
+	
+  </dependencies>
+</project>

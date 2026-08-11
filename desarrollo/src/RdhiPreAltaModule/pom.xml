@@ -1,0 +1,169 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  	<modelVersion>4.0.0</modelVersion>
+  	
+  <groupId>es.dars.sigma</groupId>
+  <artifactId>RdhiPreAltaModule</artifactId>
+  <packaging>war</packaging>
+  <name>RdhiPreAltaModule</name>
+  <description>RdhiPreAltaModule</description>
+  
+  <parent>
+  	<version>2.10.0-SNAPSHOT</version>
+  	<groupId>es.dars</groupId>
+  	<artifactId>sigma-war</artifactId>
+  </parent>
+  
+  <dependencies>
+  	<!-- https://mvnrepository.com/artifact/org.apache.axis/axis -->
+	<dependency>
+	    <groupId>org.apache.axis</groupId>
+	    <artifactId>axis</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.bouncycastle/bcmail-jdk16 -->
+	<dependency>
+	    <groupId>org.bouncycastle</groupId>
+	    <artifactId>bcmail-jdk16</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.bouncycastle/bcprov-jdk16 -->
+	<dependency>
+	    <groupId>org.bouncycastle</groupId>
+	    <artifactId>bcprov-jdk16</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.bouncycastle/bctsp-jdk16 -->
+	<dependency>
+	    <groupId>org.bouncycastle</groupId>
+	    <artifactId>bctsp-jdk16</artifactId>
+	</dependency>
+	<!-- commons-codec-1.9.jar -->
+	<dependency>
+		<groupId>commons-codec</groupId>
+		<artifactId>commons-codec</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/commons-discovery/commons-discovery -->
+	<dependency>
+	    <groupId>commons-discovery</groupId>
+	    <artifactId>commons-discovery</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/commons-httpclient/commons-httpclient -->
+	<dependency>
+	    <groupId>commons-httpclient</groupId>
+	    <artifactId>commons-httpclient</artifactId>
+	</dependency>
+	<!-- commons-lang3-3.8.1.jar -->
+	<dependency>
+		<groupId>org.apache.commons</groupId>
+		<artifactId>commons-lang3</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/javax.xml/jaxrpc -->
+	<dependency>
+	    <groupId>javax.xml</groupId>
+	    <artifactId>jaxrpc</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/com.tutego/jrtf -->
+	<dependency>
+	    <groupId>com.tutego</groupId>
+	    <artifactId>jrtf</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.apache.poi/poi -->
+	<dependency>
+	    <groupId>org.apache.poi</groupId>
+	    <artifactId>poi</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/xalan/serializer -->
+	<dependency>
+	    <groupId>xalan</groupId>
+	    <artifactId>serializer</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/wsdl4j/wsdl4j -->
+	<dependency>
+	    <groupId>wsdl4j</groupId>
+	    <artifactId>wsdl4j</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/xalan/xalan -->
+	<dependency>
+	    <groupId>xalan</groupId>
+	    <artifactId>xalan</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/xml-apis/xml-apis -->
+	<dependency>
+	    <groupId>xml-apis</groupId>
+	    <artifactId>xml-apis</artifactId>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/org.apache.santuario/xmlsec -->
+	<dependency>
+	    <groupId>org.apache.santuario</groupId>
+	    <artifactId>xmlsec</artifactId>
+	</dependency>
+	<!-- jstl-1.2.jar -->
+	<dependency>
+		<groupId>javax.servlet</groupId>
+		<artifactId>jstl</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	
+	<!-- Dependencias de otros proyectos SIGMA -->
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>ADManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>CoverDocsModule</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiDaoControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiDigitalSignatureModule</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiFileTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiHistoricalFlowState</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiJaxbLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiManagerControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>SFITools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>UserManagerLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiBeanControlLayer</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>AuditManagerLayer</artifactId>
+	</dependency>
+	<!-- <dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>FrontDAPI</artifactId>
+	</dependency>	 -->
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiManagerControlLayer</artifactId>
+	</dependency>
+  </dependencies>
+</project>

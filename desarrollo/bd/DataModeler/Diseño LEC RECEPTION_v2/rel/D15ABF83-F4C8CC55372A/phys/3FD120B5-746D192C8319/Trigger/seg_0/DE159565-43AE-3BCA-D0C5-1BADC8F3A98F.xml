@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TIPO_05_MSISDN_AI" directorySegmentName="seg_0" id="DE159565-43AE-3BCA-D0C5-1BADC8F3A98F">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>TIPO_05_MSISDN_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:14 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  if (:NEW.TIPO_05_ID is null or :NEW.TIPO_05_ID = &apos;0&apos;) then     :new.TIPO_05_ID := TIPO_05_MSISDN_SEQ.nextval;  end if;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<table>75D5DB33-7D33-0491-02C1-69CAD5FDA151</table>
+</TriggerOraclev10g>

@@ -1,0 +1,448 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="576DFB2A-21FF-4D38-C622-B25512C68862" schemaObject="4720C69C-D35F-6E8A-0248-1F333711455D" name="AQ$QT_SFI_SEND">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>AQ$QT_SFI_SEND</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<userDefined>true</userDefined>
+<userDefinedSQL>CREATE OR REPLACE VIEW AQ$QT_SFI_SEND&lt;br/&gt;AS &lt;br/&gt;SELECT  q_name QUEUE, qt.msgid MSG_ID, corrid CORR_ID,  priority MSG_PRIORITY,  decode(bitand(s.subscriber_type,2) , 2,&apos;UNDELIVERABLE&apos;,&lt;br/&gt;                                             decode(h.dequeue_time, NULL,decode(l.dequeue_time, NULL, decode(state, 0,   &apos;READY&apos;,	     &lt;br/&gt;                              		                                          1,   &apos;WAIT&apos;,	     &lt;br/&gt;                                                                                  2,   &apos;PROCESSED&apos;,	     &lt;br/&gt;                                                                                  3,   &apos;EXPIRED&apos;,&lt;br/&gt;                                                                                  8,   &apos;DEFERRED&apos;,&lt;br/&gt;                                                                                 10,  &apos;BUFFERED_EXPIRED&apos;),(decode(l.transaction_id, NULL, &apos;UNDELIVERABLE&apos;, &apos;PROCESSED&apos;))), (decode(h.transaction_id, NULL, &apos;UNDELIVERABLE&apos;, &apos;PROCESSED&apos;)))&lt;br/&gt;                          )                         MSG_STATE,  cast(FROM_TZ(qt.delay, &apos;00:00&apos;)&lt;br/&gt;                 at time zone sessiontimezone as date) delay,  cast(FROM_TZ(qt.delay, &apos;00:00&apos;)&lt;br/&gt;                 at time zone sessiontimezone as timestamp) DELAY_TIMESTAMP, expiration,  cast(FROM_TZ(qt.enq_time, &apos;00:00&apos;)&lt;br/&gt;                 at time zone sessiontimezone as date) enq_time,  cast(FROM_TZ(qt.enq_time, &apos;00:00&apos;)&lt;br/&gt;                 at time zone sessiontimezone as timestamp)&lt;br/&gt;                 enq_timestamp,   enq_uid ENQ_USER_ID,  qt.enq_tid ENQ_TXN_ID,  decode(h.transaction_id, NULL, &lt;br/&gt;                 decode(l.transaction_id, NULL, TO_DATE(NULL), l.dequeue_time),&lt;br/&gt;                        cast(FROM_TZ(h.dequeue_time, &apos;00:00&apos;)&lt;br/&gt;                 at time zone sessiontimezone as date)) DEQ_TIME,  decode(h.transaction_id, NULL, &lt;br/&gt;            decode(l.transaction_id, NULL, TO_TIMESTAMP(NULL), l.dequeue_time),&lt;br/&gt;                        cast(FROM_TZ(h.dequeue_time, &apos;00:00&apos;)&lt;br/&gt;                 at time zone sessiontimezone as timestamp))&lt;br/&gt;                 DEQ_TIMESTAMP,  decode(h.dequeue_user, NULL, l.dequeue_user, h.dequeue_user) &lt;br/&gt;	         DEQ_USER_ID,  decode(h.transaction_id, NULL, l.transaction_id, &lt;br/&gt;                 h.transaction_id) DEQ_TXN_ID,  h.retry_count retry_count,  decode (state, 0, exception_qschema, &lt;br/&gt;                                1, exception_qschema, &lt;br/&gt;                                2, exception_qschema,  &lt;br/&gt;                                NULL) EXCEPTION_QUEUE_OWNER,  decode (state, 0, exception_queue, &lt;br/&gt;                                1, exception_queue, &lt;br/&gt;                                2, exception_queue,  &lt;br/&gt;                                NULL) EXCEPTION_QUEUE,  user_data,  h.propagated_msgid PROPAGATED_MSGID,  sender_name  SENDER_NAME, sender_address  SENDER_ADDRESS, sender_protocol  SENDER_PROTOCOL, dequeue_msgid ORIGINAL_MSGID,  decode (h.dequeue_time, NULL, decode (l.dequeue_time, NULL,&lt;br/&gt;                   decode (state, 3, exception_queue, NULL), &lt;br/&gt;                   decode (l.transaction_id, NULL, NULL, exception_queue)),&lt;br/&gt;                   decode (h.transaction_id, NULL, NULL, exception_queue)) &lt;br/&gt;                                ORIGINAL_QUEUE_NAME,  decode (h.dequeue_time, NULL, decode (l.dequeue_time, NULL,&lt;br/&gt;                   decode (state, 3, exception_qschema, NULL), &lt;br/&gt;                   decode (l.transaction_id, NULL, NULL, exception_qschema)),&lt;br/&gt;                   decode (h.transaction_id, NULL, NULL, exception_qschema)) &lt;br/&gt;                                ORIGINAL_QUEUE_OWNER,  decode(bitand(s.subscriber_type, 2), 2,&lt;br/&gt;                                         &apos;Messages to be cleaned up later&apos;,&lt;br/&gt;                        decode(h.dequeue_time, NULL, &lt;br/&gt;                               decode(state, 3, &lt;br/&gt;                                           decode(h.transaction_id, NULL, &lt;br/&gt;                                           decode (expiration , NULL , &lt;br/&gt;                                                   &apos;MAX_RETRY_EXCEEDED&apos;,&lt;br/&gt;                                                   &apos;TIME_EXPIRATION&apos;),&lt;br/&gt;                                                   &apos;INVALID_TRANSACTION&apos;, NULL,&lt;br/&gt;                                                   &apos;MAX_RETRY_EXCEEDED&apos;), NULL),&lt;br/&gt;                                           decode(h.transaction_id, NULL, &lt;br/&gt;                                                 &apos;PROPAGATION_FAILURE&apos;, NULL)))&lt;br/&gt;                 EXPIRATION_REASON,  decode(h.subscriber#, 0, decode(h.name, &apos;0&apos;, NULL,&lt;br/&gt;							        h.name),&lt;br/&gt;					  s.name) CONSUMER_NAME,  s.address ADDRESS,  s.protocol PROTOCOL  FROM &quot;QT_SFI_SEND&quot; qt, &quot;AQ$_QT_SFI_SEND_H&quot; h LEFT OUTER JOIN  (SELECT fv.MSGID MSGID, fv.SUBSCRIBER# SUBSCRIBER#, fv.NAME NAME, 0 ADDRESS#, fv.DEQUEUE_TIME DEQUEUE_TIME,fv.TRANSACTION_ID TRANSACTION_ID, fv.DEQUEUE_USER DEQUEUE_USER, fv.FLAGS FLAGS FROM AQ$_UNFLUSHED_DEQUEUES fv WHERE fv.QTOBJNO = 191200 union select dl.MSGID MSGID, dl.SUBSCRIBER# SUBSCRIBER#, dl.NAME NAME, dl.ADDRESS# ADDRESS#, dl.DEQUEUE_TIME DEQUEUE_TIME, dl.TRANSACTION_ID TRANSACTION_ID, dl.DEQUEUE_USER DEQUEUE_USER, dl.FLAGS FLAGS from &quot;DWMS_LECRIM&quot;.&quot;AQ$_QT_SFI_SEND_L&quot; dl )  l  ON h.msgid = l.msgid AND h.subscriber# = l.subscriber# AND h.name = l.name AND h.address# = l.address#, &quot;AQ$_QT_SFI_SEND_S&quot; s  WHERE  qt.msgid = h.msgid AND  ((h.subscriber# != 0 AND h.subscriber# = s.subscriber_id)  OR (h.subscriber# = 0 AND h.address# = s.subscriber_id)) AND (qt.state != 7 OR   qt.state != 9 )     </userDefinedSQL>
+<parsed>true</parsed>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="QUEUE" id="470149D9-5E7E-16D0-0434-ACB77A5F9AAA">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>QUEUE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>QUEUE</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>QUEUE</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="MSG_ID" id="6BE42EC2-F43D-12A8-70EC-65CBC24ED0E3">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>MSG_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>MSG_ID</alias>
+<dataType>RAW</dataType>
+<headerAlias>MSG_ID</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CORR_ID" id="6344D4DB-4D53-36C9-3F28-DA4D1ECDB086">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>CORR_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CORR_ID</alias>
+<dataType>VARCHAR2 (128 BYTE)</dataType>
+<headerAlias>CORR_ID</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="MSG_PRIORITY" id="D23B3D10-7125-3D6A-F3C8-0471A2B8C5F7">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>MSG_PRIORITY</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>MSG_PRIORITY</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>MSG_PRIORITY</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="MSG_STATE" id="F5A56B61-1759-4F2F-2DB7-82E1CE776A82">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>MSG_STATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>MSG_STATE</alias>
+<dataType>VARCHAR2 (16 BYTE)</dataType>
+<headerAlias>MSG_STATE</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DELAY" id="B6C4D4EA-846B-E81C-0A4F-334AA22BA8BC">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>DELAY</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DELAY</alias>
+<dataType>DATE</dataType>
+<headerAlias>DELAY</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DELAY_TIMESTAMP" id="5D4AE353-DD42-F371-D6EF-736F21D30C52">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>DELAY_TIMESTAMP</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DELAY_TIMESTAMP</alias>
+<dataType>TIMESTAMP(6)</dataType>
+<headerAlias>DELAY_TIMESTAMP</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="EXPIRATION" id="438ABDCB-1440-A77B-2D05-7B618A8EE79A">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>EXPIRATION</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>EXPIRATION</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>EXPIRATION</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ENQ_TIME" id="A0E83175-DE35-6980-E7D3-BB647AFBE453">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>ENQ_TIME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ENQ_TIME</alias>
+<dataType>DATE</dataType>
+<headerAlias>ENQ_TIME</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ENQ_TIMESTAMP" id="739C33FF-D281-8D07-CB04-E98BC94F221A">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>ENQ_TIMESTAMP</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ENQ_TIMESTAMP</alias>
+<dataType>TIMESTAMP(6)</dataType>
+<headerAlias>ENQ_TIMESTAMP</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ENQ_USER_ID" id="FB8AA468-8CAE-C446-2F60-E4FF0308BF2A">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>ENQ_USER_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ENQ_USER_ID</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>ENQ_USER_ID</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ENQ_TXN_ID" id="4DCF77B7-359D-8BFD-97F8-B6925965149E">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>ENQ_TXN_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ENQ_TXN_ID</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>ENQ_TXN_ID</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DEQ_TIME" id="5198B781-42C9-7636-D10F-08CDBD8B4A1B">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>DEQ_TIME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DEQ_TIME</alias>
+<dataType>DATE</dataType>
+<headerAlias>DEQ_TIME</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DEQ_TIMESTAMP" id="F6B85495-FB21-F755-7959-8070C1D19A70">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>DEQ_TIMESTAMP</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DEQ_TIMESTAMP</alias>
+<dataType>TIMESTAMP(9)</dataType>
+<headerAlias>DEQ_TIMESTAMP</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DEQ_USER_ID" id="BF54F4BB-6980-1DCB-1F1D-14FA2ED059D9">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>DEQ_USER_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DEQ_USER_ID</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>DEQ_USER_ID</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DEQ_TXN_ID" id="EC7D9552-A852-6005-2711-D305EC277A26">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>DEQ_TXN_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DEQ_TXN_ID</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>DEQ_TXN_ID</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="RETRY_COUNT" id="EC5C7202-A18C-96CE-A7CC-6A73CBA72AB0">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>RETRY_COUNT</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>RETRY_COUNT</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>RETRY_COUNT</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="EXCEPTION_QUEUE_OWNER" id="B82359AF-A0B1-837C-7CCA-53D31FEFCABC">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>EXCEPTION_QUEUE_OWNER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>EXCEPTION_QUEUE_OWNER</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>EXCEPTION_QUEUE_OWNER</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="EXCEPTION_QUEUE" id="7E8ED985-0F2C-4A31-AC22-D41353C00F10">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>EXCEPTION_QUEUE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>EXCEPTION_QUEUE</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>EXCEPTION_QUEUE</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="USER_DATA" id="E0C5DFC6-11EA-777A-5B78-1AAEC7D67F34">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>USER_DATA</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>USER_DATA</alias>
+<dataType>AQ$_JMS_OBJECT_MESSAGE</dataType>
+<headerAlias>USER_DATA</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROPAGATED_MSGID" id="6706557C-0E46-53E0-179F-0C330F3370D6">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>PROPAGATED_MSGID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROPAGATED_MSGID</alias>
+<dataType>RAW</dataType>
+<headerAlias>PROPAGATED_MSGID</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="SENDER_NAME" id="9AD73B67-65DF-3AB3-4F77-3F19A5B2674E">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>SENDER_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>SENDER_NAME</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>SENDER_NAME</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="SENDER_ADDRESS" id="F9A61CCE-6F8A-5528-73B6-D3F3CE3C9B15">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>SENDER_ADDRESS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>SENDER_ADDRESS</alias>
+<dataType>VARCHAR2 (1024 BYTE)</dataType>
+<headerAlias>SENDER_ADDRESS</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="SENDER_PROTOCOL" id="C439C4F2-EC12-DA04-6434-FA73ACE8E0EC">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>SENDER_PROTOCOL</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>SENDER_PROTOCOL</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>SENDER_PROTOCOL</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ORIGINAL_MSGID" id="9306DC79-8ECD-0582-5E2D-7698DEE4E84F">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>ORIGINAL_MSGID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ORIGINAL_MSGID</alias>
+<dataType>RAW</dataType>
+<headerAlias>ORIGINAL_MSGID</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ORIGINAL_QUEUE_NAME" id="86E6BFB4-08D5-4E03-FBC1-27B196DF7B4D">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>ORIGINAL_QUEUE_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ORIGINAL_QUEUE_NAME</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>ORIGINAL_QUEUE_NAME</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ORIGINAL_QUEUE_OWNER" id="EA18414C-8545-4AB3-4C9A-4E9F6C89C38C">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>ORIGINAL_QUEUE_OWNER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ORIGINAL_QUEUE_OWNER</alias>
+<dataType>VARCHAR2 (30 BYTE)</dataType>
+<headerAlias>ORIGINAL_QUEUE_OWNER</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="EXPIRATION_REASON" id="D1CCC34F-94CA-72C9-1245-3B4C4678CB42">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>EXPIRATION_REASON</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>EXPIRATION_REASON</alias>
+<dataType>VARCHAR2 (31 BYTE)</dataType>
+<headerAlias>EXPIRATION_REASON</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CONSUMER_NAME" id="BDA88C2B-4AA4-87BB-553B-DC833B40CBDC">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>CONSUMER_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CONSUMER_NAME</alias>
+<dataType>VARCHAR2 (128 BYTE)</dataType>
+<headerAlias>CONSUMER_NAME</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ADDRESS" id="A215F682-76EC-642B-DB06-524D4573B13A">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>ADDRESS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ADDRESS</alias>
+<dataType>VARCHAR2 (1024 BYTE)</dataType>
+<headerAlias>ADDRESS</headerAlias>
+<reference>false</reference>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROTOCOL" id="FDDCDCCA-DC11-6D4A-B698-A1F18F6DC8C5">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>AQ$QT_SFI_SEND</sourceObjSchema>
+<sourceObjName>PROTOCOL</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:27 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROTOCOL</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>PROTOCOL</headerAlias>
+<reference>false</reference>
+</viewElement>
+</viewElements>
+</TableView>

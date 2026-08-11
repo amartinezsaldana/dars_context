@@ -1,0 +1,1805 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StorageDesignOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.StorageDesignOraclev12c" name="Oracle Database 12c" id="D86F2668-F584-FF0B-D770-8D891C0A5EE7" siteID="3FD120B5-9F4E-6278-D5E2-746D192C8319" siteName="Oracle Database 12c" siteType="11">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<OracleUsers>
+<OracleUser class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="MDSYS" directorySegmentName="seg_0" id="MDSYS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullInstance>true</nullInstance>
+<storableNullInstance>true</storableNullInstance>
+</OracleUser>
+<OracleUser class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="PUBLIC" directorySegmentName="seg_0" id="PUBLIC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullInstance>true</nullInstance>
+<storableNullInstance>true</storableNullInstance>
+</OracleUser>
+</OracleUsers>
+<OracleStructuredTypes>
+<OracleStructuredType class="oracle.dbtools.crest.model.design.storage.oracle.v10g.StructuredTypeProxyOraclev10g" name="SDO_GEOMETRY" directorySegmentName="seg_0" id="47E390DE-0671-C4B1-8428-0F45CBEE18F8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<owner>MDSYS</owner>
+</OracleStructuredType>
+<OracleStructuredType class="oracle.dbtools.crest.model.design.storage.oracle.v10g.StructuredTypeProxyOraclev10g" name="XMLTYPE" directorySegmentName="seg_0" id="F72C39E0-D1CA-8821-2AD7-A1E95A37D3D1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</OracleStructuredType>
+</OracleStructuredTypes>
+<OracleTables>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC004_REQ_FILES" directorySegmentName="seg_0" id="016BFA5E-1428-7A1B-BEAE-D3AAAA196963">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 09:23:29 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<partitionType>REFERENCE</partitionType>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC004_LC003_ID" id="B8844248-9DFE-EED1-1F80-A7A1C0141457">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC004_FILENAME" id="BB091750-B866-F4EB-0DFC-2736500AF598">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC004_FILEPATH" id="DF420CAC-4C06-2106-598A-76323C1E06F1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC004_LC003" id="3579E9AE-8761-FF70-7BC0-2FF8D3BE3F24">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC004" id="BA5A7870-27E5-1EEB-DC02-D516C67A3FE7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC005_REQ_ATTACHMENTS" directorySegmentName="seg_0" id="01A52520-45BB-58CB-9C86-7F86CFAF15A1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC005_ATT_FILEPATH" id="1E8EA3C1-3FA1-2A16-AB6A-BB5DDF5FAE8F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC005_ATT_FILENAME" id="275131F0-9A08-121E-7D67-FCF6E566CBCB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC005_ID" id="55D36061-E117-EEB3-7B29-185245F091FC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<autoIncrementDDL>TRIGGER</autoIncrementDDL>
+<notnullConstraintnameChanged>true</notnullConstraintnameChanged>
+</ColumnProxy>
+<ColumnProxy name="LC005_LC003_ID" id="FB5B33A7-BDEE-6648-8FB7-3BEF959FCB49">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-12 08:36:16 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC005_LC003" id="C4051C7C-DC65-544F-E5C7-63432C7C41BE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-12 08:36:16 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC005" id="B156CEF5-87E3-C081-15D2-27CF80DB7FF4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="AUDIT_LEC" directorySegmentName="seg_0" id="029697AE-509D-4927-347E-F260A8C8E04E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID" id="05002780-28B2-3913-FF27-6C8D4C9CC0E9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_GRUPO" id="6D9C6EB1-0C64-796C-57F7-0F36EBDACBD5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DATE" id="9318B623-8AEC-2E3B-4B12-1B0A841A00E1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LEC_REQUEST_NUMBER" id="BB788CE8-5096-EB67-F97D-1FCFC01582C8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USER_NAME" id="CE6021BE-2E26-67C7-B0FF-081DDD70B1E7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AUDIT_ACTION_ID" id="E7067929-8221-57FC-AAA5-405CE6B891F3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ORIGINAL_LEC_REQ_ID" id="FBCA339A-09B5-6C03-9585-6FC10A39DF9B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="AUDIT_ORDENANZA" directorySegmentName="seg_0" id="13F325AB-B5D5-77D6-FD82-E59304D3D7DC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID" id="8E38AFEE-7812-7A9D-0F17-93FE2CB9D247">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DATE" id="97C446A8-F6CE-6D30-190F-D6018951B828">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_AU_ORD" id="D0090F07-6257-86A6-311B-D49E7571228F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC015_IN_FIELD_AUTH_INF" directorySegmentName="seg_0" id="1C6D747F-328F-5228-F867-F761B7BDEB87">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC015_AUTH_INF_DOCUMENT" id="16016CD2-0811-A9F8-E979-C2F53C85C06E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC015_AUTH_INF_TYPE" id="2FED9A91-8BE7-B830-E87E-B19137F0B99E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC015_LC019_ID" id="90A2937C-82B4-7CD0-1C0D-940D963EC3F2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_L015_LC019" id="CC994D66-7618-33D6-0315-D4E45704D3DF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_L015" id="B499A64C-ACA9-4A39-6B64-30B8B88DD669">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="CSPS" directorySegmentName="seg_0" id="1F41C7A5-40F7-769D-CB9E-9B16938CE467">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="CSP_ID" id="C3BD8539-78BE-55B6-3D8C-A5B7FCF68D42">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_CSPS" id="8B666AB4-7E76-92F3-6C49-D6B4E57216E2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC016_IN_FIELD_NUM_SERIE" directorySegmentName="seg_0" id="1F422861-9F8F-02A9-77E0-7F9012B3B574">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC016_LC019_ID" id="0A8CFFBF-ABBA-5DAF-060D-B3962B40FABD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC016_PHONE_DEVICE_ID" id="0F4F9418-8A90-C19C-6C66-AC1B274D0561">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC016_DEVICE_ID_TYPE" id="215768CD-5CEF-399C-F366-0B67B972565F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC016_NATIONAL_PHONE_DEVICE" id="5511BB63-BE14-70E7-F26B-D53D0DDAED17">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC016_SUBSCRIBER_ID" id="ECE192D1-93F7-AA11-30AB-6E0E4ADDA9F6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC016_LC019" id="F7434051-9C6B-D7E5-063F-033749D70E05">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC016" id="3F5459A4-66C2-9442-0FB9-2086074913A9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="FLOW_STATES" directorySegmentName="seg_0" id="246A4806-766C-7B7C-4AEC-5A8A55E41922">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="FLOW_STATE_ID" id="EBDF3863-E128-5CC4-8CD4-5CE776E8F157">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_FLOW_STATES" id="F11EDE5D-FFA1-5CD1-DA73-93A2013F7E69">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC012_IN_FIELD_PHONE" directorySegmentName="seg_0" id="264F4A9E-08AA-9E4C-04E0-59EAC3416511">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC012_COUNTRY_ID" id="293E6FE6-DFA7-F97F-4FF1-DFD0AA50560B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC012_PHONE_NUMBER" id="35DD7071-D268-3895-6FCF-303915C186B6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC012_LC019_ID" id="3E9CA7F4-99E1-4E4B-B037-AE1AFB28E323">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC012_LC019" id="89665885-62CF-B8E4-291F-FDEF9F990E72">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC012" id="EE0F3A60-5E1A-C652-EAAB-228300C27052">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC009_CATALOGUE" directorySegmentName="seg_0" id="2E052B6D-7335-E6EC-8D06-14222A6BC1D2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC009_CATALOG_DESC" id="2034CA6B-2089-C1EA-803B-29A7DC48F532">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_IN_FIELD_TYP_ID" id="334D6C64-1507-BC84-04D1-471B86723CA1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_SERVICE_BLOCK_ID" id="452F33E1-7CE8-9A71-8161-7484982E0DAB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_REQ_FIELD_TYPE_ID" id="5672FB42-CEE1-E9B9-9000-D9F3691BDEED">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_ID" id="9A8E5D05-8E7D-01F7-7602-4D0FA1D637CD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_DATA_CATEGORY_ID" id="A42B0D19-6270-9E5F-DF9F-FE939A380904">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_SERVICE_ID" id="A86138FA-0206-D3C0-815A-A052E3B9AA11">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_CATALOGUE_CODE" id="BA4B236B-0A0D-FA51-7323-E8BFF4CBFD80">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-08 08:26:49 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_CATALOG_TYPE_ID" id="C1905036-AF0F-F203-B7B2-DD1473DA3F04">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_QUERY_TYPE_ID" id="D50C4894-EA08-A0E3-6787-DC276BFC429D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_CATALOG_SHOW" id="E391DBB3-3BB0-CEFC-A59D-E059FEE8D470">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_CATALOG_VALUE" id="F3F2C927-6EAD-08E8-E118-74F0BECAD506">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC009_REQ_RSP_DATA_TYPE_ID" id="F7DEC9CB-9333-4F73-9494-427870450111">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC009" id="2B794364-6BC9-54D4-906A-6552082603CB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="AD_HIERARCHY_RELS" directorySegmentName="seg_0" id="3F0DFB89-DE33-9207-ACAA-3D8184917B5C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="USER_ID" id="444B9C6D-0951-827B-03BA-D490FF329323">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AD_H_NODE_ID" id="541EAC09-CB67-A661-659B-FADC818D65DA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_AD_H_RELS" id="90CD0855-E9BD-CCDC-60A9-E6C1CE938FB3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC011_IN_FIELD" directorySegmentName="seg_0" id="5887F046-85C6-F688-4197-04916A93B2D3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC014_LC019_ID" id="4882D0D2-890B-4355-0D1F-2099BA668F93">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_VALUE" id="7A6C282D-BB8C-733B-4FC9-5115B64BA18A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC011_LC019" id="9BA76368-BF3F-69AD-31E7-DCD4DCC8AEFD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC011" id="2B62065C-403F-8F4C-67C8-AA2BD82152E1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC002_OFICIOS" directorySegmentName="seg_0" id="67A4BBB7-FF8B-6137-C7AA-7E7BFCF807BF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 07:59:17 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<columnIDs>B71C65F3-D616-B4C6-50FC-A3C12521DC5A</columnIDs>
+<subPartitionsColumnIDs>E1743942-A0D4-F656-0534-43CB819E8152</subPartitionsColumnIDs>
+<subpartitionType>HASH</subpartitionType>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC002_IS_DELETED" id="035A713C-D1F5-9D1E-CF7C-F69240276AC9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_AD_H_NODE_ID" id="04AEA912-49CA-926E-0459-AE7518C1DB9F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-18 07:27:01 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_PROC_TYPE_PK_ID" id="28BCE804-B807-46F1-6120-2FED38C9E634">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_OFICIO_XML_ID" id="4368348B-D7E3-8CD1-8770-7FC2DF787B0B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_PROC_NUMBER" id="55BD82BD-FF3A-96D5-EADD-E111A9E69C1E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_CSP_ID" id="59DF8C26-9C02-7026-70BD-EF90B187F8C2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_LEA_ID" id="5D56A0FD-55D6-A96F-9999-733F04AD4B2B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 12:45:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_EDITING_USER" id="B540A1DB-90C6-9932-B25C-4BEBD5C19938">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_DATE" id="B71C65F3-D616-B4C6-50FC-A3C12521DC5A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 10:11:09 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_COURT_ID" id="BE8E89A1-0ECF-5439-F642-0A6DF4751518">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_LC001_ID" id="DA41A0D2-32EF-9766-DA4B-292192421A86">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_CREATION_DATE" id="E069E252-387F-212E-31EB-7B9BC37F02C7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC002_ID" id="E1743942-A0D4-F656-0534-43CB819E8152">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<autoIncrementDDL>TRIGGER</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="LC002_DOCUMENT_DATE" id="EB18B05A-4D90-CBBD-F9F4-9049A03B95E3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC002v1" id="223A0EC0-BAB4-0240-AADA-95F91E555D65">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC002v3" id="51C38B61-264F-95C5-8BEA-0EF5CB59E8B6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC002" id="8EC6A3DC-F608-6250-360A-A21D91CE0461">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC002v2" id="FE29C6CE-C610-FCA2-B56C-0A5053604756">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_PROC_TYPES" id="747B42D8-8DBE-0168-DDA8-649F95C70015">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_CSPS" id="83946A50-CBFB-415A-7B6B-0209CE8DE43F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_COURTS" id="F7D483B0-B632-B68A-3071-C890119A3424">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC002_LC001" id="FACDC369-F049-CFC8-30E5-E1BA27438F86">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="pt_lc002_201807" id="37916421-81BE-4D89-A777-8D71DACA7F72">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 10:22:25 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<position>1</position>
+<valueList>TO_DATE(&apos;01-08-2018&apos;,&apos;DD-MM-YYYY&apos;)</valueList>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC002" id="25261941-B5B2-E206-F0F8-E82CC1204497">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="INPUT_FIELD_TYPES" directorySegmentName="seg_0" id="76A47200-FDBA-3A94-795C-4D221F7F2A78">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="IN_FIELD_TYPE_ID" id="23C3C09A-CD2A-EBD0-0C63-6897C3F32EBE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_IN_FIELD_TYPES" id="8DD319C9-5FA1-2037-5CED-F1580981EB9C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC022_OFICIO_ATTACHMENT" directorySegmentName="seg_0" id="903988A2-0CB9-7124-2337-66618C11CF47">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-30 06:22:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC022_ID" id="22FFC3F6-292E-2447-DAD3-82AF80C42D88">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-30 06:24:04 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC022_ATT_FILENAME" id="5237D6D2-0351-6F21-F5D9-6F0D03A2B8C6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-30 06:25:07 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC022_LC002_ID" id="6F44940D-327E-DB81-6AC0-8ADF03E360F3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-30 06:26:29 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC022_ATT_FILEPATH" id="F3142A1C-153C-99C8-A48F-ECB5CCD50ABF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-30 06:25:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC022_LC002" id="4938CA95-2E6E-3925-BBA2-CCA0BF7EDD69">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-30 06:26:29 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC022" id="62E8D4ED-CEFC-6D95-C387-CF532C8BC774">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-30 06:25:25 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="AD_USERS" directorySegmentName="seg_0" id="939C20B8-4C6E-4649-C603-8E98BC8E1FFB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="AD_USER_PK_ID" id="70FEBE40-3D60-FAFE-8C80-91041912E69C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USER_CODE" id="942553A2-3739-EDE0-B4EF-5BDA44D8072D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_USERS" id="A928A16A-D934-02F2-FC42-F19A799A631C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC021_CATALOG_TYPES" directorySegmentName="seg_0" id="94ABD928-C026-5A17-9527-E15897DD0E39">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-17 12:57:10 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="HI_STATES" directorySegmentName="seg_0" id="957B4139-A0F4-72F8-4094-882EA284CBC0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="HI_STATE_ID" id="4660275C-3D8F-27F1-A45B-261E635A6D99">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_HI_STATES" id="F676425A-F4C4-9836-B34B-44115CD6FE87">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC003_REQUESTS" directorySegmentName="seg_0" id="9EA0595C-2085-7DB5-06D5-9569EB244F6D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 08:00:03 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<columnIDs>E5727F81-8023-1CFE-6E18-971D3C76BBDB</columnIDs>
+<subPartitionsColumnIDs>A9F7A700-3C70-7FF1-13A4-8942EF113B79</subPartitionsColumnIDs>
+<subpartitionType>HASH</subpartitionType>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC003_MODIFICATION_DATE" id="0231457C-AE1E-5059-A04D-E18A0C36BF79">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_LC002_ID" id="0A9878E0-56E1-A11D-3C20-D3CF201F9B45">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_EDITING_USER" id="1D29354E-64C2-915A-DD30-BCE7C64B5855">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_IS_DELETED" id="223FCBB2-9757-6D71-3D46-F390EDF4EC56">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_FLOW_STATE_ID" id="258F8259-944B-6759-FAF4-A988656BC137">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_HI_STATE_ID" id="28304D92-0FF0-F034-3950-AC161F8E141C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_START_DATE" id="3C5B2DBB-A926-ABB6-361F-F49FF78D145B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_LEC_NUMBER" id="56A9BFE3-5C94-9928-5B5F-DAEC25A82B96">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_CREATION_DATE" id="87550C8D-62F0-0CD7-FDDE-D9CBFD39C9AC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_ID" id="A9F7A700-3C70-7FF1-13A4-8942EF113B79">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<autoIncrementDDL>TRIGGER</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="LC003_LC009_ID" id="C72A66DE-19D8-B4A1-4321-01335945D9B7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_PRIORITY_ID" id="DBE55451-84AD-0FCF-9FDB-FE27F27D0B51">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-06 08:09:46 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_END_DATE" id="DD36D925-D964-E11B-6C0E-6B49517C067B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_LC002_DATE" id="E5727F81-8023-1CFE-6E18-971D3C76BBDB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC003_AD_H_NODE_ID" id="FCA152F4-F749-1CA9-A049-ACD8FA7C6430">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC003v3" id="5D6EECDC-20B0-24E6-15B8-A90D253AB270">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC003" id="DB052629-3329-9955-22E1-FED766ACA7C5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC003v2" id="FB3B1DC9-2E1A-1217-1971-ACAFE07BCB7B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC003_LC009" id="066DCF67-998E-5EEC-EFCE-CCF07A580255">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC003_FLOW_STATES" id="217F99DD-FD02-E64A-9695-C057D883DDB6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC003_LC002" id="57C61B0E-799E-1AAE-8E8E-CB4C96362449">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC003_HI_STATES" id="96BF27D0-A403-A0D9-9692-11F42953A76F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="PT_LC003_201807" id="982FF3BC-98D0-58C3-B007-B0C8D16BF63C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 09:44:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<position>1</position>
+<valueList>TO_DATE(&apos;01-08-2018&apos;,&apos;DD-MM-YYYY&apos;)</valueList>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC003" id="3EE6311B-B02E-62A7-0F8F-8552CDBED07A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC023_IN_FIELD_ADDRESS" directorySegmentName="seg_0" id="A29E83F3-B75E-40F9-AEB0-61FF7B83CCBD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-02 08:19:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC023_FLAT_NUMBER" id="18A4E4FA-BE55-2EC9-66A9-5007BC387196">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:33:10 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_TOWN_CODE" id="1B16B003-B273-49A7-D41B-FB8C146364FD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:34:42 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_PO_BOX" id="307A3466-F9C1-7C32-C221-E52F254E6551">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:34:42 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_STREET_NAME" id="37E5A303-0B90-A257-C817-5BA29402A78F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:34:42 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_LC019_ID" id="571B747F-5E7A-D8AF-163E-5D88EDE93BDC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:35:02 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_COUNTRY_CODE" id="59E0800D-7E99-D9C3-A8F2-D21328F6C0C1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:34:42 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_BUILDING_NUMBER" id="5C6AAD37-7AE7-5635-5E28-93D5915520F5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:34:42 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_POSTAL_CODE" id="6340FB56-6202-AC21-4FF9-DC91658CE17C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:34:42 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_BUILDING_NAME" id="868B1F71-06E2-AD48-8615-4EFBF9406B4C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:34:42 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC023_PROVINCE_CODE" id="EF83E1BA-0CAD-347D-7E9A-70CCD64B4BBC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:34:42 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC023_LC019" id="36ACEE84-266A-D257-8CD1-19B4142C90E0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:35:01 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC023" id="5158F683-1EAB-CF37-AD0F-E6E1F08562F1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-03 07:35:22 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC019_IN_FIELD_CORE" directorySegmentName="seg_0" id="A4461D27-109F-24DB-0D02-9086E5A902C3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC019_LC003_ID" id="15294F05-FB47-ECF3-E9DB-79108DDB6FE0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC019_IN_FIELD_SHOW" id="1775C1DF-3B0E-D20C-DF64-B6D2A04F13CA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC019_IN_FIELD_VALUE" id="4C6BCBAA-AB3C-7724-C928-9543225C4E6B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC019_IF_TYPE_PK_ID" id="EC9E21CA-7056-966C-7D33-81A45BA4378E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC019" id="355501F2-A82F-91F8-67E3-6E6FDDC5115D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC019_IN_FIELD_TYPES" id="C6FF73F7-B249-6F6E-5618-364C360A6BB3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC019_LC003" id="FD5037A2-3CB6-DA42-61F9-E6079C254608">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC019" id="3B9B0990-4BD0-B61C-F104-679CE1874195">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC001_DILIGENCIAS" directorySegmentName="seg_0" id="AD2D575C-0742-34CA-3C74-A118A3571457">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 07:53:53 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<columnIDs>482D8914-1CBB-ABAA-955D-1B7DC6DD046C</columnIDs>
+<subPartitionsColumnIDs>9B62E20F-AC64-0E27-03FA-FB99151DCF43</subPartitionsColumnIDs>
+<subpartitionType>HASH</subpartitionType>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC001_AD_H_NODE_ID" id="249B2D44-ECAE-A9C5-118C-9EFD5AE4B1F0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC001_CREATION_DATE" id="482D8914-1CBB-ABAA-955D-1B7DC6DD046C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC001_DIL_PREV_CODE" id="73128A59-D2D3-B422-249E-05CC4D9E9063">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC001_YEAR" id="7376F374-2451-85E9-D7CF-EF8428F2A24F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC001_ID" id="9B62E20F-AC64-0E27-03FA-FB99151DCF43">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<autoIncrementDDL>TRIGGER</autoIncrementDDL>
+<notnullConstraintnameChanged>true</notnullConstraintnameChanged>
+</ColumnProxy>
+<ColumnProxy name="LC001_LC024_ID" id="D5DB4156-9162-ADD2-4739-C584C1C84B7A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-07 07:18:50 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC001_LC024" id="158523AF-B6F5-4D8D-635F-A6AA8C6891F5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-07 07:18:50 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="PT_LC001_201807" id="9FDA7918-2EE2-61F7-1459-C0EDE466B4AC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 10:12:58 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<position>1</position>
+<valueList>TO_DATE(&apos;01-08-2018&apos;,&apos;DD-MM-YYYY&apos;)</valueList>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC001" id="041717BC-81E4-9782-71C9-DD5A6520F4BE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC006_PERMISSIONS" directorySegmentName="seg_0" id="AE0BFC71-CA9F-D285-0E2C-C05FAE016589">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC006_USER_ID" id="3A5DC132-54BE-BA1C-115F-D93C336D840D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC006_LC003_ID" id="6D2BA6C1-7E22-DFB6-2ECD-AE21313D2348">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC006_VISIBILITY" id="9AB8FC50-F97F-8968-1FE2-1BF52926A965">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC006v1" id="49259B12-0E37-FDA6-DF69-363CC200C5C6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC006" id="BF162E6D-DC4A-6CF0-E6DC-B060616CD511">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC006_LC003" id="08F2E444-E0E0-8C7D-A88D-ABE78CBCF9A9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC006_USERS" id="2802E6CF-133D-F1B0-FC05-4A47E23D56BE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC006" id="E2A478BD-D05A-F3C3-5797-32D57C087EB0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC010_CSPS_IMP_CR" directorySegmentName="seg_0" id="AFDBBC1D-FAB3-79C4-610F-F9D5DE4D1FF4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC010_IMPLEMENTS" id="8394616F-A3B2-AC20-27FD-60B40EE84096">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC010_CSP_PK_ID" id="C0B411E0-F8B0-F347-B91E-142525DFAED7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC010_LC009_ID" id="C323D836-AFDD-F88B-3E00-22EBF50DF5D2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC010_CSPS" id="B6E84A48-4138-92C0-0BAA-7245DB293CAF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC010_LC009" id="F39F588A-08A0-2D9E-0C1F-697200E677D7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC010" id="0B517347-E2F6-7233-687C-40710094FDF7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC014_IN_FIELD_IP_PORT" directorySegmentName="seg_0" id="B168AF7F-8875-10D9-B8DE-2E178BE3E1E6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC014_IP_V4_BINARY_ADD" id="4CC535BA-2ECF-6DB8-7609-F738DF93D93C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_PORT_NUMBER" id="639DED0D-9CEC-ECEA-0ADD-D95A230CB23E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_LC020_ID" id="660BA52F-A8E1-72C9-106B-CB56609879F8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_IP_TEXT_ADD" id="BDE126F8-B156-2D0D-3680-A5A8E9D4765D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_IP_V6_BINARY_ADD" id="D28B73FB-77EA-E7D0-9C45-D1604CD5A714">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC014_LC019_ID" id="E9C1828D-A6FB-A065-061E-44800A8CDAB0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC014_LC019" id="695CE916-39A4-31F0-132D-6CB4DC9FDE2A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC014_LC020" id="DB3296D0-8BCE-A615-25A1-8A441AE48C8D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC014" id="8031A6A3-AD67-A1D9-992E-3051699439D8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC024_DILIGENCIA_TYPE" directorySegmentName="seg_0" id="B56C1CA6-89F8-D6F4-9167-00689F15228C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-07 07:18:02 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC024_TYPE_DESC" id="62EE9853-27A6-F5A7-DEBA-2C2E6DCA732A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-07 07:18:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC024_ID" id="79FBC49B-38C5-4817-5B5C-3214E7D482E9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-07 07:18:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC024" id="91D68F69-0ACB-5147-7664-735C68E6661B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-07 07:18:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="COURTS" directorySegmentName="seg_0" id="B7F10558-C76D-B1FF-423F-531B128BD5D2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="COURT_ID" id="6D6E20D5-2E56-9948-8ED9-92F5463143E7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_TYPE_ID" id="A897913E-6FE8-67A2-66BD-3AF37DA949AF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_COURTS" id="9A2DA4A5-83D9-89E4-11D8-09643BAC833E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_COURTS_COURT_TYPE" id="EFE81970-D251-A724-8377-1D4F6BB43789">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_COURTS" id="0070B04C-83DE-1B33-AF74-35BB8B79D1F7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC013_IN_FIELD_PAYMENTS" directorySegmentName="seg_0" id="B9FCF333-5021-791C-C6E2-65C86384EDC3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC013_PAYMENT_DATE" id="1062ED9C-21D7-A8DC-0DE1-D4B26DA90F90">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC013_PAYMENT_AMOUNT" id="6160542D-24C9-DDA2-CE71-6EB27C51EC5E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC013_LC019_ID" id="9B4B54DD-D819-E7D0-6DCB-6589E69261A3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC013_PAYMENT_METHOD_NUM" id="C51FD700-5AF4-1750-FE75-3311FE53434F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC013_LC019" id="4D3AA54B-E27C-006F-C163-FD0ED8307717">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC013" id="93E082D4-2191-784A-684D-B0A92A450C72">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC007_HISTORICAL" directorySegmentName="seg_0" id="BA4A143B-F775-50C6-AD93-B43571E4178B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC007_LC008_ID" id="03962BEF-3090-5FF9-7AF0-004FB5A70ACA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC007_LC003_ID" id="541300C5-DD41-AD27-A6BB-BAC8B8509E27">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC007_ACTION_DATE" id="76385789-AABD-E2DD-FA10-6FC801EB5450">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC007_ADDITIONAL_INFO" id="816A9224-04FF-6338-6DE9-4E82CDB9123F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC007_USER_ID" id="8BD9A8A1-836E-0433-974B-854CFE3A1B23">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC007_ID" id="B9C86182-F8AC-F631-E3CB-726217BF187F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<autoIncrementDDL>TRIGGER</autoIncrementDDL>
+<notnullConstraintnameChanged>true</notnullConstraintnameChanged>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC007" id="62C98E64-535E-4C2F-156F-D69169A258CD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC007_LC008" id="A34C0007-D126-9AE1-6A5A-B1B17C274E9D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC007_LC003" id="BCE166B4-2019-1DBF-7695-CB59BF24447A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC007" id="200B8045-2FDB-3AED-FE5F-02A181A0C918">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC017_IN_FIELD_COORDINATES" directorySegmentName="seg_0" id="BDAD78B7-B84D-9B09-5039-2EDFED5DB399">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC017_LATITUDE" id="0BCF3767-3B03-8F93-A8C6-6AFC1A94AFF3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC017_AZIMUTH" id="2B2A45B6-4C19-98EF-89CD-6AAA663124A9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC017_MAP_DATUM" id="41F84143-DF4D-F176-42E1-1E89022B7CEF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC017_LONGITUDE" id="844A3AB7-ABA4-791F-3D5B-183E88B07809">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC017_LC019_ID" id="A575F239-A919-5B08-E04F-5C9DCBD4A892">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC017_LC019" id="75B222EB-7A43-7C2A-F90F-65246B95C849">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC017" id="5B3CF254-E9F2-F043-77DE-C53D484BCAF3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC008_HIST_ACTION_TYPES" directorySegmentName="seg_0" id="C0384573-BC3E-3AA4-AAE2-857F4A3BFBFF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC008_ID" id="54F7DCBB-B397-593A-A8FE-4882CB405FAD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC008_ACTION_DESC" id="D34FB1CF-D50B-02A2-052C-B25643646C51">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC008" id="50641BBC-2291-D818-B3CC-F19B90702F5E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC018_IN_FIELD_NAMES" directorySegmentName="seg_0" id="C619B7D7-DDB1-7A30-B14E-F820BE7C9E55">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC018_SURNAME" id="3F68DAE9-448F-6E5E-C841-73DCC2BB0FBB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC018_SURNAME_SUFIX" id="4B7E8301-30CC-AB29-F609-5CB58C481227">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC018_SURNAME_PREFIX" id="5F03A5F4-6B39-3DA8-86A3-B18859B50540">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC018_SECOND_SURNAME" id="8664E4F0-F08B-6999-62A2-99D62823EDAB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC018_SECOND_SURNAME_SUFFIX" id="94D5BBF5-97FB-480A-E910-E1C3DD5306C0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC018_FIRSTNAME" id="A04393E8-A42D-DB60-A539-4DD743D596E2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC019_LC003_ID" id="BA1B6FEE-803E-A1F4-0D8F-EB721C3A83EC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC018_SECOND_SURNAME_PREFIX" id="D3A02924-A16E-28FA-4CE5-F6FE1CB07E65">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC018_MIDDLE_NAMES" id="F4773D4E-8FC6-B1E3-1CD0-4BE69C83D709">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC018_SALUTATION" id="FBB6DED8-775F-6F0B-F90D-773AD87CB7C8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC018_LC019" id="24C807AF-F065-3FD8-5914-2204CB09474A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC018" id="E2028F9B-E0A9-179D-F01B-4594B361DA8F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC020_IP_TYPES" directorySegmentName="seg_0" id="D93A09D0-CA42-2A06-59C9-6478FF6E28EE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC020_ID" id="057D60B1-B41D-CE26-71BB-B4C11032DDAF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC020_TYPE_DESC" id="57F32A1F-D7D4-365B-8B6B-27EC0DEB2AC7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC020" id="936370FE-53D2-F7E3-09D4-278BDF89B742">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="PROCEDURE_TYPES" directorySegmentName="seg_0" id="EDB7683E-A078-C4BA-CD65-6A77C20CBF62">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="PROCEDURE_TYPE_ID" id="8C9AE4DA-E655-530C-C85E-0C2782DCDFCA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_PROC_TYPES" id="75ECD76C-7A00-BCEC-7882-9EB2EBABEE39">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+<OracleTable class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="COURT_TYPES" directorySegmentName="seg_0" id="FC63A893-AE56-A5A7-C77F-5F22768E1C94">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="COURT_TYPE_PK_ID" id="B1D712DF-0E18-7262-CB10-F9E0F6BAB668">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_COURT_TYPE" id="B2AE8E80-4C8D-4FCD-95E3-99A9BA7ADA0D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 06:23:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</OracleTable>
+</OracleTables>
+</StorageDesignOraclev12c>

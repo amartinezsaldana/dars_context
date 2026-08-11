@@ -1,0 +1,20 @@
+<nz-header class="dars-header">
+  <ui-main-menu nzMode="horizontal" [menuItems]="menuItems" [showSearchbox]="false"></ui-main-menu>
+  <nz-space>    
+    <ng-container *ngIf="showUserMenu">
+      <ui-user-menu *nzSpaceItem ></ui-user-menu>
+    </ng-container>
+
+    <ng-container *ngIf="showSettingsMenu">
+      <ui-settings-menu *nzSpaceItem></ui-settings-menu>
+    </ng-container>
+
+    <ng-container *ngIf="showHelpMenu">
+      <ui-help-menu *nzSpaceItem [urlDocument]="'/assets/downloads/user-manual.pdf'"></ui-help-menu>
+    </ng-container>
+
+    <ng-container *ngIf="showLogout">
+        <span *nzSpaceItem nz-icon class="sg-logout" nzType="default" (click)="logout()" nzType="logout"></span>
+    </ng-container>
+  </nz-space>
+</nz-header>

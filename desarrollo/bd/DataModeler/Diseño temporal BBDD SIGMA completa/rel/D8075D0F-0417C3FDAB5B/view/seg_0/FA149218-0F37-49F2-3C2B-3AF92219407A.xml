@@ -1,0 +1,824 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="FA149218-0F37-49F2-3C2B-3AF92219407A" name="HI1_REQUEST_GRID_VIEW">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>CCDF0F04-C70C-3FA4-FD9B-44860812D022</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL>SELECT&lt;br&gt;--Datos de las peticiones de Hi1&lt;br&gt;HI1_REQUESTS.HI1_REQUEST_PK_ID, &lt;br&gt;HI1_REQUESTS.USER_NAME, &lt;br&gt;HI1_REQUESTS.LIID, &lt;br&gt;HI1_REQUESTS.NETWORK_ID, &lt;br&gt;HI1_REQUESTS.INPUT_FIELD_ID,&lt;br&gt;HI1_REQUESTS.WARRANT_ID, &lt;br&gt;HI1_REQUESTS.REJECTION_CAUSE, &lt;br&gt;HI1_REQUESTS.HI_STATE_ID, &lt;br&gt;HI_STATES.HI_STATE_SHOW, &lt;br&gt;HI1_REQUESTS.CREATION_DATE,&lt;br&gt;HI1_REQUESTS.START_DATE, &lt;br&gt;HI1_REQUESTS.END_DATE, &lt;br&gt;--RECUPERAMOS LAS HORAS DE LA FECHA INICIAL Y FINAL QUE PARSEAREMOS EN FRONT END&lt;br&gt;HI1_REQUESTS.START_DATE as START_HOUR,&lt;br&gt;HI1_REQUESTS.END_DATE as END_HOUR,&lt;br&gt;HI1_REQUESTS.CR_ID, &lt;br&gt;HI1_REQUESTS.COD_GRUPO,&lt;br&gt;--REGEXP_SUBSTR(HI1_REQUESTS.COD_GRUPO,&apos;OU=(.*?),&apos;,1,1, &apos;i&apos;, 1) as READABLE_COD_GRUPO,&lt;br&gt;AD_HIERARCHY_NODES.COD_H_NODE_STR AS READABLE_COD_GRUPO,&lt;br&gt;HI1_REQUESTS.COMMENTS_TO_ADMIN,&lt;br&gt;HI1_REQUESTS.INTERCEPTION_MODE_ID, &lt;br&gt;HI1_REQUESTS.DELIVERY_AUDIO_TYPE_ID, &lt;br&gt;HI1_REQUESTS.CSP_MESSAGE,&lt;br&gt;HI1_REQUESTS.AD_H_NODE_ID,&lt;br&gt;--Datos del mandamiento&lt;br&gt;WARRANTS.WARRANT_PK_ID,&lt;br&gt;WARRANTS.WARRANT_CREATION_DATE, &lt;br&gt;WARRANTS.ORIGINAL_WARRANT_DATE, &lt;br&gt;WARRANTS.WARRANT_ATTACHMENT_ID, &lt;br&gt;WARRANTS.NUM_REF_INTERNA, &lt;br&gt;WARRANTS.PROCEDURE_NUMBER, &lt;br&gt;WARRANTS.WARRANT_DOCUMENT_DATE, &lt;br&gt;WARRANTS.WARRANT_ID_XML,&lt;br&gt;--Datos de la operadora&lt;br&gt;CSPS.CSP_ID, &lt;br&gt;CSPS.CSP_ALIAS, &lt;br&gt;CSPS.CSP_SHOW,&lt;br&gt;CSPS.CSP_STANDARD,&lt;br&gt;--HI1_PRIORITIES.HI1_PRIORITY_ID, &lt;br&gt;HI1_REQUESTS.PRIORITY_ID as HI1_PRIORITY_ID,&lt;br&gt;HI1_PRIORITIES.HI1_PRIORITY_DESC, &lt;br&gt;HI1_REQUESTS.HI1_FILE_TYPE_ID, &lt;br&gt;HI1_FILE_TYPES.HI1_FILE_TYPE_DESC, &lt;br&gt;HI1_CATALOGUE_REQUESTS.CR_SHOW, &lt;br&gt;HI1_CATALOGUE_REQUESTS.INPUT_FIELD_TYPE_ID, &lt;br&gt;HI1_INTERCEPTION_CRITERIA.INPUT_FIELD_TYPE_VALUE, &lt;br&gt;HI1_REQUEST_TYPE.HI1_REQUEST_TYPE_NAME, &lt;br&gt;HI1_INTERCEPTION_CRITERIA.HI1_REQUEST_TYPE_ID, &lt;br&gt;HI1_REQUESTS.CSP_STATUS_ID, &lt;br&gt;HI1_REQUESTS.WMS_STATUS_ID, &lt;br&gt;HI1_REQUESTS.MC_STATUS_ID,&lt;br&gt;HI1_REQUESTS.IS_DELETED,&lt;br&gt;LEAS.LEA_ALIAS, &lt;br&gt;MC_STATUS.MC_STATUS_SHOW, &lt;br&gt;CSP_STATUS.CSP_STATUS_SHOW, &lt;br&gt;WMS_STATUS.WMS_STATUS_SHOW, &lt;br&gt;--Datos del inputField&lt;br&gt;HI1_INPUT_FIELD_VALUES.INPUT_FIELD_VALUE AS IN_FIELD_VALUE, &lt;br&gt;HI1_INPUT_FIELD_TELEPHONY.INPUT_FIELD_TELEPHONY_VALUE AS IN_FIELD_TELEPHONY_VALUE, &lt;br&gt;HI1_INPUT_FIELD_VALUES.INTERCEPTION_CRITERIA_ID AS INT_CRIT_ID, &lt;br&gt;HI1_INPUT_FIELD_TELEPHONY.INTERCEPTION_CRITERIA_ID AS INT_CRIT_TELEPHONY_ID &lt;br&gt;&lt;br&gt;-- CALCULAMOS Y SETEAMOS LOS VALORES CORRESPONDIENTES A LOS DIFERENTES ESTADOS DE LA PETICION (API STATUS VERDE, NARANJA, ROJO)&lt;br&gt;,(&lt;br&gt; CASE &lt;br&gt; WHEN (HI1_REQUESTS.MC_STATUS_ID = 2 AND HI1_REQUESTS.WMS_STATUS_ID = 2) AND (HI1_REQUESTS.CSP_STATUS_ID IN(2,6)) THEN 1 --API_STATUS GREEN (bolita de estado del grid)&lt;br&gt; WHEN (HI1_REQUESTS.MC_STATUS_ID IN (0,1)) AND (HI1_REQUESTS.WMS_STATUS_ID IN (0,1)) AND (HI1_REQUESTS.CSP_STATUS_ID IN (0,3,6)) THEN 3 --API_STATUS RED (bolita de estado del grid)&lt;br&gt; ELSE 2 --API_STATUS ORANGE (bolita de estado del grid)&lt;br&gt; END&lt;br&gt;) as API_STATUS_ID&lt;br&gt;&lt;br&gt;-- CALCULAMOS DE QUE TABLA TENEMOS QUE OBTENER EL INPUT_FIELD_VALUE&lt;br&gt;,(&lt;br&gt;CASE&lt;br&gt;WHEN HI1_INPUT_FIELD_TELEPHONY.INTERCEPTION_CRITERIA_ID IN (1,8) THEN HI1_INPUT_FIELD_TELEPHONY.INPUT_FIELD_TELEPHONY_VALUE&lt;br&gt;WHEN HI1_INPUT_FIELD_VALUES.INTERCEPTION_CRITERIA_ID != 0 THEN HI1_INPUT_FIELD_VALUES.INPUT_FIELD_VALUE&lt;br&gt;END&lt;br&gt;) AS INPUT_FIELD_VALUE&lt;br&gt;&lt;br&gt;,(&lt;br&gt;-- CALCULAMOS EL VALOR DEL INTERCEPTION_CRITERIA_ID&lt;br&gt;CASE &lt;br&gt;WHEN HI1_INPUT_FIELD_TELEPHONY.INTERCEPTION_CRITERIA_ID IN (1,8) THEN HI1_INPUT_FIELD_TELEPHONY.INTERCEPTION_CRITERIA_ID&lt;br&gt;WHEN HI1_INPUT_FIELD_VALUES.INTERCEPTION_CRITERIA_ID != 0 THEN HI1_INPUT_FIELD_VALUES.INTERCEPTION_CRITERIA_ID&lt;br&gt;END &lt;br&gt;) as INTERCEPTION_CRITERIA_ID&lt;br&gt;&lt;br&gt;FROM  HI1_REQUESTS&lt;br&gt;LEFT OUTER JOIN WARRANTS on HI1_REQUESTS.WARRANT_ID = WARRANTS.WARRANT_PK_ID &lt;br&gt;LEFT OUTER JOIN HI1_PRIORITIES on HI1_REQUESTS.PRIORITY_ID = HI1_PRIORITIES.HI1_PRIORITY_ID&lt;br&gt;LEFT OUTER JOIN CSPS on HI1_REQUESTS.CSP_ID = CSPS.CSP_ID &lt;br&gt;LEFT OUTER JOIN AD_HIERARCHY_NODES ON HI1_REQUESTS.AD_H_NODE_ID = AD_HIERARCHY_NODES.AD_H_NODE_PK_ID&lt;br&gt;LEFT OUTER JOIN HI1_FILE_TYPES on HI1_REQUESTS.HI1_FILE_TYPE_ID = HI1_FILE_TYPES.HI1_FILE_TYPE_ID &lt;br&gt;LEFT OUTER JOIN HI_STATES on HI1_REQUESTS.HI_STATE_ID = HI_STATES.HI_STATE_ID &lt;br&gt;LEFT OUTER JOIN HI1_INPUT_FIELD_VALUES on HI1_REQUESTS.INPUT_FIELD_ID = HI1_INPUT_FIELD_VALUES.INPUT_FIELD_ID &lt;br&gt;LEFT OUTER JOIN HI1_INPUT_FIELD_TELEPHONY on HI1_REQUESTS.INPUT_FIELD_ID = HI1_INPUT_FIELD_TELEPHONY.HI1_INPUT_FIELD_TELEPHONY_ID &lt;br&gt;LEFT OUTER JOIN HI1_CATALOGUE_REQUESTS on HI1_REQUESTS.CR_ID = HI1_CATALOGUE_REQUESTS.HI1_CATALOGUE_REQUEST_ID &lt;br&gt;LEFT OUTER JOIN HI1_INTERCEPTION_CRITERIA on HI1_CATALOGUE_REQUESTS.INTERCEPTION_CRITERIA_ID = HI1_INTERCEPTION_CRITERIA.INTERCEPTION_CRITERIA_ID &lt;br&gt;LEFT OUTER JOIN HI1_REQUEST_TYPE on HI1_CATALOGUE_REQUESTS.INPUT_FIELD_TYPE_ID = HI1_REQUEST_TYPE.HI1_REQUEST_TYPE_ID &lt;br&gt;LEFT OUTER JOIN LEAS on HI1_REQUESTS.LEA_ID = LEAS.LEA_ID &lt;br&gt;LEFT OUTER JOIN MC_STATUS on HI1_REQUESTS.MC_STATUS_ID = MC_STATUS.MC_STATUS_ID &lt;br&gt;LEFT OUTER JOIN CSP_STATUS on HI1_REQUESTS.CSP_STATUS_ID = CSP_STATUS.CSP_STATUS_ID &lt;br&gt;LEFT OUTER JOIN WMS_STATUS on HI1_REQUESTS.WMS_STATUS_ID = WMS_STATUS.WMS_STATUS_ID</userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI1_REQUEST_PK_ID" id="98EBE744-FBEE-637A-0F7E-B52E55422FBE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI1_REQUEST_PK_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>HI1_REQUEST_PK_ID</headerAlias>
+<expression>HI1_REQUEST_PK_ID</expression>
+<reference>false</reference>
+<referencedColumn>7FEF0259-8311-1784-7F2B-4F621C17960F</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="USER_NAME" id="59B01DA1-8434-A062-F8E3-7CA7F3D57035">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>USER_NAME</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>USER_NAME</headerAlias>
+<expression>USER_NAME</expression>
+<reference>false</reference>
+<referencedColumn>794BA1DD-666F-C82E-B56A-3EEA2753DB5C</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LIID" id="7BAC155C-16E3-AEF4-9C09-3D12D59EF202">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LIID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>LIID</headerAlias>
+<expression>LIID</expression>
+<reference>false</reference>
+<referencedColumn>A3D826B8-DD77-C449-2BAF-7D8D1260517C</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="NETWORK_ID" id="9DBD186D-DBF3-08CE-AD35-3C2E8B25AAD8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>NETWORK_ID</alias>
+<dataType>NUMBER (*,0)</dataType>
+<headerAlias>NETWORK_ID</headerAlias>
+<expression>NETWORK_ID</expression>
+<reference>false</reference>
+<referencedColumn>C9CE8521-FD0C-FED6-5A11-0E91B70A3B9A</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INPUT_FIELD_ID" id="97519A3B-C380-C518-03AC-98335F7DC15A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INPUT_FIELD_ID</alias>
+<dataType>VARCHAR2 (500 CHAR)</dataType>
+<headerAlias>INPUT_FIELD_ID</headerAlias>
+<expression>INPUT_FIELD_ID</expression>
+<reference>false</reference>
+<referencedColumn>92F6CC0A-A9D8-86E1-53B6-5D0065D8EF54</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ID" id="7B9C8420-C5BD-E4A6-0691-3A9350EC7313">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_ID</headerAlias>
+<expression>WARRANT_ID</expression>
+<reference>false</reference>
+<referencedColumn>AF390399-F5C2-6F50-FEB6-35F9F5B2B881</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="REJECTION_CAUSE" id="DCE7B0A9-EEE9-D93B-312F-1187A85ADEDF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>REJECTION_CAUSE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>REJECTION_CAUSE</headerAlias>
+<expression>REJECTION_CAUSE</expression>
+<reference>false</reference>
+<referencedColumn>9FD2E5B7-2EEF-0832-29DD-14EEF1FEB627</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI_STATE_ID" id="58F0E0CD-C86E-4159-60A3-6AE751B90E06">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI_STATE_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>HI_STATE_ID</headerAlias>
+<expression>HI_STATE_ID</expression>
+<reference>false</reference>
+<referencedColumn>692B61AD-A00E-3776-3841-6A42EFCA51F8</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI_STATE_SHOW" id="4572A4F2-C832-5D05-105E-A7731510392D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI_STATE_SHOW</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>HI_STATE_SHOW</headerAlias>
+<expression>HI_STATE_SHOW</expression>
+<reference>false</reference>
+<referencedColumn>A30CB99C-FFCA-720E-97DF-7654442FAB3C</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CREATION_DATE" id="F76AEE7D-6FDE-83DD-7D0F-C7F027AA084B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CREATION_DATE</alias>
+<dataType>VARCHAR2 (500 CHAR)</dataType>
+<headerAlias>CREATION_DATE</headerAlias>
+<expression>CREATION_DATE</expression>
+<reference>false</reference>
+<referencedColumn>05D635BE-2A73-CDA5-AD1B-FFFB858FBAAE</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="START_DATE" id="013B1879-3750-C869-3F3C-8655DA24586C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>START_DATE</alias>
+<dataType>VARCHAR2 (500 CHAR)</dataType>
+<headerAlias>START_DATE</headerAlias>
+<expression>START_DATE</expression>
+<reference>false</reference>
+<referencedColumn>3379DD5F-1C3F-992A-A5FC-BCAC52DFBEA5</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="END_DATE" id="CFA91C75-1CD8-4A13-6BC3-CC610212D496">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>END_DATE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>END_DATE</headerAlias>
+<expression>END_DATE</expression>
+<reference>false</reference>
+<referencedColumn>9C7F9A93-38AF-AE7C-E8A8-06BDA8620B9E</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="START_HOUR" id="0360951C-D14F-9432-F1F7-6BAFB82E0407">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>START_HOUR</alias>
+<dataType>NUMBER (20)</dataType>
+<headerAlias>START_HOUR</headerAlias>
+<expression>START_DATE</expression>
+<reference>false</reference>
+<referencedColumn>76A6457B-D1E4-6AC3-ABD9-92ED56F32FF5</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="END_HOUR" id="52F910FB-8A5F-93CB-8457-3E52F696D598">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>END_HOUR</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>END_HOUR</headerAlias>
+<expression>END_DATE</expression>
+<reference>false</reference>
+<referencedColumn>BAB19B6A-9490-F52B-431A-FD5382749516</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CR_ID" id="51E55673-D4E1-0E10-49A6-D2CDF3A550D5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CR_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>CR_ID</headerAlias>
+<expression>CR_ID</expression>
+<reference>false</reference>
+<referencedColumn>9434F846-B4D4-097F-8EEB-E1C549E7ADE1</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="COD_GRUPO" id="58D4DA35-BE7B-A213-ABE6-F7F037BE193A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>COD_GRUPO</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>COD_GRUPO</headerAlias>
+<expression>COD_GRUPO</expression>
+<reference>false</reference>
+<referencedColumn>FDF0600C-1B71-DEF4-E45E-E7C80347D6BE</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="READABLE_COD_GRUPO" id="BE1096D0-FE36-98BB-78A5-433660A41C02">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>READABLE_COD_GRUPO</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>READABLE_COD_GRUPO</headerAlias>
+<expression>COD_H_NODE_STR</expression>
+<reference>false</reference>
+<referencedColumn>16608EB8-DFF2-789D-8BF2-9B218B66245B</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="COMMENTS_TO_ADMIN" id="E0F87AA2-581F-628C-0923-802B78AA25C9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>COMMENTS_TO_ADMIN</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>COMMENTS_TO_ADMIN</headerAlias>
+<expression>COMMENTS_TO_ADMIN</expression>
+<reference>false</reference>
+<referencedColumn>EFFEBFC1-277D-F35D-B677-C83532D2B1B5</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INTERCEPTION_MODE_ID" id="D97FDE42-85E2-61E0-EC25-3842AA184071">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INTERCEPTION_MODE_ID</alias>
+<dataType>VARCHAR2 (20 CHAR)</dataType>
+<headerAlias>INTERCEPTION_MODE_ID</headerAlias>
+<expression>INTERCEPTION_MODE_ID</expression>
+<reference>false</reference>
+<referencedColumn>E4E610F9-2E97-9DD9-6BA0-38C0EF4F976A</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DELIVERY_AUDIO_TYPE_ID" id="BDC7A8E7-FC81-FFD1-FCD8-E4BF288956FE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DELIVERY_AUDIO_TYPE_ID</alias>
+<dataType>VARCHAR2 (16 CHAR)</dataType>
+<headerAlias>DELIVERY_AUDIO_TYPE_ID</headerAlias>
+<expression>DELIVERY_AUDIO_TYPE_ID</expression>
+<reference>false</reference>
+<referencedColumn>D7D975D9-5532-030A-AD11-279628BA0F8B</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_MESSAGE" id="C85DA898-B19B-7C6E-A2EB-143085D628E5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_MESSAGE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>CSP_MESSAGE</headerAlias>
+<expression>CSP_MESSAGE</expression>
+<reference>false</reference>
+<referencedColumn>F6828F44-71BB-FF12-72A4-193C97C33091</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="AD_H_NODE_ID" id="04334B8C-C467-1C2C-1B1F-4E68A0A9AC25">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>AD_H_NODE_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>AD_H_NODE_ID</headerAlias>
+<expression>AD_H_NODE_ID</expression>
+<reference>false</reference>
+<referencedColumn>2CDFA944-5740-9764-1F25-C0065C540119</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_PK_ID" id="E7253402-B171-82C6-FEA3-93ADB236E504">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_PK_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_PK_ID</headerAlias>
+<expression>WARRANT_PK_ID</expression>
+<reference>false</reference>
+<referencedColumn>C0131E82-8F1F-EA49-ADFE-DB5653B1AEB8</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_CREATION_DATE" id="E4F596F7-E761-2354-3769-FA9B2E1C4BD0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_CREATION_DATE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_CREATION_DATE</headerAlias>
+<expression>WARRANT_CREATION_DATE</expression>
+<reference>false</reference>
+<referencedColumn>877123EE-E23D-88C2-BF25-36F984F927BE</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ORIGINAL_WARRANT_DATE" id="71A817B4-6ED8-74DF-6A85-AEDDDE28802B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ORIGINAL_WARRANT_DATE</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>ORIGINAL_WARRANT_DATE</headerAlias>
+<expression>ORIGINAL_WARRANT_DATE</expression>
+<reference>false</reference>
+<referencedColumn>56F1F9D8-63F8-08A6-05FC-3E2F5EEE6C80</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ATTACHMENT_ID" id="8DA65E0B-5AC2-15A3-6017-9A24F7986662">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ATTACHMENT_ID</alias>
+<dataType>VARCHAR2 (255 BYTE)</dataType>
+<headerAlias>WARRANT_ATTACHMENT_ID</headerAlias>
+<expression>WARRANT_ATTACHMENT_ID</expression>
+<reference>false</reference>
+<referencedColumn>A49FB7F7-418B-EDDA-DFDB-740CE4A482B4</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="NUM_REF_INTERNA" id="2328D87E-4D73-CCA3-9ADD-A54CC3584B9F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>NUM_REF_INTERNA</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>NUM_REF_INTERNA</headerAlias>
+<expression>NUM_REF_INTERNA</expression>
+<reference>false</reference>
+<referencedColumn>5071EAD5-323E-D17A-23E8-B3B8265D5B41</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROCEDURE_NUMBER" id="A3612F9D-1F43-E735-ED7F-F6295A4A2909">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROCEDURE_NUMBER</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>PROCEDURE_NUMBER</headerAlias>
+<expression>PROCEDURE_NUMBER</expression>
+<reference>false</reference>
+<referencedColumn>EAF89AC3-2CB4-0705-72F3-EC6A039B4252</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_DOCUMENT_DATE" id="5B35895D-C071-6BC1-54A8-5A39DC75E0E1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_DOCUMENT_DATE</alias>
+<dataType>VARCHAR2 (100 CHAR)</dataType>
+<headerAlias>WARRANT_DOCUMENT_DATE</headerAlias>
+<expression>WARRANT_DOCUMENT_DATE</expression>
+<reference>false</reference>
+<referencedColumn>1E51187D-A77E-617E-56D0-A1924A7D778B</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ID_XML" id="505EDE0B-8A74-6511-89CF-35AE9DC4C3FF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ID_XML</alias>
+<dataType>VARCHAR2 (255 BYTE)</dataType>
+<headerAlias>WARRANT_ID_XML</headerAlias>
+<expression>WARRANT_ID_XML</expression>
+<reference>false</reference>
+<referencedColumn>E0DE2BA8-EE68-B5B0-1FBC-83701CCF88D5</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_ID" id="538BE5A0-10C2-0590-61FF-ED368775E03C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>CSP_ID</headerAlias>
+<expression>CSP_ID</expression>
+<reference>false</reference>
+<referencedColumn>DC7E6BB4-A6A3-2D62-F605-713126C87A1A</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_ALIAS" id="E4141DD9-7A18-9ABE-E823-258C1B510B51">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_ALIAS</alias>
+<dataType>NUMBER (1)</dataType>
+<headerAlias>CSP_ALIAS</headerAlias>
+<expression>CSP_ALIAS</expression>
+<reference>false</reference>
+<referencedColumn>B8CEEF27-5FF1-A657-C729-EFCCF884DCAA</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_SHOW" id="601F47C9-9983-3573-14B7-99AEDDF58BFF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_SHOW</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>CSP_SHOW</headerAlias>
+<expression>CSP_SHOW</expression>
+<reference>false</reference>
+<referencedColumn>0392B249-F183-EF4C-E3A9-C6AF0C98A050</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_STANDARD" id="CA029F9C-53D6-063F-C3FD-31225FCA19E1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_STANDARD</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>CSP_STANDARD</headerAlias>
+<expression>CSP_STANDARD</expression>
+<reference>false</reference>
+<referencedColumn>4EE3EF18-AAAB-60B9-AC78-04A728914181</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI1_PRIORITY_ID" id="2EE5643F-4234-0E20-0B16-BCB36E643F0D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI1_PRIORITY_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>HI1_PRIORITY_ID</headerAlias>
+<expression>PRIORITY_ID</expression>
+<reference>false</reference>
+<referencedColumn>6A8D5A61-F00F-A5B2-B2AB-823AF72FD1DB</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI1_PRIORITY_DESC" id="45BEBAEF-CA3A-9ECB-5CA0-46C57CFD663B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI1_PRIORITY_DESC</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>HI1_PRIORITY_DESC</headerAlias>
+<expression>HI1_PRIORITY_DESC</expression>
+<reference>false</reference>
+<referencedColumn>3727542D-61D5-6EFE-8097-A7B8F0427D9E</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI1_FILE_TYPE_ID" id="2E2A7514-FD81-9644-3DB6-C48872EBFC48">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI1_FILE_TYPE_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>HI1_FILE_TYPE_ID</headerAlias>
+<expression>HI1_FILE_TYPE_ID</expression>
+<reference>false</reference>
+<referencedColumn>431CD2A4-C907-9C7E-6B5D-5D25BB9411F3</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI1_FILE_TYPE_DESC" id="F9EC3F90-6EE8-2077-7D74-EE5B4BBFAE99">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI1_FILE_TYPE_DESC</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>HI1_FILE_TYPE_DESC</headerAlias>
+<expression>HI1_FILE_TYPE_DESC</expression>
+<reference>false</reference>
+<referencedColumn>C6B86F8E-376E-6BD2-C750-48DFBD8F97D2</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CR_SHOW" id="D3246671-C0DE-8BB2-1AC6-F5CE866F97AF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CR_SHOW</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>CR_SHOW</headerAlias>
+<expression>CR_SHOW</expression>
+<reference>false</reference>
+<referencedColumn>28F57033-0ACF-DDBB-708A-46464637FC99</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INPUT_FIELD_TYPE_ID" id="03CCA4F3-4764-B00E-E613-BA71D5728763">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INPUT_FIELD_TYPE_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>INPUT_FIELD_TYPE_ID</headerAlias>
+<expression>INPUT_FIELD_TYPE_ID</expression>
+<reference>false</reference>
+<referencedColumn>73CF7D32-C932-556D-FC94-F8E5622D3D9D</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INPUT_FIELD_TYPE_VALUE" id="C65009B0-E967-AB9D-C45D-5EFC32CA6E62">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INPUT_FIELD_TYPE_VALUE</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>INPUT_FIELD_TYPE_VALUE</headerAlias>
+<expression>INPUT_FIELD_TYPE_VALUE</expression>
+<reference>false</reference>
+<referencedColumn>863EB798-DA45-B3A4-5FFC-5E95221E41BE</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI1_REQUEST_TYPE_NAME" id="0FA6919A-D372-ACB6-EFCC-61D4941E89A3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI1_REQUEST_TYPE_NAME</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>HI1_REQUEST_TYPE_NAME</headerAlias>
+<expression>HI1_REQUEST_TYPE_NAME</expression>
+<reference>false</reference>
+<referencedColumn>A19A4777-8DBD-50E7-D4B4-28EF57DA44CF</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="HI1_REQUEST_TYPE_ID" id="5BC1512D-1F59-9FAE-7CD0-636B57844C28">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>HI1_REQUEST_TYPE_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>HI1_REQUEST_TYPE_ID</headerAlias>
+<expression>HI1_REQUEST_TYPE_ID</expression>
+<reference>false</reference>
+<referencedColumn>5CB317CB-45B1-1FA2-36E9-F9D187251B79</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_STATUS_ID" id="8693431E-A819-3AE3-CBCC-BC0EE755D296">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_STATUS_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>CSP_STATUS_ID</headerAlias>
+<expression>CSP_STATUS_ID</expression>
+<reference>false</reference>
+<referencedColumn>AE050047-0B95-A68F-BFFC-0BE94F461EEF</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WMS_STATUS_ID" id="68AAE8D0-0A9A-6368-6A2B-E3225644916A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WMS_STATUS_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WMS_STATUS_ID</headerAlias>
+<expression>WMS_STATUS_ID</expression>
+<reference>false</reference>
+<referencedColumn>4B42F4C5-1617-C9A3-13B8-827F08AC98CD</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="MC_STATUS_ID" id="D9FFC945-811E-5246-D853-FA1BB8DC2855">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>MC_STATUS_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>MC_STATUS_ID</headerAlias>
+<expression>MC_STATUS_ID</expression>
+<reference>false</reference>
+<referencedColumn>9CCCA744-1531-C5FF-0EA5-202DCBB5D55D</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="IS_DELETED" id="A0E833BA-2BD5-FFF6-FBA6-21284A385507">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>IS_DELETED</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>IS_DELETED</headerAlias>
+<expression>IS_DELETED</expression>
+<reference>false</reference>
+<referencedColumn>A0BF323B-0B62-96FE-7EC2-3382DE5683B4</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LEA_ALIAS" id="D77460A5-729A-2A74-CEF9-8DD44D27F21C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LEA_ALIAS</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>LEA_ALIAS</headerAlias>
+<expression>LEA_ALIAS</expression>
+<reference>false</reference>
+<referencedColumn>63DEA7C2-1E4D-5A78-D73E-299B51F76940</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="MC_STATUS_SHOW" id="D85301D5-CEEC-E953-0B41-671AB2E689A9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>MC_STATUS_SHOW</alias>
+<dataType>NUMBER (*,0)</dataType>
+<headerAlias>MC_STATUS_SHOW</headerAlias>
+<expression>MC_STATUS_SHOW</expression>
+<reference>false</reference>
+<referencedColumn>D31287B4-3E52-8492-0168-B147044B8CA7</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_STATUS_SHOW" id="D123B93D-C5DB-E239-33A1-2FDEE70E628A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_STATUS_SHOW</alias>
+<dataType>NUMBER (*,0)</dataType>
+<headerAlias>CSP_STATUS_SHOW</headerAlias>
+<expression>CSP_STATUS_SHOW</expression>
+<reference>false</reference>
+<referencedColumn>5DAD8B29-A6C6-BE4D-8C29-CE89FAB522CE</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WMS_STATUS_SHOW" id="6341CB6A-8082-117C-22EC-6728F839499C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WMS_STATUS_SHOW</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WMS_STATUS_SHOW</headerAlias>
+<expression>WMS_STATUS_SHOW</expression>
+<reference>false</reference>
+<referencedColumn>7592C1CE-6E10-079F-110A-35253D882782</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="IN_FIELD_VALUE" id="B2AB7135-2B9F-74B6-C7F4-CA0A475A09A0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>IN_FIELD_VALUE</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>IN_FIELD_VALUE</headerAlias>
+<expression>INPUT_FIELD_VALUE</expression>
+<reference>false</reference>
+<referencedColumn>A0BB94F5-4F45-0CBC-BAF6-8B9E2FC9A3A4</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="IN_FIELD_TELEPHONY_VALUE" id="7DB37DF7-44B4-E4B9-A2B6-F67C49150701">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>IN_FIELD_TELEPHONY_VALUE</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>IN_FIELD_TELEPHONY_VALUE</headerAlias>
+<expression>INPUT_FIELD_TELEPHONY_VALUE</expression>
+<reference>false</reference>
+<referencedColumn>DB91DA1B-08D2-5AF6-C716-BFE8D3AF7B47</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INT_CRIT_ID" id="84DC9D09-4090-34F9-2C71-64EDAF0A17C0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INT_CRIT_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>INT_CRIT_ID</headerAlias>
+<expression>INTERCEPTION_CRITERIA_ID</expression>
+<reference>false</reference>
+<referencedColumn>A7A1C659-209B-AA6E-6F33-982866CD3FE0</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INT_CRIT_TELEPHONY_ID" id="D5E55A23-2444-081D-727F-607E5580510C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INT_CRIT_TELEPHONY_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>INT_CRIT_TELEPHONY_ID</headerAlias>
+<expression>INTERCEPTION_CRITERIA_ID</expression>
+<reference>false</reference>
+<referencedColumn>56C169ED-2D18-F267-0D31-52BD68DC35FA</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="API_STATUS_ID" id="16EE7046-3303-76AF-3493-D59D09FD8F23">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>API_STATUS_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>API_STATUS_ID</headerAlias>
+<expression>( CASE WHEN (HI1_REQUESTS.MC_STATUS_ID = 2 AND HI1_REQUESTS.WMS_STATUS_ID = 2) AND (HI1_REQUESTS.CSP_STATUS_ID IN(2,6)) THEN 1 WHEN (HI1_REQUESTS.MC_STATUS_ID IN (0,1)) AND (HI1_REQUESTS.WMS_STATUS_ID IN (0,1)) AND (HI1_REQUESTS.CSP_STATUS_ID IN (0,3,6)) THEN 3 ELSE 2 END )</expression>
+<reference>false</reference>
+<referencedColumn>1574F4F2-4417-EFC0-6752-4E468045BABB</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INPUT_FIELD_VALUE" id="2AFA0179-1053-66A6-3A63-08B343EAE1FB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INPUT_FIELD_VALUE</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>INPUT_FIELD_VALUE</headerAlias>
+<expression>( CASE WHEN HI1_INPUT_FIELD_TELEPHONY.INTERCEPTION_CRITERIA_ID IN (1,8) THEN HI1_INPUT_FIELD_TELEPHONY.INPUT_FIELD_TELEPHONY_VALUE WHEN HI1_INPUT_FIELD_VALUES.INTERCEPTION_CRITERIA_ID != 0 THEN HI1_INPUT_FIELD_VALUES.INPUT_FIELD_VALUE END )</expression>
+<reference>false</reference>
+<referencedColumn>5B049B2C-901B-0620-816A-FA8B3F68280A</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INTERCEPTION_CRITERIA_ID" id="807622D3-8A8B-70F7-50EC-938744B6DD09">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INTERCEPTION_CRITERIA_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>INTERCEPTION_CRITERIA_ID</headerAlias>
+<expression>( CASE WHEN HI1_INPUT_FIELD_TELEPHONY.INTERCEPTION_CRITERIA_ID IN (1,8) THEN HI1_INPUT_FIELD_TELEPHONY.INTERCEPTION_CRITERIA_ID WHEN HI1_INPUT_FIELD_VALUES.INTERCEPTION_CRITERIA_ID != 0 THEN HI1_INPUT_FIELD_VALUES.INTERCEPTION_CRITERIA_ID END )</expression>
+<reference>false</reference>
+<referencedColumn>58A31714-6E0D-2B96-F8CC-F08A46B7C8FB</referencedColumn>
+<viewID>FA149218-0F37-49F2-3C2B-3AF92219407A</viewID>
+</viewElement>
+</viewElements>
+</TableView>

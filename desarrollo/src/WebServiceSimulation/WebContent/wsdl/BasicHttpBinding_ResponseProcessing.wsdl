@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<wsdl:definitions xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="IsoldaWS" targetNamespace="http://tempuri.org/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import namespace="http://tempuri.org/" schemaLocation="IsoldaWS2.xsd"/>
+      <xsd:import namespace="http://schemas.microsoft.com/2003/10/Serialization/" schemaLocation="IsoldaWS1.xsd"/>
+      <xsd:import namespace="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts" schemaLocation="IsoldaWS.xsd"/>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="Operations_SendRequestAck_InputMessage">
+    <wsdl:part element="tns:SendRequestAck" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendRequestAck_OutputMessage">
+    <wsdl:part element="tns:SendRequestAckResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendCancelAck_InputMessage">
+    <wsdl:part element="tns:SendCancelAck" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendCancelAck_OutputMessage">
+    <wsdl:part element="tns:SendCancelAckResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendResponse_InputMessage">
+    <wsdl:part element="tns:SendResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendResponse_OutputMessage">
+    <wsdl:part element="tns:SendResponseResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendErrorMsg_InputMessage">
+    <wsdl:part element="tns:SendErrorMsg" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendErrorMsg_OutputMessage">
+    <wsdl:part element="tns:SendErrorMsgResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendStatus_InputMessage">
+    <wsdl:part element="tns:SendStatus" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_SendStatus_OutputMessage">
+    <wsdl:part element="tns:SendStatusResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_ReceptionErrorMsg_InputMessage">
+    <wsdl:part element="tns:ReceptionErrorMsg" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="Operations_ReceptionErrorMsg_OutputMessage">
+    <wsdl:part element="tns:ReceptionErrorMsgResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_GetDataHeader_InputMessage">
+    <wsdl:part element="tns:GetDataHeader" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_GetDataHeader_OutputMessage">
+    <wsdl:part element="tns:GetDataHeaderResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_AddFileName_InputMessage">
+    <wsdl:part element="tns:AddFileName" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_AddFileName_OutputMessage">
+    <wsdl:part element="tns:AddFileNameResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_RemoveFileName_InputMessage">
+    <wsdl:part element="tns:RemoveFileName" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_RemoveFileName_OutputMessage">
+    <wsdl:part element="tns:RemoveFileNameResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_ExistFileName_InputMessage">
+    <wsdl:part element="tns:ExistFileName" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_ExistFileName_OutputMessage">
+    <wsdl:part element="tns:ExistFileNameResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_ExistCatalogueId_InputMessage">
+    <wsdl:part element="tns:ExistCatalogueId" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_ExistCatalogueId_OutputMessage">
+    <wsdl:part element="tns:ExistCatalogueIdResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_SignedDoc_InputMessage">
+    <wsdl:part element="tns:SignedDoc" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="ResponseProcessing_SignedDoc_OutputMessage">
+    <wsdl:part element="tns:SignedDocResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:portType name="Operations">
+    <wsdl:operation name="SendRequestAck">
+      <wsdl:input message="tns:Operations_SendRequestAck_InputMessage" wsaw:Action="http://tempuri.org/Operations/SendRequestAck"/>
+      <wsdl:output message="tns:Operations_SendRequestAck_OutputMessage" wsaw:Action="http://tempuri.org/Operations/SendRequestAckResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="SendCancelAck">
+      <wsdl:input message="tns:Operations_SendCancelAck_InputMessage" wsaw:Action="http://tempuri.org/Operations/SendCancelAck"/>
+      <wsdl:output message="tns:Operations_SendCancelAck_OutputMessage" wsaw:Action="http://tempuri.org/Operations/SendCancelAckResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="SendResponse">
+      <wsdl:input message="tns:Operations_SendResponse_InputMessage" wsaw:Action="http://tempuri.org/Operations/SendResponse"/>
+      <wsdl:output message="tns:Operations_SendResponse_OutputMessage" wsaw:Action="http://tempuri.org/Operations/SendResponseResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="SendErrorMsg">
+      <wsdl:input message="tns:Operations_SendErrorMsg_InputMessage" wsaw:Action="http://tempuri.org/Operations/SendErrorMsg"/>
+      <wsdl:output message="tns:Operations_SendErrorMsg_OutputMessage" wsaw:Action="http://tempuri.org/Operations/SendErrorMsgResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="SendStatus">
+      <wsdl:input message="tns:Operations_SendStatus_InputMessage" wsaw:Action="http://tempuri.org/Operations/SendStatus"/>
+      <wsdl:output message="tns:Operations_SendStatus_OutputMessage" wsaw:Action="http://tempuri.org/Operations/SendStatusResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="ReceptionErrorMsg">
+      <wsdl:input message="tns:Operations_ReceptionErrorMsg_InputMessage" wsaw:Action="http://tempuri.org/Operations/ReceptionErrorMsg"/>
+      <wsdl:output message="tns:Operations_ReceptionErrorMsg_OutputMessage" wsaw:Action="http://tempuri.org/Operations/ReceptionErrorMsgResponse"/>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="ResponseProcessing">
+    <wsdl:operation name="GetDataHeader">
+      <wsdl:input message="tns:ResponseProcessing_GetDataHeader_InputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/GetDataHeader"/>
+      <wsdl:output message="tns:ResponseProcessing_GetDataHeader_OutputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/GetDataHeaderResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="AddFileName">
+      <wsdl:input message="tns:ResponseProcessing_AddFileName_InputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/AddFileName"/>
+      <wsdl:output message="tns:ResponseProcessing_AddFileName_OutputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/AddFileNameResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="RemoveFileName">
+      <wsdl:input message="tns:ResponseProcessing_RemoveFileName_InputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/RemoveFileName"/>
+      <wsdl:output message="tns:ResponseProcessing_RemoveFileName_OutputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/RemoveFileNameResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="ExistFileName">
+      <wsdl:input message="tns:ResponseProcessing_ExistFileName_InputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/ExistFileName"/>
+      <wsdl:output message="tns:ResponseProcessing_ExistFileName_OutputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/ExistFileNameResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="ExistCatalogueId">
+      <wsdl:input message="tns:ResponseProcessing_ExistCatalogueId_InputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/ExistCatalogueId"/>
+      <wsdl:output message="tns:ResponseProcessing_ExistCatalogueId_OutputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/ExistCatalogueIdResponse"/>
+    </wsdl:operation>
+    <wsdl:operation name="SignedDoc">
+      <wsdl:input message="tns:ResponseProcessing_SignedDoc_InputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/SignedDoc"/>
+      <wsdl:output message="tns:ResponseProcessing_SignedDoc_OutputMessage" wsaw:Action="http://tempuri.org/ResponseProcessing/SignedDocResponse"/>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_Operations" type="tns:Operations">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="SendRequestAck">
+      <soap:operation soapAction="http://tempuri.org/Operations/SendRequestAck" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SendCancelAck">
+      <soap:operation soapAction="http://tempuri.org/Operations/SendCancelAck" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SendResponse">
+      <soap:operation soapAction="http://tempuri.org/Operations/SendResponse" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SendErrorMsg">
+      <soap:operation soapAction="http://tempuri.org/Operations/SendErrorMsg" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SendStatus">
+      <soap:operation soapAction="http://tempuri.org/Operations/SendStatus" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReceptionErrorMsg">
+      <soap:operation soapAction="http://tempuri.org/Operations/ReceptionErrorMsg" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="BasicHttpBinding_ResponseProcessing" type="tns:ResponseProcessing">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="GetDataHeader">
+      <soap:operation soapAction="http://tempuri.org/ResponseProcessing/GetDataHeader" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddFileName">
+      <soap:operation soapAction="http://tempuri.org/ResponseProcessing/AddFileName" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RemoveFileName">
+      <soap:operation soapAction="http://tempuri.org/ResponseProcessing/RemoveFileName" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ExistFileName">
+      <soap:operation soapAction="http://tempuri.org/ResponseProcessing/ExistFileName" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ExistCatalogueId">
+      <soap:operation soapAction="http://tempuri.org/ResponseProcessing/ExistCatalogueId" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SignedDoc">
+      <soap:operation soapAction="http://tempuri.org/ResponseProcessing/SignedDoc" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="IsoldaWS">
+    <wsdl:port binding="tns:BasicHttpBinding_Operations" name="BasicHttpBinding_Operations">
+      <soap:address location="http://localhost:8080/WebServiceSimulation/services/BasicHttpBinding_Operations"/>
+    </wsdl:port>
+    <wsdl:port binding="tns:BasicHttpBinding_ResponseProcessing" name="BasicHttpBinding_ResponseProcessing">
+      <soap:address location="http://localhost:8080/WebServiceSimulation/services/BasicHttpBinding_ResponseProcessing"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

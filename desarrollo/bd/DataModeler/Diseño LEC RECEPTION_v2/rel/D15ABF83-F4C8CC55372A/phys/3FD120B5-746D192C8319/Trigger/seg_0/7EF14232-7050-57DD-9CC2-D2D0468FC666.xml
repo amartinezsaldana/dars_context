@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TIPO_17_INFO_IP_Y_PUERTOS_AI" directorySegmentName="seg_0" id="7EF14232-7050-57DD-9CC2-D2D0468FC666">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>TIPO_17_INFO_IP_Y_PUERTOS_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:15 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  if (:NEW.TIPO_17_ID is null or :NEW.TIPO_17_ID = &apos;0&apos;) then     :new.TIPO_17_ID := TIPO_17_INFO_IP_Y_PUERTOS_SEQ.nextval;  end if;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<table>8AF87DC9-759A-1824-057D-9F4E72CF0FCA</table>
+</TriggerOraclev10g>

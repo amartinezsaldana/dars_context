@@ -1,0 +1,130 @@
+package customBeans;
+
+import hibernateBeans.SentRequestsBean;
+
+/**
+ * Bean para mostrar la informacion de las peticiones en el grid
+ * 
+ * @author DARS
+ *
+ */
+public class CustomSentRequestsForLeBean extends SentRequestsBean{
+	
+	private String DILIG_PREV_NAME;
+	private String WARRANT_ID_XML;
+	private String PROCEDURE_NUMBER;
+	private String NUM_REF_INTERNA;
+	private String CSP_ALIAS;
+	private String CSP_SHOW;
+	private int CSP_ID;
+	private String USER_NAME;
+	
+	public CustomSentRequestsForLeBean() {
+	}
+
+	public CustomSentRequestsForLeBean(int SENT_REQUEST_PK_ID, String REQUEST_NUMBER, int SENT_REQUEST_ID, int CR_ID,
+			int INPUT_FIELD_ID, String START_DATE, String END_DATE,
+			String USER_NAME, String CREATION_DATE, String MODIFICATION_DATE,
+			int RDHI_STATE, int FLOW_STATE_ID, int DATA_HEADER_ID,
+			int PRIORITY_ID, int ADDITIONAL_ATTACHMENT_ID,
+			String BEFORE_REQUEST_ID, String DELIVERY_POINT_HIA,
+			String DELIVERY_POINT_HIB, String RD_HEADER_ID, String COMMENTS, String COD_GRUPO, int DILIG_PREV_ID,
+			String REJECTION_CAUSE, String EDITING_USER_NAME, int WARRANT_ATTACHMENT_ID, String COMMENTS_TO_ADMIN, String FILEPATH, String FILENAME, int IS_DELETED, int AD_H_NODE_ID, int CO001_PROCESS_ID, String NIV) {
+			//String REJECTION_CAUSE, String EDITING_USER_NAME, int WARRANT_ATTACHMENT_ID, String COMMENTS_TO_ADMIN, String FILEPATH, String FILENAME, int IS_DELETED, int AD_H_NODE_ID) {
+		super(SENT_REQUEST_PK_ID, SENT_REQUEST_ID, CR_ID, INPUT_FIELD_ID, START_DATE, END_DATE, USER_NAME,
+				CREATION_DATE, MODIFICATION_DATE, RDHI_STATE, FLOW_STATE_ID,
+				DATA_HEADER_ID, PRIORITY_ID, ADDITIONAL_ATTACHMENT_ID,
+				BEFORE_REQUEST_ID, DELIVERY_POINT_HIA, DELIVERY_POINT_HIB,
+				RD_HEADER_ID, COMMENTS, REQUEST_NUMBER, COD_GRUPO, DILIG_PREV_ID,
+				REJECTION_CAUSE, EDITING_USER_NAME, WARRANT_ATTACHMENT_ID, COMMENTS_TO_ADMIN, FILEPATH, FILENAME, IS_DELETED, AD_H_NODE_ID, CO001_PROCESS_ID, NIV);
+				//REJECTION_CAUSE, EDITING_USER_NAME, WARRANT_ATTACHMENT_ID, COMMENTS_TO_ADMIN, FILEPATH, FILENAME, IS_DELETED, AD_H_NODE_ID);
+	}
+
+	public CustomSentRequestsForLeBean(int SENT_REQUEST_PK_ID, String REQUEST_NUMBER, int SENT_REQUEST_ID, int CR_ID,
+			int INPUT_FIELD_ID, String START_DATE, String END_DATE,
+			String CREATION_DATE, int DATA_HEADER_ID, int PRIORITY_ID,
+			//String RD_HEADER_ID, int WARRANT_ATTACHMENT_ID, int IS_DELETED, int AD_H_NODE_ID, int CO001_PROCESS_ID) {
+			String RD_HEADER_ID, int WARRANT_ATTACHMENT_ID, int IS_DELETED) {
+		super(SENT_REQUEST_PK_ID, SENT_REQUEST_ID, CR_ID, INPUT_FIELD_ID, 
+		//CREATION_DATE, DATA_HEADER_ID, PRIORITY_ID, RD_HEADER_ID, REQUEST_NUMBER, WARRANT_ATTACHMENT_ID, IS_DELETED, AD_H_NODE_ID, CO001_PROCESS_ID);
+				CREATION_DATE, DATA_HEADER_ID, PRIORITY_ID, RD_HEADER_ID, REQUEST_NUMBER, WARRANT_ATTACHMENT_ID, IS_DELETED);
+	}
+
+	public CustomSentRequestsForLeBean(int SENT_REQUEST_PK_ID, String CREATION_DATE, int DILIG_PREV_ID, String REQUEST_NUMBER,
+			 String DILIG_PREV_NAME, String WARRANT_ID_XML, String PROCEDURE_NUMBER, String NUM_REF_INTERNA, String CSP_ALIAS, String CSP_SHOW, int CSP_ID
+			 , String USER_NAME) {
+		super();
+		super.setSENT_REQUEST_PK_ID(SENT_REQUEST_PK_ID);
+		super.setCREATION_DATE(CREATION_DATE);
+		super.setDILIG_PREV_ID(DILIG_PREV_ID);
+		super.setREQUEST_NUMBER(REQUEST_NUMBER);
+		this.DILIG_PREV_NAME = DILIG_PREV_NAME;
+		this.WARRANT_ID_XML = WARRANT_ID_XML;
+		this.PROCEDURE_NUMBER = PROCEDURE_NUMBER; 
+		this.NUM_REF_INTERNA = NUM_REF_INTERNA;
+		this.CSP_ALIAS = CSP_ALIAS;
+		this.CSP_SHOW = CSP_SHOW;
+		this.CSP_ID = CSP_ID;
+		this.USER_NAME = USER_NAME;
+		
+		
+	}
+
+	public String getDILIG_PREV_NAME() {
+		return DILIG_PREV_NAME;
+	}
+
+	public void setDILIG_PREV_NAME(String DILIG_PREV_NAME) {
+		this.DILIG_PREV_NAME = DILIG_PREV_NAME;
+	}
+	
+	public String getWARRANT_ID_XML() {
+		return WARRANT_ID_XML;
+	}
+
+	public void setWARRANT_ID_XML(String WARRANT_ID_XML) {
+		this.WARRANT_ID_XML = WARRANT_ID_XML;
+	}
+	public String getPROCEDURE_NUMBER() {
+		return PROCEDURE_NUMBER;
+	}
+
+	public void setPROCEDURE_NUMBER(String PROCEDURE_NUMBER) {
+		this.PROCEDURE_NUMBER = PROCEDURE_NUMBER;
+	}
+	public String getNUM_REF_INTERNA() {
+		return NUM_REF_INTERNA;
+	}
+
+	public void setNUM_REF_INTERNA(String NUM_REF_INTERNA) {
+		this.NUM_REF_INTERNA = NUM_REF_INTERNA;
+	}
+	public String getCSP_ALIAS() {
+		return CSP_ALIAS;
+	}
+
+	public void setCSP_ALIAS(String CSP_ALIAS) {
+		this.CSP_ALIAS = CSP_ALIAS;
+	}
+	public String getCSP_SHOW() {
+		return CSP_SHOW;
+	}
+
+	public void setCSP_SHOW(String CSP_SHOW) {
+		this.CSP_SHOW = CSP_SHOW;
+	}
+	public int getCSP_ID() {
+		return CSP_ID;
+	}
+
+	public void setCSP_ID(int CSP_ID) {
+		this.CSP_ID = CSP_ID;
+	}
+	public String getUSER_NAME() {
+		return USER_NAME;
+	}
+
+	public void setUSER_NAME(String USER_NAME) {
+		this.USER_NAME = USER_NAME;
+	}
+}

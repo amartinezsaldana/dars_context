@@ -1,0 +1,36 @@
+.page-container {
+  @apply flex flex-col h-full bg-white rounded shadow-md;
+}
+
+.header {
+    @apply p-6;
+    @apply shadow-sm;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: white;
+
+    border-bottom: 1px solid #efefef;
+}
+.title {
+    @apply text-xl font-semibold;
+}
+
+.blocks {
+  display: grid;
+  height: 100%;
+  overflow: auto;
+}
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  padding: 12px 16px;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  z-index: 10;
+}
+

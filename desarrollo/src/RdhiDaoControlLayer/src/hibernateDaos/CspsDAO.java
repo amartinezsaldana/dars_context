@@ -1,0 +1,281 @@
+// Generated 11-abr-2018 11:07:56 by Hibernate Tools 3.4.0.CR1
+package hibernateDaos;
+
+import hibernateBeans.CspsBean;
+import dao.AbstractRdhiDAO;
+
+import java.sql.ResultSet;
+
+import org.apache.commons.beanutils.BeanUtils;
+
+import utilities.Utiles;
+import exceptions.RdhiDAOException;
+
+public class CspsDAO extends AbstractRdhiDAO {
+
+	public static final String TABLA = "CSPS";
+	public static final String ALIAS = "csps";
+
+	public String getTabla() {
+		return TABLA;
+	}
+
+	public String getAlias() {
+		return ALIAS;
+	}
+
+	private int CSP_ID;
+	private String CSP_DESC;
+	private String CSP_SHOW;
+	private String CSP_ALIAS;
+	private String CSP_HOST_ALIAS;
+	private int CSP_HIDDEN;
+	private int CSP_HIDDEN_HI1;
+	private int CSP_STANDARD;
+	private String CSP_ADDRESS;
+	private int CSP_STANDARD_HI1;
+	private String CSP_HOST_ALIAS_HI1;
+
+	public CspsDAO() {
+	}
+
+	public CspsDAO(int CSP_ID, String CSP_DESC, int CSP_HIDDEN) {
+		this.CSP_ID = CSP_ID;
+		this.CSP_DESC = CSP_DESC;
+		this.CSP_HIDDEN = CSP_HIDDEN;
+	}
+
+	public CspsDAO(int CSP_ID, String CSP_DESC, String CSP_SHOW,
+			String CSP_ALIAS, String CSP_HOST_ALIAS, int CSP_HIDDEN,
+			int CSP_HIDDEN_HI1, int CSP_STANDARD, String CSP_ADDRESS,
+			int CSP_STANDARD_HI1, String CSP_HOST_ALIAS_HI1) {
+		this.CSP_ID = CSP_ID;
+		this.CSP_DESC = CSP_DESC;
+		this.CSP_SHOW = CSP_SHOW;
+		this.CSP_ALIAS = CSP_ALIAS;
+		this.CSP_HOST_ALIAS = CSP_HOST_ALIAS;
+		this.CSP_HIDDEN = CSP_HIDDEN;
+		this.CSP_HIDDEN_HI1 = CSP_HIDDEN_HI1;
+		this.CSP_STANDARD = CSP_STANDARD;
+		this.CSP_ADDRESS = CSP_ADDRESS;
+		this.CSP_STANDARD_HI1 = CSP_STANDARD_HI1;
+		this.CSP_HOST_ALIAS_HI1 = CSP_HOST_ALIAS_HI1;
+	}
+
+	public int getCSP_ID() {
+		return CSP_ID;
+	}
+
+	public void setCSP_ID(int CSP_ID) {
+		this.CSP_ID = CSP_ID;
+	}
+
+	public String getCSP_DESC() {
+		return Utiles.esNulo(CSP_DESC);
+	}
+
+	public void setCSP_DESC(String CSP_DESC) {
+		this.CSP_DESC = CSP_DESC;
+	}
+
+	public String getCSP_SHOW() {
+		return Utiles.esNulo(CSP_SHOW);
+	}
+
+	public void setCSP_SHOW(String CSP_SHOW) {
+		this.CSP_SHOW = CSP_SHOW;
+	}
+
+	public String getCSP_ALIAS() {
+		return Utiles.esNulo(CSP_ALIAS);
+	}
+
+	public void setCSP_ALIAS(String CSP_ALIAS) {
+		this.CSP_ALIAS = CSP_ALIAS;
+	}
+
+	public String getCSP_HOST_ALIAS() {
+		return Utiles.esNulo(CSP_HOST_ALIAS);
+	}
+
+	public void setCSP_HOST_ALIAS(String CSP_HOST_ALIAS) {
+		this.CSP_HOST_ALIAS = CSP_HOST_ALIAS;
+	}
+
+	public int getCSP_HIDDEN() {
+		return CSP_HIDDEN;
+	}
+
+	public void setCSP_HIDDEN(int CSP_HIDDEN) {
+		this.CSP_HIDDEN = CSP_HIDDEN;
+	}
+
+	public int getCSP_HIDDEN_HI1() {
+		return CSP_HIDDEN_HI1;
+	}
+
+	public void setCSP_HIDDEN_HI1(int CSP_HIDDEN_HI1) {
+		this.CSP_HIDDEN_HI1 = CSP_HIDDEN_HI1;
+	}
+
+	public int getCSP_STANDARD() {
+		return CSP_STANDARD;
+	}
+
+	public void setCSP_STANDARD(int CSP_STANDARD) {
+		this.CSP_STANDARD = CSP_STANDARD;
+	}
+
+	public String getCSP_ADDRESS() {
+		return Utiles.esNulo(CSP_ADDRESS);
+	}
+
+	public void setCSP_ADDRESS(String CSP_ADDRESS) {
+		this.CSP_ADDRESS = CSP_ADDRESS;
+	}
+
+	public int getCSP_STANDARD_HI1() {
+		return CSP_STANDARD_HI1;
+	}
+
+	public void setCSP_STANDARD_HI1(int CSP_STANDARD_HI1) {
+		this.CSP_STANDARD_HI1 = CSP_STANDARD_HI1;
+	}
+
+	public String getCSP_HOST_ALIAS_HI1() {
+		return Utiles.esNulo(CSP_HOST_ALIAS_HI1);
+	}
+
+	public void setCSP_HOST_ALIAS_HI1(String CSP_HOST_ALIAS_HI1) {
+		this.CSP_HOST_ALIAS_HI1 = CSP_HOST_ALIAS_HI1;
+	}
+
+	public void load(ResultSet r) throws RdhiDAOException {
+		try {
+			CSP_ID = r.getInt("CSP_ID");
+			CSP_DESC = r.getString("CSP_DESC");
+			CSP_SHOW = r.getString("CSP_SHOW");
+			CSP_ALIAS = r.getString("CSP_ALIAS");
+			CSP_HOST_ALIAS = r.getString("CSP_HOST_ALIAS");
+			CSP_HIDDEN = r.getInt("CSP_HIDDEN");
+			CSP_HIDDEN_HI1 = r.getInt("CSP_HIDDEN_HI1");
+			CSP_STANDARD = r.getInt("CSP_STANDARD");
+			CSP_ADDRESS = r.getString("CSP_ADDRESS");
+			CSP_STANDARD_HI1 = r.getInt("CSP_STANDARD_HI1");
+			CSP_HOST_ALIAS_HI1 = r.getString("CSP_HOST_ALIAS_HI1");
+		} catch (Exception e) {
+			logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiDAOException("Error en metodo load de "
+					+ this.getClass().getName());
+		}
+	}
+
+	/**
+	 * Método que devuelve la query necesaria para la inserción de un objeto de
+	 * esta clase.
+	 * @return Consulta sql por la que insertará el objeto en base de datos.
+	 */
+	public String getInsert() {
+		insert = "Insert into "
+				+ TABLA
+				+ " ( CSP_ID, CSP_DESC, CSP_SHOW, CSP_ALIAS, CSP_HOST_ALIAS, CSP_HIDDEN, CSP_HIDDEN_HI1, CSP_STANDARD, CSP_ADDRESS, CSP_STANDARD_HI1, CSP_HOST_ALIAS_HI1 ) Values ( '"
+				+ this.getCSP_ID() + "', '" + escapeString(this.getCSP_DESC())
+				+ "', '" + escapeString(this.getCSP_SHOW()) + "', '"
+				+ escapeString(this.getCSP_ALIAS()) + "', '"
+				+ escapeString(this.getCSP_HOST_ALIAS()) + "', '"
+				+ this.getCSP_HIDDEN() + "', '" + this.getCSP_HIDDEN_HI1()
+				+ "', '" + this.getCSP_STANDARD() + "', '"
+				+ escapeString(this.getCSP_ADDRESS()) + "', '"
+				+ this.getCSP_STANDARD_HI1() + "', '"
+				+ escapeString(this.getCSP_HOST_ALIAS_HI1()) + "' )";
+		return insert;
+	}
+
+	/**
+	 * Método que devuelve la query necesaria para la eliminación de un objeto de
+	 * esta clase.
+	 * @return Consulta sql por la que borrará el objeto en base de datos.
+	 */
+	public String getDelete() {
+		delete = "Delete from " + TABLA + " " + ALIAS + " where " + ALIAS
+				+ ".CSP_ID='" + this.getCSP_ID() + "'";
+		return delete;
+	}
+
+	/**
+	 * Método que devuelve la query necesaria para la selección de un objeto de
+	 * esta clase.
+	 * @return Consulta sql por la que se seleccionará el objeto en base de datos.
+	 */
+	public String getSelect() {
+		select = "Select " + ALIAS + ".* from " + TABLA + " " + ALIAS
+				+ " where " + ALIAS + ".CSP_ID='" + this.getCSP_ID() + "'";
+		return select;
+	}
+
+	/**
+	 * Método que devuelve la query necesaria para la actualización de un objeto de
+	 * esta clase.
+	 * @return Consulta sql por la que actualizará el objeto en base de datos.
+	 */
+	public String getUpdate() {
+
+		update = "Update " + TABLA + " " + ALIAS + " set " +
+
+		ALIAS + ".CSP_ID='" + this.getCSP_ID() + "'," +
+
+		ALIAS + ".CSP_DESC='" + escapeString(this.getCSP_DESC()) + "', " +
+
+		ALIAS + ".CSP_SHOW='" + escapeString(this.getCSP_SHOW()) + "', " +
+
+		ALIAS + ".CSP_ALIAS='" + escapeString(this.getCSP_ALIAS()) + "', " +
+
+		ALIAS + ".CSP_HOST_ALIAS='" + escapeString(this.getCSP_HOST_ALIAS())
+				+ "', " +
+
+				ALIAS + ".CSP_HIDDEN='" + this.getCSP_HIDDEN() + "'," +
+
+				ALIAS + ".CSP_HIDDEN_HI1='" + this.getCSP_HIDDEN_HI1() + "'," +
+
+				ALIAS + ".CSP_STANDARD='" + this.getCSP_STANDARD() + "'," +
+
+				ALIAS + ".CSP_ADDRESS='" + escapeString(this.getCSP_ADDRESS())
+				+ "', " +
+
+				ALIAS + ".CSP_STANDARD_HI1='" + this.getCSP_STANDARD_HI1()
+				+ "'," +
+
+				ALIAS + ".CSP_HOST_ALIAS_HI1='"
+				+ escapeString(this.getCSP_HOST_ALIAS_HI1()) + "' " +
+
+				" where " + ALIAS + ".CSP_ID='" + this.getCSP_ID() + "' ";
+		return update;
+	}
+
+	public String getFiltro(String filtro) {
+		return " where " + ALIAS + ".CSP_ID like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_DESC like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_SHOW like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_ALIAS like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_HOST_ALIAS like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_HIDDEN like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_HIDDEN_HI1 like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_STANDARD like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_ADDRESS like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_STANDARD_HI1 like '%" + filtro + "%' or" + ALIAS
+				+ ".CSP_HOST_ALIAS_HI1 like '%" + filtro + "%' ";
+	}
+
+	public CspsBean toBean() throws RdhiDAOException {
+		try {
+			CspsBean obj = new CspsBean();
+			BeanUtils.copyProperties(obj, this);
+			return obj;
+		} catch (Exception e) {
+			logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiDAOException("Error en metodo toBean de "
+					+ this.getClass().getName());
+		}
+	}
+
+}

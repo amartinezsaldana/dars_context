@@ -1,0 +1,16 @@
+<fa-icon
+  class="state"
+  [icon]="icon"
+  [ngClass]="cssClass"
+  *ngIf="!tooltip; else withTooltip">
+</fa-icon>
+
+<ng-template #withTooltip>
+  <fa-icon
+    class="state"
+    [icon]="icon"
+    [ngClass]="cssClass"
+    nz-tooltip
+    [nzTooltipTitle]="tooltip">
+  </fa-icon>
+</ng-template>

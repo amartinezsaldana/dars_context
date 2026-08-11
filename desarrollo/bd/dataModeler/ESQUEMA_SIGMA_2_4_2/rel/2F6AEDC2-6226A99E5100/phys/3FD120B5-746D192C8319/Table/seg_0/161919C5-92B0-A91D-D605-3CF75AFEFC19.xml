@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="ADMIN_COMMENTS_HISTORY" directorySegmentName="seg_0" id="161919C5-92B0-A91D-D605-3CF75AFEFC19">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:10 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="USER_NAME" id="5AB3BDE2-EF09-E463-0A48-049331DE6B47">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:16 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SENT_REQUEST_PK_ID" id="695443F2-7AE9-EBCD-A987-A22E9327C78C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:16 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COMMENT_TEXT" id="7171182F-3FA1-7D18-B88B-AD533C4DCCDF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:16 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CREATION_DATE" id="8F2D0B38-6EAB-EB93-C075-FAF8B7B1DD6F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:16 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ADM_COMMENT_ID" id="CB53D4AC-010E-21A8-D8B9-5AC0E650E3B3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:16 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="ADM_COMMENT_ID_PK" id="8C101FC5-6389-FA42-6B1A-343091C19414">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:33 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="ADM_COMMENT_ID_PK" id="7C4BB23F-3451-AD4B-B7F5-DFD5D4352450">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:38 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>8C101FC5-6389-FA42-6B1A-343091C19414</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

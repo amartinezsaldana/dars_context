@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="COURTS" directorySegmentName="seg_0" id="68D526A5-C8A7-F1E9-7CD2-844E39A77DF2">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:10 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="TOWN_ID" id="28D08890-AD43-262B-5EBA-8472834FC92B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_NUMBER" id="30B846F9-B9B0-60F6-8459-E50B0720C52F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_CODE" id="69E2AB71-34A4-E098-CC25-B9144C3B35DF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:17 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_SHOW" id="900F7F39-C2A4-ADCD-B502-7DCFF241B403">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_TYPE_ID" id="A3D8BBD0-EDFE-EEBF-1317-B574728F7D59">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PROVINCE_ID" id="AB0CD02E-96B1-BB9C-3B8F-86EE737F1675">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FUNCTIONAL_UNIT_CODE" id="C42D4535-6756-03DE-02E0-E62109873313">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_DESC" id="D7141D3B-32C1-5DDF-A5D3-B133628EAA60">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COURT_ID" id="E6D52764-92FD-96B1-5B57-44B6FC30F57D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:17 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="COURTS_PK" id="D214B590-1D16-9541-5CFB-16164E63CEC6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:33 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="COURTS_PK" id="6E1CB2B5-4948-21BA-2F57-74D0F4F274BC">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:39 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>D214B590-1D16-9541-5CFB-16164E63CEC6</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

@@ -1,0 +1,45 @@
+<div class="sg-buttombar">
+  <ng-container *ngFor="let button of buttons; let i = index">
+    <!-- Botón simple -->
+    <button
+      *ngIf="!button.dropdown"
+      nz-button
+      class="sg-btn-action"
+      (click)="onButtonClick(button)"
+    >
+      <span class="sg-btn-action--content">
+        <i nz-icon [nzType]="button.icon" nzTheme="outline" class="sg-btn-action--icon"></i>
+        <span class="sg-btn-action--text">{{ button.label }}</span>
+      </span>
+    </button>
+
+    <!-- Botón con dropdown -->
+    <button
+      *ngIf="button.dropdown"
+      nz-button
+      nzNoAnimation
+      nz-dropdown
+      [nzDropdownMenu]="dropdownMenu"
+      nzPlacement="bottomRight"
+      class="sg-btn-action"
+    >
+      <span class="sg-btn-action--content">
+        <i nz-icon [nzType]="button.icon" nzTheme="outline" class="sg-btn-action--icon"></i>
+        <span class="sg-btn-action--text">{{ button.label }}</span>
+      </span>
+    </button>
+
+    <!-- Dropdown menu -->
+    <nz-dropdown-menu #dropdownMenu="nzDropdownMenu">
+      <ul nz-menu>
+        <li
+          nz-menu-item
+          *ngFor="let item of button.dropdown"
+          (click)="onDropdownItemClick(item)"
+        >
+          {{ item.label }}
+        </li>
+      </ul>
+    </nz-dropdown-menu>
+  </ng-container>
+</div>

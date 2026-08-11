@@ -1,0 +1,329 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="06CD12E2-B423-85EE-B097-3DE711826F65" name="LC002_OFICIOS">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>40D348B3-4678-4208-E041-7350C553B7F9</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC002_ID" id="46C88772-30E9-C8D5-858E-73580D6011DB">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>2BF6AF5A-334A-D793-C1A2-BC4E4A0C68A2</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>11958BD2-0195-5040-180B-2D4C91245B6B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>seq_lc002_id</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC002_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC002_OFICIO_XML_ID" id="7D79A19C-14BA-D512-8612-D96556040D5A">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>F5657A42-DA26-9785-CBD8-7A292E8CE0D9</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>A1E58E97-59E3-8D98-0215-3C3CEFA00824</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_CREATION_DATE" id="AAA8D637-82A2-A440-1FF3-6F3E023B92C0">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>67DFE3CB-D7D1-E332-2309-F074D3DCF252</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<domain>D6AF3520-EB70-6C71-1856-4723BC7E9C8E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_DOCUMENT_DATE" id="0B40151D-66CD-6B62-75BA-00EAC89D4A4F">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>92458B17-BC2D-D860-A431-AC719C239CD0</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<domain>D6AF3520-EB70-6C71-1856-4723BC7E9C8E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_CSP_ID" id="8E2BC40B-F8B9-9896-3B59-B27FA5A92067">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>FB405AE4-43D6-2F41-17D5-820E99398861</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2A5EF824-3AF2-264D-45D7-69CC06853A51" referredColumn="9CCCA744-1531-C5FF-0EA5-202DCBB5D55D"/>
+</associations>
+</Column>
+<Column name="LC002_LC001_ID" id="7F27C0D4-896C-3EE0-5D20-6F7F36AE377E">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>54F5FCC9-EE4D-10C2-D51B-E31AC98262D8</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>11958BD2-0195-5040-180B-2D4C91245B6B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="330B395A-33E1-3037-2670-6A8BEAE25323" referredColumn="184B063A-2FA0-6FE5-AB47-EA6656A09882"/>
+</associations>
+</Column>
+<Column name="LC002_COURT_ID" id="88F15E3D-3429-7C72-0820-AE823FFFD2FA">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>610FF9FA-FA32-5895-78CB-12E7844626F0</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="77C483E2-DB3F-99B5-8CD7-A6FDB86FDA19" referredColumn="12D9DD73-C3BE-928B-1853-DDBDE6522FC2"/>
+</associations>
+</Column>
+<Column name="LC002_PROC_NUMBER" id="F5676C96-4396-019F-66F9-B0CFB120D206">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>075801C4-F48E-3499-0352-524CC817E4D4</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>A1E58E97-59E3-8D98-0215-3C3CEFA00824</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_PROC_TYPE_PK_ID" id="1388A68D-F6C4-5B51-B871-21ABCBE9E954">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>E9806941-25E5-66B7-3942-53D86E9CA496</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="40D8FF82-2696-3FE8-7836-EEFA0C48661A" referredColumn="19B0C1F8-BA5A-A595-C23B-93779F247A84"/>
+</associations>
+</Column>
+<Column name="LC002_EDITING_USER" id="D6AD945D-0431-455C-218F-77A4064720AC">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>03A82CA3-10DC-87DC-BFFE-30CF685A0758</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>37D3CAEC-BD46-B10E-B9E3-3B75E31E1B0F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_IS_DELETED" id="FBA0F848-0F33-B01E-9EF9-B9568386A1A1">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>C37AD1D6-3571-0BC0-820E-BC805334ED69</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>37D3CAEC-BD46-B10E-B9E3-3B75E31E1B0F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_DATE" id="199E75C2-F047-AD56-2E43-A8BA78B47597">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>2A67C63C-15CC-4E1F-38D9-AFDCFFA17EF0</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>496448E5-9F66-5D5C-F386-6BEA4D5EF45B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_AD_H_NODE_ID" id="73462251-C532-DB66-D0C3-6AE82BFFD105">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>14F0E9E6-DAA4-AC2E-0FD6-FBA3FD68A17A</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_LEA_ID" id="6E854A52-88CA-E891-D46D-55B839E6C1B4">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>CB2C0986-2C03-11AF-B617-AF3A33FB2B49</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="784B001B-1E3A-EDA8-34B9-2B298C9737AD" referredColumn="BC0B0CCA-68A7-1656-FBFD-A4DB82F4E290"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2171CE29-0363-53A2-2AD6-4F08A61F3034" name="PK_LC002">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>E3748D05-107B-C590-9CB2-A623F886150E</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="46C88772-30E9-C8D5-858E-73580D6011DB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="79ABB594-DBDF-D521-E535-72E90BE7EC62" name="PK_LC002">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>D9441B6B-8666-1BA4-3F04-CBDB76B1C04A</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="46C88772-30E9-C8D5-858E-73580D6011DB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D7F8B611-294B-BDCB-0125-1EEF7C41AE71" name="IDX_LC002">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>0E40662F-D6AF-F6DF-F6E1-4232F87ED822</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="88F15E3D-3429-7C72-0820-AE823FFFD2FA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7560B7E3-5DF3-EA9E-841F-D8F183B7E3CC" name="IDX_LC002V2">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>00A25862-C7E5-8963-7AE0-15AED7B3AAD9</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7F27C0D4-896C-3EE0-5D20-6F7F36AE377E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="806BDE9B-F779-3E73-07FF-8F70019F1D50" name="IDX_LC002V3">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>12C85007-F924-DAD2-C71B-6AFEAE86DAF4</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1388A68D-F6C4-5B51-B871-21ABCBE9E954"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EC20E079-361E-B2A4-E18B-6034B049794D" name="IDX_LC002V1">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>41A2F5AB-D3A8-7188-A627-DB766E4C59AC</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8E2BC40B-F8B9-9896-3B59-B27FA5A92067"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9BD50183-3648-E2E6-48C2-AAD6D1DD54F4" name="FK_LC002_COURTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="88F15E3D-3429-7C72-0820-AE823FFFD2FA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CD2060A5-4D36-FB87-47FE-E0D7C99222B2" name="FK_LC002_CSPS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8E2BC40B-F8B9-9896-3B59-B27FA5A92067"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="22A0E562-AF5C-280B-6E79-67890629D521" name="FK_LC002_LC001">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7F27C0D4-896C-3EE0-5D20-6F7F36AE377E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2F7D369A-7E41-CEAC-45A3-ECBE716F1A72" name="FK_LC002_LEA_ID">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6E854A52-88CA-E891-D46D-55B839E6C1B4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A2DE85B5-AA2A-4D97-B64F-A7A6819B1404" name="FK_LC002_PROC_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1388A68D-F6C4-5B51-B871-21ABCBE9E954"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="HISTORICAL_FLOW_STATE_AI" directorySegmentName="seg_0" id="79DED04D-7265-A929-5FF6-8092516492C8">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>HISTORICAL_FLOW_STATE_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:53 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  if (:NEW.HISTORICAL_FLOW_STATE_ID is null or :NEW.HISTORICAL_FLOW_STATE_ID = &apos;0&apos;) then     :new.HISTORICAL_FLOW_STATE_ID := HISTORICAL_FLOW_STATE_SEQ.nextval;  end if;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<table>706666C8-C810-6676-72BB-A8674007F244</table>
+</TriggerOraclev10g>

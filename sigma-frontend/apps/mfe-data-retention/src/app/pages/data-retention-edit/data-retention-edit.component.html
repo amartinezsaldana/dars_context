@@ -1,0 +1,38 @@
+ 
+
+<div *ngIf="loading" class="sg-loader-wrapper">
+  <nz-spin nzSize="large" nzTip="Cargando..." class="sg-loader"></nz-spin>
+</div>
+
+<ng-container *ngIf="dataRetention$ | async as dataRetention">
+  <ui-form-page >
+    <div header *ngIf="showHeader">
+      <h1 *ngIf="title">{{ title }}</h1>
+    </div>
+
+    <div block>
+      <!-- Bloque 1 -->
+      <ui-fb-court-order title="Mandamiento judicial" [isEditable]='isEditable' [data]="dataRetention"></ui-fb-court-order>
+    </div>
+
+    <div block>
+      <!-- Bloque 2 -->
+      <ui-fb-petition title="Petición" [isEditable]='isEditable' [data]="dataRetention"></ui-fb-petition>
+    </div>
+
+    <div block>
+      <!-- Bloque 3 -->
+      <ui-fb-additional-petition-data [isEditable]='isEditable' [data]="dataRetention"></ui-fb-additional-petition-data>
+    </div>
+
+    <div footer *ngIf="showFooter">
+        <nz-space nzSize="small">
+
+            <button *nzSpaceItem nz-button nzType="primary">Editar</button>
+            <button *nzSpaceItem nz-button nzType="primary">Confirmar petición</button>
+            <button *nzSpaceItem  nz-button nzType="default">Rechazar petición</button>
+        </nz-space>
+    </div>
+  </ui-form-page>
+</ng-container>
+

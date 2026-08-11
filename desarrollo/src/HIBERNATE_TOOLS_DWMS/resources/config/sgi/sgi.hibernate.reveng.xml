@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-reverse-engineering PUBLIC "-//Hibernate/Hibernate Reverse Engineering DTD 3.0//EN" "http://hibernate.sourceforge.net/hibernate-reverse-engineering-3.0.dtd" >
+
+<hibernate-reverse-engineering>
+
+	<type-mapping>
+		<sql-type jdbc-type="NUMERIC" hibernate-type="double"
+			scale="8">
+		</sql-type>
+		<sql-type jdbc-type="INTEGER" hibernate-type="int" />
+		<sql-type jdbc-type="NUMERIC" hibernate-type="long" />
+		<sql-type jdbc-type="SMALLINT" hibernate-type="short" />
+		<sql-type jdbc-type="TINYINT" hibernate-type="int" />
+		<sql-type jdbc-type="BIGINT" hibernate-type="long" />
+		<sql-type jdbc-type="BIT" hibernate-type="int" />
+		<sql-type jdbc-type="CHAR" hibernate-type="string" />
+		<sql-type jdbc-type="OTHER"
+			hibernate-type="java.sql.Timestamp" />
+	</type-mapping>
+	
+	
+		<table-filter match-name="MLOG$_SENT_REQUESTS" exclude="true"></table-filter>
+		<table-filter match-name="RUPD$_SENT_REQUESTS" exclude="true"></table-filter>
+		<table-filter match-name="SYS_IOT_OVER_187871" exclude="true"></table-filter>
+		<table-filter match-name="SYS_IOT_OVER_187897" exclude="true"></table-filter>
+		<table-filter match-name="SYS_IOT_OVER_187923" exclude="true"></table-filter>
+
+	<!-- Se excluyen las tablas relacionadas con las colas. -->
+	<table-filter match-name="QT_.*" exclude="true"></table-filter>
+	<table-filter match-name="AQ$QT_.*" exclude="true"></table-filter>
+	<table-filter match-name="AQ$_QT_.*" exclude="true"></table-filter>
+	<table-filter match-name="MDRT_.*" exclude="true"></table-filter>
+	
+
+		<!-- ESQUEMA SGI -->
+	<!-- ************************************************************************ -->
+	
+<!-- 		<table-filter match-name="COUNTRIES" exclude="true"></table-filter>
+		<table-filter match-name="COURT_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="COURTS" exclude="true"></table-filter> -->
+		<table-filter match-name="CSPS" exclude="true"></table-filter>
+		<table-filter match-name="DB_VERSION" exclude="true"></table-filter>
+		<table-filter match-name="FC001_FILE_GENERATION" exclude="true"></table-filter>
+		<table-filter match-name="INC_ATTACHMENT_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="INC_ATTACHMENTS" exclude="true"></table-filter>
+		<table-filter match-name="INC_COMMENT_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="INC_COMMENTS" exclude="true"></table-filter>
+		<table-filter match-name="INC_FIELD_DATA_CD" exclude="true"></table-filter>
+		<table-filter match-name="INC_FIELD_DATA_HI1" exclude="true"></table-filter>
+		<table-filter match-name="INC_STATES" exclude="true"></table-filter>
+		<table-filter match-name="INC_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="INCIDENCES" exclude="true"></table-filter>
+		<table-filter match-name="LC002_OFICIOS" exclude="true"></table-filter>
+		<table-filter match-name="LC003_REQUESTS" exclude="true"></table-filter>
+		<table-filter match-name="LEAS" exclude="true"></table-filter>
+		<table-filter match-name="PROCEDURE_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="PROVINCES" exclude="true"></table-filter>
+		<table-filter match-name="SGI_INFO_PATH" exclude="true"></table-filter>
+		<table-filter match-name="SGI_PATH_TYPES" exclude="true"></table-filter>
+		<table-filter match-name="TOWNS" exclude="true"></table-filter>
+	
+		<!-- FIN ESQUEMA SGI -->
+	<!-- ************************************************************************ -->
+	
+</hibernate-reverse-engineering>

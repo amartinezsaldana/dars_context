@@ -1,0 +1,40 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  	<modelVersion>4.0.0</modelVersion>
+  	
+  <groupId>es.dars.sigma</groupId>
+  <artifactId>SGIDAOLayer</artifactId>
+  <name>SGIDAOLayer</name>
+  <description>SGIDAOLayer</description>
+  
+  <parent>
+  	<version>2.10.0-SNAPSHOT</version>
+  	<groupId>es.dars</groupId>
+  	<artifactId>sigma</artifactId>
+  </parent>
+  
+  <dependencies>
+  	<!-- commons-beanutils-1.8.0.jar -->
+	<dependency>
+		<groupId>commons-beanutils</groupId>
+		<artifactId>commons-beanutils</artifactId>
+		<scope>compile</scope>
+	</dependency>
+	<!-- json-lib-2.2-jdk15.jar ????? -->
+	<dependency>
+		<groupId>net.sf.json-lib</groupId>
+		<artifactId>json-lib</artifactId>
+		<classifier>jdk15</classifier>
+		<scope>compile</scope>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>RdhiTools</artifactId>
+	</dependency>
+	<dependency>
+		<groupId>es.dars.sigma</groupId>
+		<artifactId>SGIBeanLayer</artifactId>
+	</dependency>
+  </dependencies>
+</project>

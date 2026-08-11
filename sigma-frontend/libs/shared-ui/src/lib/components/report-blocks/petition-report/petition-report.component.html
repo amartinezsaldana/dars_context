@@ -1,0 +1,119 @@
+<nz-card [nzBordered]="false" >
+  <legend nz-typography *ngIf="showTitle">{{title}}</legend>
+
+  <div *ngIf="data">
+    <!-- Provincia -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">NIV</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.NIV }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Localidad -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Prioridad de la petición</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.PRIORITY_DESC}}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Juzgado -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Identificador de la petición anterior relacionada</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.DILIG_PREV_ID }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Tipo de procedimiento -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Servicio</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.IN_FIELD_TYPE_SHOW }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Número de procedimiento -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Número de procedimiento</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.PROCEDURE_NUMBER }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Operadora -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Dato aportado</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.REQ_RSP_DATA_TYPE_ID }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Monitorización -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Petición del catálogo</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.CATALOGUE_REQUEST_SHOW }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Fecha del Mandamiento -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Código de país</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.REQUEST_STATUS_ID| date:'dd/MM/yyyy' }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Número de referencia interna -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">NIE</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.WARRANT_DOCUMENT_DATE }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+        <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Fecha inicio</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.START_DATE | customDate:'short' }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Hora inicio</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.START_HOUR }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Fecha fin</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.END_DATE | customDate:'short' }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Hora fin</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.END_HOUR }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+
+
+  </div>
+
+    <!-- Visor de PDF nativo -->
+  <div style="margin-top: 16px;">
+    <h3 nz-typography>Documento asociado</h3>
+    <iframe 
+      [src]="pdfUrl | safeUrl" 
+      width="100%" 
+      height="600px" 
+      style="border: none;">
+    </iframe>
+  </div>
+</nz-card>

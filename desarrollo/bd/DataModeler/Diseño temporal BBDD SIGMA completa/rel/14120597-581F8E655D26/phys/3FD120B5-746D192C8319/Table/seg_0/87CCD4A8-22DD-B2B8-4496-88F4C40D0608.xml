@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="LC012_IN_FIELD_PHONE" directorySegmentName="seg_0" id="87CCD4A8-22DD-B2B8-4496-88F4C40D0608">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:12:53 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<schemaObject>830D2AF1-AC86-BE54-F437-4078D133D00B</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>66A2A3B6-5A2E-B579-48D6-5451B865C9E5</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LC012_LC019_ID" id="1CA640FE-8FC1-1DC2-8A2E-92429FECBA73">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:00 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC012_PHONE_NUMBER" id="91914CA6-D83F-BAFE-5E90-CFE074C6597A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:00 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LC012_COUNTRY_ID" id="CBD63D67-5143-BDB8-9117-560DFBC30AF9">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:00 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_LC012" id="9CB49696-9A6D-4038-D4BE-6367049926FF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:08 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<schemaObject>830D2AF1-AC86-BE54-F437-4078D133D00B</schemaObject>
+<segment>300B9226-9C83-57C7-CF5F-F30ADA0C3A74</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LC012_LC019" id="727602EC-AE05-E62C-646B-0914C6B9BDF4">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:23 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_LC012" id="453A5032-C3D1-B390-E3F2-9C2AC52D2405">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-21 14:13:15 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<segment>300B9226-9C83-57C7-CF5F-F30ADA0C3A74</segment>
+<tableSpace>D8875B37-2149-A7DB-2C93-A4C7E265460C</tableSpace>
+<existingIndex>9CB49696-9A6D-4038-D4BE-6367049926FF</existingIndex>
+<indexSegment>300B9226-9C83-57C7-CF5F-F30ADA0C3A74</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

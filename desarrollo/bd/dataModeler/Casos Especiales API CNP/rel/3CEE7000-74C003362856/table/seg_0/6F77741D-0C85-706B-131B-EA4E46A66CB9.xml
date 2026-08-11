@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6F77741D-0C85-706B-131B-EA4E46A66CB9" name="FC002_FILE_MODES">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-26 11:38:46 UTC</createdTime>
+<ownerDesignName>Casos Especiales API CNP</ownerDesignName>
+<ordsAlias>table_2</ordsAlias>
+<abbreviation>FC002</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="FC002_ID" id="B3444039-A325-AEAF-38E2-436B1AED6825">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-26 15:58:17 UTC</createdTime>
+<ownerDesignName>Casos Especiales API CNP</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_FC002_FC002_ID</notNullConstraintName>
+</Column>
+<Column name="FC002_F_MODES_DESC" id="4605F6B6-D84B-C657-C263-9CEA56714B24">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-27 10:25:03 UTC</createdTime>
+<ownerDesignName>Casos Especiales API CNP</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FC002_INFO_PATH_ID" id="182D4105-DCFE-7C34-4AAB-4D85DD4C0AEE">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-27 10:23:39 UTC</createdTime>
+<ownerDesignName>Casos Especiales API CNP</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FC002_FILE_TYPE" id="10E37BF5-E4B2-2CA0-B1A3-25B3212C75FF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-27 10:49:32 UTC</createdTime>
+<ownerDesignName>Casos Especiales API CNP</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FC002_INFO_PATH_BACKUP" id="517FAD34-F4FB-84BB-7C4D-5829D1D6360D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-27 11:44:29 UTC</createdTime>
+<ownerDesignName>Casos Especiales API CNP</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="482843E1-C48B-2CAB-C47B-E5879D234940" name="PK_FC002">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-27 10:25:03 UTC</createdTime>
+<ownerDesignName>Casos Especiales API CNP</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B3444039-A325-AEAF-38E2-436B1AED6825"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

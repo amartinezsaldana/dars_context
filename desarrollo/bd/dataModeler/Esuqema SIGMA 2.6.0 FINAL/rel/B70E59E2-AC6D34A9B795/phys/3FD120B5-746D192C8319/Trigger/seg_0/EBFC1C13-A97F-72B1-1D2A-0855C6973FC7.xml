@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="INFO_PATH_TRG_AI" directorySegmentName="seg_0" id="EBFC1C13-A97F-72B1-1D2A-0855C6973FC7">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>INFO_PATH_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.INFO_PATH_ID  is null or :NEW.INFO_PATH_ID  = &apos;0&apos;) then &lt;br/&gt;    :new.INFO_PATH_ID  := INFO_PATH_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>533BC01F-2E21-2954-FE27-F2B865915B9D</owner>
+<table>453A790D-DD28-E36F-64D8-EFF4CA1B6DEE</table>
+</TriggerOraclev10g>

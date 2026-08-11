@@ -1,0 +1,27 @@
+# Fichero .gitignore
+#Ignoramos la carpeta metada
+#src/.metadata
+
+# Extensiones y directorios ignorados que no se subirán al repositorio.
+# Binarios
+*.jar
+*.war
+*.ear
+*.class
+
+# Ficheros que se crean cuando hay fusiones de Git.
+*.orig
+
+#Ignoramos todos los archivos de compilación
+/*/build/**
+###Ignoramos la carpeta bin
+/*/bin/**
+#
+# Carpetas a ignorar.
+#
+.recommenders
+.metadata
+/.metadata/.plugins/
+/.metadata/.logs/
+
+/**/target/

@@ -1,0 +1,47 @@
+<div class="sg-user-menu">
+  <a nz-dropdown [nzDropdownMenu]="menu" nzTrigger="click">
+    <!-- <nz-badge [nzCount]="99" (click)="resetPassword()"> -->
+      <i nz-icon nzType="user" nzTheme="outline"  class="sg-user-menu__notification"></i>
+    <!-- </nz-badge> -->
+  </a>
+
+  <nz-dropdown nz-dropdown [nzDropdownMenu]="rolesMenu" nzTrigger="click">
+    <div class="sg-user-menu__profile">
+      <div class="sg-user-menu__profile-name" title="{{ username }} / {{ selectedRole }} / {{ selectedGroup }}">
+        <span class="sg-user-menu__profile-name__username">{{ username }}</span>
+        <span class="sg-user-menu__profile-name__role">
+          {{ selectedRole }} / {{ selectedGroup }}
+        </span>
+      </div>
+      <i nz-icon nzType="down" nzTheme="outline" class="sg-user-menu__profile-icon"></i>
+    </div>
+  </nz-dropdown>
+
+  <a nzTrigger="click">
+      <nz-badge [nzCount]="99" (click)="openNotificationsPanel()">
+        <i nz-icon nzType="bell" nzTheme="outline"  class="sg-user-menu__notification"></i>
+      </nz-badge>
+    </a>
+  </div>
+
+<nz-dropdown-menu #menu>
+  <ul nz-menu nzSelectable>
+    <li nz-menu-item (click)="resetPassword()">Cambiar contraseña</li>
+    <li nz-menu-item (click)="openUserModifyModal()">Modificar datos</li>
+  </ul>
+</nz-dropdown-menu>
+
+
+<nz-dropdown-menu #rolesMenu>
+  <ul nz-menu nzSelectable>
+    <li 
+      *ngFor="let role of roles"
+      nz-menu-item
+      [nzSelected]="role.name === selectedRole"
+      (click)="selectRole(role)"
+      class="sg-user-menu__profile-dropdown"
+    >
+      <strong>{{ role.name }}</strong> / {{ role.group }}
+    </li>
+  </ul>
+</nz-dropdown-menu>

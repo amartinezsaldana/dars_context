@@ -1,0 +1,434 @@
+package customDaos;
+
+import hibernateDaos.WarrantsDAO;
+
+import java.sql.ResultSet;
+import java.util.Vector;
+
+import org.apache.commons.beanutils.BeanUtils;
+
+import utilities.ADUtiles;
+import utilities.FiltroRDHI;
+import utilities.constants.AuditConstants;
+import adBeans.ADUsersBean;
+import customBeans.CustomWarrantsForWarrantModuleBean;
+import exceptions.RdhiDAOException;
+
+public class CustomWarrantsForWarrantModuleDAO extends WarrantsDAO {
+	
+	private int WARRANT_PK_ID;
+	private String PROCEDURE_NUMBER;
+	private String NUM_REF_INTERNA;
+	private String WARRANT_ID_XML;
+	private String WARRANT_CREATION_DATE;
+	private String WARRANT_DOCUMENT_DATE;
+	private String CSP_ALIAS;
+	private String CSP_SHOW;
+	private String WARRANT_FILENAME;
+	private int WARRANT_REQUEST_TYPE_ID;
+	private String WARRANT_REQUEST_TYPE_NAME;
+	private int WARRANT_STATE_ID;
+	private String WARRANT_STATE_NAME;
+	private String ORIGINAL_WARRANT_DATE;
+	private int WARRANT_ATTACHMENT_ID;
+	private String COD_GRUPO;
+	private String PROCEDURE_TYPE_DESC;
+	private String COURT_DESC;
+
+	public int getWARRANT_PK_ID(){
+		return WARRANT_PK_ID;
+	}
+	
+	public void setWARRANT_PK_ID(int wARRANT_PK_ID){
+		WARRANT_PK_ID = wARRANT_PK_ID;
+	}
+	
+	public String getCOD_GRUPO() {
+		return COD_GRUPO;
+	}
+
+	public void setCOD_GRUPO(String cOD_GRUPO) {
+		COD_GRUPO = cOD_GRUPO;
+	}
+
+	public String getPROCEDURE_NUMBER(){
+		return PROCEDURE_NUMBER;
+	}
+	
+	public void setPROCEDURE_NUMBER(String pROCEDURE_NUMBER){
+		PROCEDURE_NUMBER = pROCEDURE_NUMBER;
+	}
+	
+	public String getNUM_REF_INTERNA(){
+		return NUM_REF_INTERNA;
+	}
+	
+	public void setNUM_REF_INTERNA(String nUM_REF_INTERNA){
+		NUM_REF_INTERNA = nUM_REF_INTERNA;
+	}
+	
+	public String getWARRANT_ID_XML(){
+		return WARRANT_ID_XML;
+	}
+	
+	public void setWARRANT_ID_XML(String wARRANT_ID_XML){
+		WARRANT_ID_XML = wARRANT_ID_XML;
+	}
+	
+	public String getWARRANT_CREATION_DATE(){
+		return WARRANT_CREATION_DATE;
+	}
+	
+	public void setWARRANT_CREATION_DATE(String wARRANT_CREATION_DATE){
+		WARRANT_CREATION_DATE = wARRANT_CREATION_DATE;
+	}
+	
+	public String getCSP_ALIAS(){
+		return CSP_ALIAS;
+	}
+	
+	public void setCSP_ALIAS(String cSP_ALIAS){
+		CSP_ALIAS = cSP_ALIAS;
+	}
+	
+	public String getCSP_SHOW(){
+		return CSP_SHOW;
+	}
+	
+	public void setCSP_SHOW(String cSP_SHOW){
+		CSP_SHOW = cSP_SHOW;
+	}
+	
+	public String getWARRANT_FILENAME(){
+		return WARRANT_FILENAME;
+	}
+	
+	public void setWARRANT_FILENAME(String wARRANT_FILENAME){
+		WARRANT_FILENAME = wARRANT_FILENAME;
+	}	
+	
+	public int getWARRANT_REQUEST_TYPE_ID(){
+		return WARRANT_REQUEST_TYPE_ID;
+	}	
+	
+	public void setWARRANT_REQUEST_TYPE_ID(int wARRANT_REQUEST_TYPE_ID){
+		WARRANT_REQUEST_TYPE_ID = wARRANT_REQUEST_TYPE_ID;
+	}
+	
+	public String getWARRANT_REQUEST_TYPE_NAME(){
+		return WARRANT_REQUEST_TYPE_NAME;
+	}	
+	
+	public void setWARRANT_REQUEST_TYPE_NAME(String wARRANT_REQUEST_TYPE_NAME){
+		WARRANT_REQUEST_TYPE_NAME = wARRANT_REQUEST_TYPE_NAME;
+	}
+	
+	public int getWARRANT_STATE_ID(){
+		return WARRANT_STATE_ID;
+	}
+	
+	public void setWARRANT_STATE_NAME(int wARRANT_STATE_ID){
+		WARRANT_STATE_ID = wARRANT_STATE_ID;
+	}
+	
+	public String getWARRANT_STATE_NAME(){
+		return WARRANT_STATE_NAME;
+	}
+	
+	public void setWARRANT_STATE_NAME(String wARRANT_STATE_NAME){
+		WARRANT_STATE_NAME = wARRANT_STATE_NAME;
+	}
+	
+	public String getORIGINAL_WARRANT_DATE(){
+		return ORIGINAL_WARRANT_DATE;
+	}
+	
+	public void setORIGINAL_WARRANT_DATE(String oRIGINAL_WARRANT_DATE){
+		ORIGINAL_WARRANT_DATE = oRIGINAL_WARRANT_DATE;
+	}
+	
+	public int getWARRANT_ATTACHMENT_ID(){
+		return WARRANT_ATTACHMENT_ID;
+	}
+	
+	public void setWARRANT_ATTACHMENT_ID(int wARRANT_ATTACHMENT_ID){
+		WARRANT_ATTACHMENT_ID = wARRANT_ATTACHMENT_ID;
+	}
+	
+	public String getWARRANT_DOCUMENT_DATE() {
+		return WARRANT_DOCUMENT_DATE;
+	}
+
+	public void setWARRANT_DOCUMENT_DATE(String wARRANT_DOCUMENT_DATE) {
+		WARRANT_DOCUMENT_DATE = wARRANT_DOCUMENT_DATE;
+	}
+	
+	public String getPROCEDURE_TYPE_DESC() {
+		return PROCEDURE_TYPE_DESC;
+	}
+
+	public void setPROCEDURE_TYPE_DESC(String pROCEDURE_TYPE_DESC) {
+		PROCEDURE_TYPE_DESC = pROCEDURE_TYPE_DESC;
+	}
+	
+	public String getCOURT_DESC() {
+		return COURT_DESC;
+	}
+
+	public void setCOURT_DESC(String cOURT_DESC) {
+		COURT_DESC = cOURT_DESC;
+	}
+	
+	public CustomWarrantsForWarrantModuleBean toBean() throws RdhiDAOException {
+		try {
+			CustomWarrantsForWarrantModuleBean obj = new CustomWarrantsForWarrantModuleBean();
+			BeanUtils.copyProperties(obj, this);
+			return obj;
+		} catch (Exception e) {
+			logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiDAOException("Error al obtener datos de WarrantsBean");
+		}
+	}
+	
+	public void load(ResultSet r) throws RdhiDAOException {
+		try {
+			
+			WARRANT_PK_ID = r.getInt("WARRANT_PK_ID");
+			PROCEDURE_NUMBER = r.getString("PROCEDURE_NUMBER");
+			NUM_REF_INTERNA = r.getString("NUM_REF_INTERNA");
+			WARRANT_ID_XML = r.getString("WARRANT_ID_XML");
+			WARRANT_CREATION_DATE = r.getString("WARRANT_CREATION_DATE");
+			WARRANT_DOCUMENT_DATE = r.getString("WARRANT_DOCUMENT_DATE");
+			CSP_ALIAS = r.getString("CSP_ALIAS");
+			CSP_SHOW = r.getString("CSP_SHOW");
+			WARRANT_FILENAME = r.getString("WARRANT_FILENAME");
+			WARRANT_REQUEST_TYPE_ID = r.getInt("WARRANT_REQUEST_TYPE_ID");
+			WARRANT_REQUEST_TYPE_NAME = r.getString("WARRANT_REQUEST_TYPE_NAME");
+			WARRANT_STATE_ID = r.getInt("WARRANT_STATE_ID");
+			WARRANT_STATE_NAME = r.getString("WARRANT_STATE_NAME");
+			ORIGINAL_WARRANT_DATE = r.getString("ORIGINAL_WARRANT_DATE");
+			WARRANT_ATTACHMENT_ID = r.getInt("WARRANT_ATTACHMENT_ID");
+			COD_GRUPO = ADUtiles.getCodGrupo(r.getString("SENT_REQUESTS.COD_GRUPO||HI1_REQUESTS.COD_GRUPO"));
+			PROCEDURE_TYPE_DESC =  r.getString("PROCEDURE_TYPE_DESC");
+			COURT_DESC =  r.getString("COURT_DESC");
+		} catch (Exception e){
+			logError.errorLog(this.getClass(), e.getMessage(), e);
+			throw new RdhiDAOException(e.getMessage());
+		}
+	}
+	
+	public String getSelectWarrants(int inicio, int numRegistros, String sort, String dir, Vector<FiltroRDHI> filtros, ADUsersBean user, String groupList) {
+		
+		select = "select " +
+				" WARRANTS.WARRANT_PK_ID, WARRANTS.WARRANT_ID, WARRANTS.WARRANT_ID_XML, WARRANTS.WARRANT_CREATION_DATE, WARRANTS.WARRANT_DOCUMENT_DATE,  WARRANTS.PROCEDURE_TYPE_ID, " +
+				" WARRANTS.PROCEDURE_NUMBER, WARRANTS.NUM_CONTAINED_REQUESTS, WARRANTS.NUM_REF_INTERNA, WARRANTS.DILIG_PREV_ID, WARRANTS.COURT_ID, " +
+				" WARRANTS.EDITING_USER_NAME, WARRANTS.CSP_ID, WARRANTS.WARRANT_ATTACHMENT_ID, WARRANTS.ORIGINAL_WARRANT_DATE, CSPS.CSP_ALIAS, CSPS.CSP_SHOW, " +
+				" WARRANT_ATTACHMENTS.WARRANT_FILENAME, WARRANTS.WARRANT_STATE_ID, WARRANT_STATES.WARRANT_STATE_NAME, WARRANTS.WARRANT_REQUEST_TYPE_ID, WARRANT_REQUEST_TYPES.WARRANT_REQUEST_TYPE_NAME, SENT_REQUESTS.COD_GRUPO ||  HI1_REQUESTS.COD_GRUPO" +
+				" , PROCEDURE_TYPES.PROCEDURE_TYPE_DESC, COURTS.COURT_DESC "+
+				" FROM " + TABLA +
+				" LEFT JOIN PROCEDURE_TYPES ON PROCEDURE_TYPES.PROCEDURE_TYPE_ID = WARRANTS.PROCEDURE_TYPE_ID "+
+				" LEFT JOIN COURTS ON COURTS.COURT_ID =  WARRANTS.COURT_ID "+
+				" LEFT JOIN CSPS on WARRANTS.CSP_ID = CSPS.CSP_ID " +
+				" LEFT JOIN WARRANT_ATTACHMENTS on WARRANTS.WARRANT_ATTACHMENT_ID = WARRANT_ATTACHMENTS.WARRANT_ATTACHMENT_ID " +
+				" LEFT JOIN DATA_HEADERS on WARRANTS.WARRANT_PK_ID = DATA_HEADERS.WARRANT_ID " +
+				" LEFT JOIN DILIGENCIAS_PREVIAS on DILIGENCIAS_PREVIAS.DILIG_PREV_ID = WARRANTS.DILIG_PREV_ID" +
+				" LEFT JOIN WARRANT_STATES on WARRANTS.WARRANT_STATE_ID = WARRANT_STATES.WARRANT_STATE_ID" +
+				" LEFT JOIN WARRANT_REQUEST_TYPES on WARRANTS.WARRANT_REQUEST_TYPE_ID = WARRANT_REQUEST_TYPES.WARRANT_REQUEST_TYPE_ID" +
+				" LEFT JOIN SENT_REQUESTS on DATA_HEADERS.DATA_HEADER_ID = SENT_REQUESTS.DATA_HEADER_ID " +
+				" LEFT JOIN HI1_REQUESTS on WARRANTS.WARRANT_PK_ID = HI1_REQUESTS.WARRANT_ID " +
+				" LEFT JOIN USER_REQ_PERMISSIONS ON USER_REQ_PERMISSIONS.USER_NAME = '" + user.getUSER_NAME() + "' " +
+				" AND (SENT_REQUESTS.sent_request_pk_id = USER_REQ_PERMISSIONS.hi_request_id or HI1_REQUESTS.hi1_request_pk_id = USER_REQ_PERMISSIONS.hi_request_id) " +
+				" AND (USER_REQ_PERMISSIONS.module_req_id = "+AuditConstants.HIA_MODULE + " or USER_REQ_PERMISSIONS.module_req_id = "+AuditConstants.HI1_MODULE + ") " +			
+				//" WHERE (( " + CustomUserGroupDAO.userGroupsQueryBuilder(groupList,"SENT_REQUESTS") + " ) ";
+
+		
+		//select+= " AND (USER_REQ_PERMISSIONS.USER_NAME IS NULL OR USER_REQ_PERMISSIONS.USER_NAME = '"+user.getUSER_NAME()+"') "
+		//        +" AND (USER_REQ_PERMISSIONS.VISIBILITY IS NULL OR USER_REQ_PERMISSIONS.VISIBILITY ="+Constants.VISIBILITY_YES+") "
+		//        +" OR (USER_REQ_PERMISSIONS.USER_NAME ='"+user.getUSER_NAME()+"' AND USER_REQ_PERMISSIONS.VISIBILITY ="+Constants.VISIBILITY_YES+") ) AND SENT_REQUESTS.IS_DELETED = 0 ";
+		
+		" WHERE ( " +
+		" ( " +  CustomUserGroupDAO.userGroupsQueryBuilder(groupList,"SENT_REQUESTS") +
+		" AND (USER_REQ_PERMISSIONS.USER_NAME IS NULL OR USER_REQ_PERMISSIONS.USER_NAME = '" + user.getUSER_NAME() + "') " +
+		" AND (USER_REQ_PERMISSIONS.VISIBILITY IS NULL OR USER_REQ_PERMISSIONS.VISIBILITY =1) " +
+		" OR (USER_REQ_PERMISSIONS.USER_NAME ='" + user.getUSER_NAME() + "' AND USER_REQ_PERMISSIONS.VISIBILITY =1) " +
+		" ) " +
+		//"or ( hi1_requests.cod_grupo in (" + groupList + ") " +
+		" or ( " + CustomUserGroupDAO.userGroupsQueryBuilder(groupList,"hi1_requests") +
+		" AND (USER_REQ_PERMISSIONS.USER_NAME IS NULL OR USER_REQ_PERMISSIONS.USER_NAME = '" + user.getUSER_NAME() + "') " +
+		" AND (USER_REQ_PERMISSIONS.VISIBILITY IS NULL OR USER_REQ_PERMISSIONS.VISIBILITY =1) " +
+		" OR (USER_REQ_PERMISSIONS.USER_NAME ='" + user.getUSER_NAME() + "' AND USER_REQ_PERMISSIONS.VISIBILITY =1) " +
+		" ) ) ";
+		
+		
+		
+		if(filtros!=null && !filtros.isEmpty())
+		{
+			select+= getFiltro(filtros);
+		}
+		
+		select += "  GROUP BY " +
+				"WARRANTS.WARRANT_PK_ID, WARRANTS.WARRANT_ID, WARRANTS.WARRANT_ID_XML, WARRANTS.WARRANT_CREATION_DATE,WARRANTS.WARRANT_DOCUMENT_DATE,  WARRANTS.PROCEDURE_TYPE_ID, " +
+				"WARRANTS.PROCEDURE_NUMBER, WARRANTS.NUM_CONTAINED_REQUESTS, WARRANTS.NUM_REF_INTERNA, WARRANTS.DILIG_PREV_ID, WARRANTS.COURT_ID,  " +
+				"WARRANTS.EDITING_USER_NAME, WARRANTS.CSP_ID, WARRANTS.WARRANT_ATTACHMENT_ID, WARRANTS.ORIGINAL_WARRANT_DATE, CSPS.CSP_ALIAS, CSPS.CSP_SHOW,  " +
+				"WARRANT_ATTACHMENTS.WARRANT_FILENAME, WARRANTS.WARRANT_STATE_ID, WARRANT_STATES.WARRANT_STATE_NAME, WARRANTS.WARRANT_REQUEST_TYPE_ID, WARRANT_REQUEST_TYPES.WARRANT_REQUEST_TYPE_NAME, SENT_REQUESTS.COD_GRUPO, HI1_REQUESTS.COD_GRUPO "+
+				",PROCEDURE_TYPES.PROCEDURE_TYPE_DESC, COURTS.COURT_DESC ";
+		
+		if(inicio >= 0 && numRegistros >0 && !sort.isEmpty() && !dir.isEmpty())
+		{
+			select = select.replaceFirst("select", "select * FROM (select row_number() over (ORDER BY "+sort+" "+dir+") as seqnum,");
+			select+= ")";
+		}
+		
+		select += "where seqnum > "+inicio+" AND seqnum <= "+numRegistros;
+	
+
+		log.infoLog("getSelectWarrants(): "+select);
+		
+		return select;
+	}
+	
+	public String getSelectCountWarrants(Vector<FiltroRDHI> filtros,  ADUsersBean user, String groupList) {
+		
+		select = "select " +
+				" WARRANTS.WARRANT_PK_ID, WARRANTS.WARRANT_ID, WARRANTS.WARRANT_ID_XML, WARRANTS.WARRANT_CREATION_DATE, WARRANTS.WARRANT_DOCUMENT_DATE,  WARRANTS.PROCEDURE_TYPE_ID, " +
+				" WARRANTS.PROCEDURE_NUMBER, WARRANTS.NUM_CONTAINED_REQUESTS, WARRANTS.NUM_REF_INTERNA, WARRANTS.DILIG_PREV_ID, WARRANTS.COURT_ID, " +
+				" WARRANTS.EDITING_USER_NAME, WARRANTS.CSP_ID, WARRANTS.WARRANT_ATTACHMENT_ID, WARRANTS.ORIGINAL_WARRANT_DATE, CSPS.CSP_ALIAS, CSPS.CSP_SHOW, " +
+				" WARRANT_ATTACHMENTS.WARRANT_FILENAME, WARRANT_STATES.WARRANT_STATE_NAME, WARRANT_REQUEST_TYPES.WARRANT_REQUEST_TYPE_NAME " +
+				" , PROCEDURE_TYPES.PROCEDURE_TYPE_DESC, COURTS.COURT_DESC "+
+				" FROM " + TABLA +
+				" LEFT JOIN PROCEDURE_TYPES ON PROCEDURE_TYPES.PROCEDURE_TYPE_ID = WARRANTS.PROCEDURE_TYPE_ID "+
+				" LEFT JOIN COURTS ON COURTS.COURT_ID =  WARRANTS.COURT_ID "+
+				" LEFT JOIN CSPS on WARRANTS.CSP_ID = CSPS.CSP_ID " +
+				" LEFT JOIN WARRANT_ATTACHMENTS on WARRANTS.WARRANT_ATTACHMENT_ID = WARRANT_ATTACHMENTS.WARRANT_ATTACHMENT_ID " +
+				" LEFT JOIN DATA_HEADERS on WARRANTS.WARRANT_PK_ID = DATA_HEADERS.WARRANT_ID " +
+				" LEFT JOIN DILIGENCIAS_PREVIAS on DILIGENCIAS_PREVIAS.DILIG_PREV_ID = WARRANTS.DILIG_PREV_ID" +
+				" LEFT JOIN WARRANT_STATES on WARRANTS.WARRANT_STATE_ID = WARRANT_STATES.WARRANT_STATE_ID" +
+				" LEFT JOIN WARRANT_REQUEST_TYPES on WARRANTS.WARRANT_REQUEST_TYPE_ID = WARRANT_REQUEST_TYPES.WARRANT_REQUEST_TYPE_ID" +
+				" LEFT JOIN SENT_REQUESTS on DATA_HEADERS.DATA_HEADER_ID = SENT_REQUESTS.DATA_HEADER_ID " +
+				" LEFT JOIN HI1_REQUESTS on WARRANTS.WARRANT_PK_ID = HI1_REQUESTS.WARRANT_ID " +
+				" LEFT JOIN USER_REQ_PERMISSIONS ON USER_REQ_PERMISSIONS.USER_NAME = '" + user.getUSER_NAME() + "' " +
+				" AND (SENT_REQUESTS.sent_request_pk_id = USER_REQ_PERMISSIONS.hi_request_id or HI1_REQUESTS.hi1_request_pk_id = USER_REQ_PERMISSIONS.hi_request_id) " +
+				" AND (USER_REQ_PERMISSIONS.module_req_id = "+AuditConstants.HIA_MODULE + " or USER_REQ_PERMISSIONS.module_req_id = "+AuditConstants.HI1_MODULE + ") " +
+				//" WHERE (( " + CustomUserGroupDAO.userGroupsQueryBuilder(groupList,"SENT_REQUESTS") + " ) ";
+		
+		//select+= " AND (USER_REQ_PERMISSIONS.USER_NAME IS NULL OR USER_REQ_PERMISSIONS.USER_NAME = '"+user.getUSER_NAME()+"') "
+		//        +" AND (USER_REQ_PERMISSIONS.VISIBILITY IS NULL OR USER_REQ_PERMISSIONS.VISIBILITY ="+Constants.VISIBILITY_YES+") "
+		//        +" OR (USER_REQ_PERMISSIONS.USER_NAME ='"+user.getUSER_NAME()+"' AND USER_REQ_PERMISSIONS.VISIBILITY ="+Constants.VISIBILITY_YES+") ) AND SENT_REQUESTS.IS_DELETED = 0 ";
+		
+		" WHERE ( " +
+		" ( " +  CustomUserGroupDAO.userGroupsQueryBuilder(groupList,"SENT_REQUESTS") +
+		" AND (USER_REQ_PERMISSIONS.USER_NAME IS NULL OR USER_REQ_PERMISSIONS.USER_NAME = '" + user.getUSER_NAME() + "') " +
+		" AND (USER_REQ_PERMISSIONS.VISIBILITY IS NULL OR USER_REQ_PERMISSIONS.VISIBILITY =1) " +
+		" OR (USER_REQ_PERMISSIONS.USER_NAME ='" + user.getUSER_NAME() + "' AND USER_REQ_PERMISSIONS.VISIBILITY =1) " +
+		" ) " +
+		//"or ( hi1_requests.cod_grupo in (" + groupList + ") " +
+		" or ( " + CustomUserGroupDAO.userGroupsQueryBuilder(groupList,"hi1_requests") +
+		" AND (USER_REQ_PERMISSIONS.USER_NAME IS NULL OR USER_REQ_PERMISSIONS.USER_NAME = '" + user.getUSER_NAME() + "') " +
+		" AND (USER_REQ_PERMISSIONS.VISIBILITY IS NULL OR USER_REQ_PERMISSIONS.VISIBILITY =1) " +
+		" OR (USER_REQ_PERMISSIONS.USER_NAME ='" + user.getUSER_NAME() + "' AND USER_REQ_PERMISSIONS.VISIBILITY =1) " +
+		" )  ) ";
+		
+		if(filtros!=null && !filtros.isEmpty())
+		{
+			select+= getFiltro(filtros);
+		}
+		
+		select += "  GROUP BY " +
+				"WARRANTS.WARRANT_PK_ID, WARRANTS.WARRANT_ID, WARRANTS.WARRANT_ID_XML, WARRANTS.WARRANT_CREATION_DATE,WARRANTS.WARRANT_DOCUMENT_DATE,  WARRANTS.PROCEDURE_TYPE_ID, " +
+				"WARRANTS.PROCEDURE_NUMBER, WARRANTS.NUM_CONTAINED_REQUESTS, WARRANTS.NUM_REF_INTERNA, WARRANTS.DILIG_PREV_ID, WARRANTS.COURT_ID,  " +
+				"WARRANTS.EDITING_USER_NAME, WARRANTS.CSP_ID, WARRANTS.WARRANT_ATTACHMENT_ID, WARRANTS.ORIGINAL_WARRANT_DATE, CSPS.CSP_ALIAS, CSPS.CSP_SHOW,  " +
+				"WARRANT_ATTACHMENTS.WARRANT_FILENAME, WARRANT_STATES.WARRANT_STATE_NAME, WARRANT_REQUEST_TYPES.WARRANT_REQUEST_TYPE_NAME "+
+				",PROCEDURE_TYPES.PROCEDURE_TYPE_DESC, COURTS.COURT_DESC ";
+		
+		select = "SELECT COUNT(*) FROM (" + select + ")";
+		
+		log.infoLog("getSelectCountWarrants(): "+select);
+		
+		return select;
+		
+	}
+	
+//	public String getSelectWarrantsNoPerm(Vector<FiltroRDHI> filtros, ADUsersBean user, String groupList) {
+//		select = "select * from "+TABLA+" "+ALIAS+ " where "+ALIAS+".NUM_CONTAINED_REQUESTS = (" +
+//				" select count(*) from "+UserReqPermissionsDAO.TABLA+" "+UserReqPermissionsDAO.ALIAS +
+//				" inner join "+SentRequestsDAO.TABLA+" "+SentRequestsDAO.ALIAS+ " on "+SentRequestsDAO.ALIAS+".SENT_REQUEST_PK_ID = "+UserReqPermissionsDAO.ALIAS+".HI_REQUEST_ID" +
+//				" inner join "+DataHeadersDAO.TABLA+" "+DataHeadersDAO.ALIAS+" on "+DataHeadersDAO.ALIAS+".DATA_HEADER_ID = "+SentRequestsDAO.ALIAS+".DATA_HEADER_ID" +
+//				" where "+UserReqPermissionsDAO.ALIAS+".VISIBILITY = "+Constants.VISIBILITY_NO +
+//				" and "+UserReqPermissionsDAO.ALIAS+".USER_NAME = '"+user.getUSER_NAME()+"'" +
+//				" and "+ALIAS+".WARRANT_PK_ID = "+DataHeadersDAO.ALIAS+".WARRANT_ID)";
+//		
+//		log.infoLog("getSelectWarrantsNoPerm(): "+select);
+//		
+//		return select;
+//	}
+		
+//	public String getSelectWarrantsOLD(int inicio, int numRegistros, String sort, String dir, Vector<FiltroRDHI> filtros, ADUsersBean user, String groupList) {
+//		
+//		select = "select WARRANT_PK_ID, PROCEDURE_NUMBER, ORIGINAL_WARRANT_DATE, NUM_REF_INTERNA, WARRANT_ID_XML, WARRANT_ATTACHMENT_ID, WARRANT_CREATION_DATE, WARRANT_DOCUMENT_DATE, CSP_ALIAS, CSP_SHOW, WARRANT_FILENAME, " +
+//				"count_HIA, count_HI1, HIA_Rech,  HI1_Rech, HIA_Pend, HI1_Pend, TIPO_PETICION,  WARRANT_STATE " +
+//				"FROM ("+
+//				"select WARRANT_PK_ID, PROCEDURE_NUMBER, ORIGINAL_WARRANT_DATE, NUM_REF_INTERNA, WARRANT_ID_XML, WARRANT_ATTACHMENT_ID, WARRANT_CREATION_DATE,WARRANT_DOCUMENT_DATE, CSP_ALIAS, CSP_SHOW, WARRANT_FILENAME, " +
+//				"count_HIA, count_HI1, HIA_Rech,  HI1_Rech, HIA_Pend, HI1_Pend, " +
+//				"CASE " +
+//				"when count_HIA>0 and count_HI1>0 then 'CD+ILC'  " +
+//				"when count_HIA>0 then 'CD' " +
+//				"else 'ILC' END as TIPO_PETICION, " +
+//				"CASE " +
+//				"when HIA_Rech>0 or HI1_Rech>0 then 'Pte. por Rechazo' " +
+//				"when HIA_Pend>0 or HI1_Pend>0 then 'Pendiente' " +
+//				"else 'Tramitado' " +
+//				"END as WARRANT_STATE " +
+//				"FROM (select WARRANTS.WARRANT_PK_ID, WARRANTS.WARRANT_ID, WARRANTS.WARRANT_ID_XML, WARRANTS.WARRANT_CREATION_DATE,WARRANTS.WARRANT_DOCUMENT_DATE,  " +
+//				"WARRANTS.PROCEDURE_TYPE_ID, WARRANTS.PROCEDURE_NUMBER, WARRANTS.NUM_CONTAINED_REQUESTS, WARRANTS.NUM_REF_INTERNA, WARRANTS.DILIG_PREV_ID, " +
+//				"WARRANTS.COURT_ID, WARRANTS.EDITING_USER_NAME, WARRANTS.CSP_ID, WARRANTS.WARRANT_ATTACHMENT_ID, WARRANTS.ORIGINAL_WARRANT_DATE, " +
+//				"CSPS.CSP_ALIAS, CSPS.CSP_SHOW, WARRANT_ATTACHMENTS.WARRANT_FILENAME, " +
+//				"COUNT(DISTINCT SENT_REQUESTS.SENT_REQUEST_PK_ID) AS count_HIA, COUNT(DISTINCT HI1_REQUESTS.HI1_REQUEST_ID) AS count_HI1, " +
+//				"COUNT(case when  SENT_REQUESTS.RDHI_STATE="+Constants.REJECTED+" then SENT_REQUESTS.SENT_REQUEST_PK_ID end ) AS HIA_Rech,  " +
+//				"COUNT(case when  HI1_REQUESTS.HI_STATE_ID = "+Constants.REJECTED+" then HI1_REQUESTS.HI1_REQUEST_ID end ) AS HI1_Rech,  " +
+//				"COUNT(case when  SENT_REQUESTS.RDHI_STATE<"+Constants.CONFIRMED+" then SENT_REQUESTS.SENT_REQUEST_PK_ID end ) AS HIA_Pend, " +
+//				"COUNT(case when  HI1_REQUESTS.HI_STATE_ID <"+Constants.CONFIRMED+" then HI1_REQUESTS.HI1_REQUEST_ID end ) AS HI1_Pend " +
+//				"FROM " + TABLA + " LEFT JOIN DATA_HEADERS on WARRANTS.WARRANT_PK_ID = DATA_HEADERS.WARRANT_ID  " +
+//				"LEFT JOIN SENT_REQUESTS on DATA_HEADERS.DATA_HEADER_ID = SENT_REQUESTS.DATA_HEADER_ID " +
+//				"LEFT JOIN HI1_REQUESTS on WARRANTS.WARRANT_PK_ID = HI1_REQUESTS.WARRANT_ID " +
+//				"LEFT JOIN CSPS on WARRANTS.CSP_ID = CSPS.CSP_ID " +
+//				"LEFT JOIN WARRANT_ATTACHMENTS on WARRANTS.WARRANT_ATTACHMENT_ID = WARRANT_ATTACHMENTS.WARRANT_ATTACHMENT_ID " +
+//				"LEFT JOIN COURTS on WARRANTS.COURT_ID = COURTS.COURT_ID "+
+//				"LEFT JOIN USER_REQ_PERMISSIONS ON USER_REQ_PERMISSIONS.USER_NAME = '"+ user.getUSER_NAME() +"' "+
+//				"AND (SENT_REQUESTS.sent_request_pk_id   = USER_REQ_PERMISSIONS.hi_request_id AND USER_REQ_PERMISSIONS.module_req_id  = "+AuditConstants.HIA_MODULE+" AND SENT_REQUESTS.IS_DELETED = 0) "+
+//			    "OR (HI1_REQUESTS.HI1_REQUEST_PK_ID   = USER_REQ_PERMISSIONS.hi_request_id AND USER_REQ_PERMISSIONS.module_req_id  = "+AuditConstants.HI1_MODULE+" AND HI1_REQUESTS.IS_DELETED = 0)";
+//		
+//		//Anadimos la lista de grupos que puede ver el usuario
+//		select += " WHERE (( " + CustomUserGroupDAO.userGroupsQueryBuilder(groupList,"SENT_REQUESTS") + " ) OR ( " + CustomUserGroupDAO.userGroupsQueryBuilder(groupList,"HI1_REQUESTS" + ") )");
+//	
+////		select+= " (USER_REQ_PERMISSIONS.USER_NAME IS NULL OR USER_REQ_PERMISSIONS.USER_NAME = '"+user.getUSER_NAME()+"') "
+////		        +" AND (USER_REQ_PERMISSIONS.VISIBILITY IS NULL OR USER_REQ_PERMISSIONS.VISIBILITY ="+Constants.VISIBILITY_YES+") "
+////		        +" OR (USER_REQ_PERMISSIONS.USER_NAME ='"+user.getUSER_NAME()+"' AND USER_REQ_PERMISSIONS.VISIBILITY ="+Constants.VISIBILITY_YES+") )";
+//		
+//		select+="GROUP BY WARRANTS.WARRANT_PK_ID, WARRANTS.WARRANT_ID, WARRANTS.WARRANT_ID_XML,  WARRANTS.WARRANT_CREATION_DATE,WARRANTS.WARRANT_DOCUMENT_DATE, WARRANTS.PROCEDURE_TYPE_ID, " +
+//				"WARRANTS.PROCEDURE_NUMBER, WARRANTS.NUM_CONTAINED_REQUESTS, WARRANTS.NUM_REF_INTERNA, WARRANTS.DILIG_PREV_ID, WARRANTS.COURT_ID, " +
+//				"WARRANTS.EDITING_USER_NAME, WARRANTS.CSP_ID, WARRANTS.WARRANT_ATTACHMENT_ID, WARRANTS.ORIGINAL_WARRANT_DATE, CSPS.CSP_ALIAS, " +
+//				"CSPS.CSP_SHOW, WARRANT_ATTACHMENTS.WARRANT_FILENAME";
+//		
+//		//Eliminamos "select" para poder crear la consulta para paginar y ordenada por la columna recibida
+//		//Se añade select * FROM (select row_number() over (ORDER BY *) as seqnum, para poder ordenar las peticiones correctamente
+//		if(inicio >= 0 && numRegistros >0 && !sort.isEmpty() && !dir.isEmpty())
+//		{
+//			select = select.replaceFirst("select", "select * FROM (select row_number() over (ORDER BY "+sort+" "+dir+") as seqnum,"); 
+//			select += "))";
+//			select += " where ( WARRANT_STATE = 'Pendiente' or WARRANT_STATE = 'Pte. por Rechazo' or  WARRANT_STATE = 'Tramitado' )";
+//		
+//		if(filtros!=null && !filtros.isEmpty())
+//		{
+//			select+= getFiltro(filtros);
+//		}
+//		
+//			select += ")";
+//			select += "where seqnum > "+inicio+" AND seqnum <= "+numRegistros;
+//		}
+//
+//		log.infoLog("getSelectWarrants(): "+select);
+//		
+//		return select;
+//	}
+
+}

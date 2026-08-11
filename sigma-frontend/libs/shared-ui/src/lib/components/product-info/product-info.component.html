@@ -1,0 +1,20 @@
+<div class="dars-product-info">
+    <div class="dars-product-info__item">
+        <span class="dars-product-info__label">Desarrollado por</span>
+        <img src="https://www.sigmait.com/wp-content/uploads/2020/11/sigma-logo.png" alt="Dars Logo" width="100" />
+        <span class="dars-product-info__label">Version del producto</span><span class="dars-product-info__value"> {{ productVersion }}</span>
+    </div>
+       
+    <div class="logos">
+        <img *ngFor="let logo of logos" [src]="logo" alt="Logo" width="50" />
+    </div>
+    <ul>
+        <li><span class="dars-product-info__label">Software:</span> <span class="dars-product-info__value">{{ software }}</span></li>
+        <li><span class="dars-product-info__label">Validez licencia:</span> <span class="dars-product-info__value">{{ licenseValidity }}</span></li>
+        <li><span class="dars-product-info__label">Número de licencia:</span> <span class="dars-product-info__value">{{ licenseNumber }}</span></li>
+    </ul>
+    <div nzModalFooter>
+        <main></main>
+        <button nz-button nzType="primary" (click)="close()">Cerrar</button>
+    </div>
+</div>

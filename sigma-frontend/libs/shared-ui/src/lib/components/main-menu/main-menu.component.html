@@ -1,0 +1,26 @@
+
+<button *ngIf="isCollapsed" nz-button nzType="primary" (click)="toggleCollapsed()">
+    <i nz-icon [nzType]="isCollapsed ? 'menu-unfold' : 'menu-fold'" ></i>
+</button>
+
+<nz-menu  *ngIf="!isCollapsed" nz-menu nzMode="horizontal" nzTheme="dark" class="sg-main-menu">
+  <div class="sg-main-menu-title">
+    <i nz-icon nzType="bank" nzTheme="fill" ></i>
+    <span>{{ title }}</span>
+  </div>
+  <ng-container *ngFor="let item of menuItems">
+
+    <nz-menu-item *ngIf="!item.children" nz-menu-item (click)="navigate(item.route)" class="sg-main-menu-item">
+      {{ item.label }}
+    </nz-menu-item>
+    
+    <nz-submenu *ngIf="item.children" nz-submenu nzTitle="{{ item.label }}" nzIcon="setting" (click)="navigate(item.route)">
+      <nz-menu-item nz-menu-item *ngFor="let child of item.children" (click)="navigate(child.route)">
+        {{ child.label }}
+      </nz-menu-item>
+    </nz-submenu>
+  </ng-container>
+  <ng-container>
+    <ui-searchbox *ngIf="showSearchbox" class="sg-searchbox"></ui-searchbox>
+  </ng-container>
+</nz-menu>

@@ -1,0 +1,24 @@
+.state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+
+  font-size: 16px;
+  
+  &__success {
+    color: #52c41a;
+  }
+  &__warning {
+    color: #fa8c16;
+  }
+  &__error {
+    color: #f5222d;
+  }
+  &__info {
+    color: #1890ff;
+  }
+  &__default {
+    color: #8c8c8c;
+  }
+}

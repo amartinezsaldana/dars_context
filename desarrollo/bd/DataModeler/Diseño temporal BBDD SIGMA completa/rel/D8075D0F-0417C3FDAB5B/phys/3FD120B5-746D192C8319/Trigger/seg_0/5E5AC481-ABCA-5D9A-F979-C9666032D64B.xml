@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="SERVICE_BLOCKS_TRG_AI" directorySegmentName="seg_0" id="5E5AC481-ABCA-5D9A-F979-C9666032D64B">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.SB_ID is null or :NEW.SB_ID = &apos;0&apos;) then &lt;br&gt;    :new.SB_ID := SERVICE_BLOCKS_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>ABF392AD-6109-1F6A-28F9-00B03394C50B</table>
+</TriggerOraclev10g>

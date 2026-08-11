@@ -1,0 +1,63 @@
+/* BOTTOMBAR - Barra de botones de acción con crecimiento vertical */
+.sg-buttombar {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start; /* Alinea los botones arriba para que crezcan hacia abajo */
+  flex-wrap: wrap;
+}
+
+.sg-btn-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  
+  /* Límites min/max de ancho */
+  min-width: 64px;
+  max-width: 96px;
+  
+  /* Height auto para crecer verticalmente */
+  height: auto;
+  padding: 8px;
+  gap: 4px;
+  
+  background: none;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  &--content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+  }
+
+  &--icon {
+    font-size: 1.125rem;
+    color: #4b5563;
+    transition: color 0.2s ease;
+    flex-shrink: 0; 
+  }
+
+  &--text {
+    font-size: 0.75rem;
+    color: #4b5563;
+    white-space: normal;
+    word-break: break-word;
+    text-align: center;
+    transition: color 0.2s ease;
+    line-height: 1.2;
+  }
+
+  &:hover {
+    background-color: #f9fafb;
+    
+    .sg-btn-action--icon,
+    .sg-btn-action--text {
+      color: var(--brand-primary);
+    }
+  }
+}

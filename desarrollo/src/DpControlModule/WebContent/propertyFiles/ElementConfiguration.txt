@@ -1,0 +1,74 @@
+[
+	{
+		"id":"main_el_administracion_mandamientos",
+		"title":"Mandamientos Judiciales",
+		"autoShow":true,
+		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/warrantMenu",
+		"userRol": true,
+		"logoutUrl":"/WarrantManagementModule/WarrantModuleLogout"
+ 	},
+ 	{
+  		"id":"main_el_administracion_hia1",
+  		"title":"Conservaci&oacute;n de Datos",
+	 	"autoShow":false,
+		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/hiMenu",
+		"userRol": true,
+		"logoutUrl":"/RdhiControlModule/HiaModuleLogout"
+ 	},
+ 	{
+		"id":"main_el_administracion_hi1",
+		"title":"Intervenci&oacute;n",
+		"autoShow":false,
+		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/hi1Menu",
+		"userRol": true,
+		"logoutUrl":"/Hi1ControlModule/Hi1ModuleLogout"
+	},
+	{
+		"id":"main_el_administracion_lecReq",
+		"title":"Oficios",
+		"autoShow":false,
+		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/oficioMenu",
+		"userRol": true,
+		"logoutUrl":"/LECControlModule/lecLogOut"
+ 	},
+	{
+		"id":"main_el_administracion_lecReq",
+		"title":"Lecrim",
+		"autoShow":false,
+		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/lecMenu",
+		"userRol": true,
+		"logoutUrl":"/LECControlModule/lecLogOut"
+ 	},
+	{
+		"id":"main_el_administracion_preAltas",
+		"title":"Pre-Altas",
+		"autoShow":false,
+		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/preAltasMenu",
+		"userRol": true,
+		"logoutUrl":"/RdhiPreAltaModule/PreAltaModuleLogout"
+	},
+	{
+		"id":"main_el_administracion_le",
+		"title":"Evidencia Legal",
+		"autoShow":false,
+		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/hiLeMenu",
+		"userRol": true,
+		"logoutUrl":"/RdhiLeControlModule/RdhiLeModuleLogout"
+	},
+	{
+  		"id":"main_el_administracion_users_hia1",
+  		"title":"Administraci&oacute;n de usuarios",
+  		"autoShow":false,
+  		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/hiAdminUsersMenu",
+		"userRol": true,
+		"logoutUrl":"/SGIControlModule/SGIModuleLogout"
+ 	},
+ 	{
+  		"id":"main_el_administracion_sgi",
+  		"title":"Sistema de Incidencias",
+  		"autoShow":false,
+  		"dataUrl":"http://desa.sigma:8080/DpRdhiRestService/dp/sgiMenu",
+		"userRol": true,
+		"logoutUrl":"/UserManagementModule/UserManagementModuleLogout"
+ 	}
+]

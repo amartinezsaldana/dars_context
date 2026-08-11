@@ -1,0 +1,18 @@
+  <div class="search-wrapper">
+    <nz-input-group [nzPrefix]="prefixIconSearch" [nzSuffix]="inputClearTpl">
+      <input 
+        type="text"      
+        nz-input
+        placeholder="Buscar..."
+        [(ngModel)]="searchQuery"
+        class="search-input"/>
+    </nz-input-group>
+    <ng-template #prefixIconSearch>
+      <i nz-icon nzType="search" nzTheme="outline" class="search-icon"></i>
+    </ng-template>
+    <ng-template #inputClearTpl>
+      @if (searchQuery != null) {
+        <i nz-icon class="ant-input-clear-icon" nzTheme="fill" nzType="close-circle" (click)="searchQuery = null"></i> 
+      }
+    </ng-template>
+  </div> 

@@ -1,0 +1,68 @@
+<!-- BOTÓN FLOTANTE -->
+<button
+  class="chat-toggle-btn"
+  nz-button
+  nzType="primary"
+  nzShape="circle"
+  (click)="toggleChat()"
+>
+  <ng-container *ngIf="iconPath; else defaultIcon">
+    <img [src]="iconPath" alt="icon" style="width: 24px; height: 24px;" />
+  </ng-container>
+  <ng-template #defaultIcon>
+    <i nz-icon nzType="message" nzTheme="fill" style="font-size: 1.6rem;"></i>
+  </ng-template>
+</button>
+
+<!-- PANEL DEL CHAT -->
+<div
+  class="chatbot-panel card"
+  [class.chatbot-visible]="chatVisible"
+  *ngIf="chatVisible"
+>
+  <h2 *ngIf="showTitle">{{ title }}</h2>
+
+  <!-- <div class="chatbot-messages">
+    <div *ngFor="let msg of messages" [ngClass]="msg.from">
+      <span>{{ msg.text }}</span>
+    </div>
+  </div>
+
+  <div class="chatbot-input">
+    <input
+      type="text"
+      nz-input
+      [(ngModel)]="userInput"
+      placeholder="Escribe algo..."
+      (keyup.enter)="sendMessage()"
+    />
+    <button nz-button nzType="default" nzShape="circle" (click)="sendMessage()">
+      <ng-container *ngIf="sendIconPath; else defaultSendIcon">
+        <img [src]="sendIconPath" alt="send" style="width: 20px; height: 20px;" />
+      </ng-container>
+      <ng-template #defaultSendIcon>
+        <i nz-icon nzType="send" nzTheme="outline"></i>
+      </ng-template>
+    </button>
+  </div> -->
+
+  <!-- demo/textInput are examples of passing an object directly into a property -->    
+   <!-- connect='{
+      "url": "http://localhost:3000/chat",
+      "method": "POST",
+      "headers": {"Content-Type": "application/json"},
+      "additionalBodyProps": {"customBodyField": "customBodyValue"}
+    }' -->
+    <deep-chat
+      avatars="true"
+      textInput='{"placeholder":{"text":"Welcome to the demo!"}}'
+      connect='{
+      "url": "http://localhost:3000/chat",
+      "method": "POST",
+      "headers": {"Content-Type": "application/json"},
+      "additionalBodyProps": {"customBodyField": "customBodyValue"}
+    }'
+    ></deep-chat>
+
+</div>
+

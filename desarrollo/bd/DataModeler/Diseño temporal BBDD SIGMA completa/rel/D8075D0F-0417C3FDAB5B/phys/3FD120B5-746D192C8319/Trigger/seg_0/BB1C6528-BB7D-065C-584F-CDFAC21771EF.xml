@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="HISTORICAL_FLOW_STATE_AI" directorySegmentName="seg_0" id="BB1C6528-BB7D-065C-584F-CDFAC21771EF">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  if (:NEW.HISTORICAL_FLOW_STATE_ID is null or :NEW.HISTORICAL_FLOW_STATE_ID = &apos;0&apos;) then     :new.HISTORICAL_FLOW_STATE_ID := HISTORICAL_FLOW_STATE_SEQ.nextval;  end if;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>268AC95B-966F-23AF-2845-C28E5662F07A</table>
+</TriggerOraclev10g>

@@ -1,0 +1,30 @@
+
+
+<ui-form-page>
+  <div header *ngIf="showHeader">
+    <h1 *ngIf="title">{{ title }}</h1>
+  </div>
+
+  <div block>
+    <!-- Bloque 1 -->
+    <ui-fb-court-order title="Mandamiento judicial"></ui-fb-court-order>
+  </div>
+
+  <div block>
+    <!-- Bloque 2 -->
+    <ui-fb-petition title="Petición"></ui-fb-petition>
+  </div>
+
+  <div block>
+    <!-- Bloque 3 -->
+    <ui-fb-requests-transfer-list></ui-fb-requests-transfer-list>
+  </div>
+
+  <div footer *ngIf="showFooter">
+      <nz-space nzSize="small">
+          <button *nzSpaceItem nz-button nzType="primary">Validar datos</button>
+          <button *nzSpaceItem nz-button nzType="primary">Enviar solicitudes</button>
+          <button *nzSpaceItem  nz-button nzType="default">Cancelar</button>
+      </nz-space>
+  </div>
+</ui-form-page>

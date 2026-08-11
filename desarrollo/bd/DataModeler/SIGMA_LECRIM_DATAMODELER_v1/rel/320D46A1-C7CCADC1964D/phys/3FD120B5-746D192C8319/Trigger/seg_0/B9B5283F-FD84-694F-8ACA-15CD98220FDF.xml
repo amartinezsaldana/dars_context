@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="ADDITIONAL_ATTACHMENTS_TRG_AI" directorySegmentName="seg_0" id="B9B5283F-FD84-694F-8ACA-15CD98220FDF">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>ADDITIONAL_ATTACHMENTS_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.ADDITIONAL_ATTACHMENT_ID is null or :NEW.ADDITIONAL_ATTACHMENT_ID = &apos;0&apos;) then &lt;br/&gt;    :new.ADDITIONAL_ATTACHMENT_ID := ADDITIONAL_ATTACHMENTS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>2C72684A-F799-0DCA-02FE-3F3593B496FC</table>
+</TriggerOraclev10g>

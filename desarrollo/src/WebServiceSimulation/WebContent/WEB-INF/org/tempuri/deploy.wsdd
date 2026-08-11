@@ -1,0 +1,325 @@
+<!-- Use this file to deploy some handlers/chains and services      -->
+<!-- Two ways to do this:                                           -->
+<!--   java org.apache.axis.client.AdminClient deploy.wsdd          -->
+<!--      after the axis server is running                          -->
+<!-- or                                                             -->
+<!--   java org.apache.axis.utils.Admin client|server deploy.wsdd   -->
+<!--      from the same directory that the Axis engine runs         -->
+
+<deployment
+    xmlns="http://xml.apache.org/axis/wsdd/"
+    xmlns:java="http://xml.apache.org/axis/wsdd/providers/java">
+
+  <!-- Services from IsoldaWS WSDL service -->
+
+  <service name="BasicHttpBinding_ResponseProcessing" provider="java:RPC" style="wrapped" use="literal">
+      <parameter name="wsdlTargetNamespace" value="http://tempuri.org/"/>
+      <parameter name="wsdlServiceElement" value="IsoldaWS"/>
+      <parameter name="schemaQualified" value="http://schemas.microsoft.com/2003/10/Serialization/,http://tempuri.org/,http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"/>
+      <parameter name="schemaUnqualified" value="http://tempuri.org/Imports"/>
+      <parameter name="wsdlServicePort" value="BasicHttpBinding_ResponseProcessing"/>
+      <parameter name="className" value="org.tempuri.BasicHttpBinding_ResponseProcessingSkeleton"/>
+      <parameter name="wsdlPortType" value="ResponseProcessing"/>
+      <parameter name="typeMappingVersion" value="1.2"/>
+      <parameter name="allowedMethods" value="*"/>
+
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:AdditionalAttachmentBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.AdditionalAttachmentBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ErrorMsgBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ErrorMsgBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:StatusSignBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.StatusSignBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseStatusBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseStatusBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:CatalogueIdBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.CatalogueIdBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:InfoMsgBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.InfoMsgBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:FileNameBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.FileNameBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:DataHeaderBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.DataHeaderBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:PetitionBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.PetitionBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:AckBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.AckBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <arrayMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ArrayOfAdditionalAttachmentBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.AdditionalAttachmentBean[]"
+        innerType="cmp-ns:AdditionalAttachmentBean" xmlns:cmp-ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseDataHeader"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseDataHeader"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseCatalogueBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseCatalogueBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseFileName"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseFileName"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseRecordBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseRecordBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:Response"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.Response"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:StatusBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.StatusBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+  </service>
+  <service name="BasicHttpBinding_Operations" provider="java:RPC" style="wrapped" use="literal">
+      <parameter name="wsdlTargetNamespace" value="http://tempuri.org/"/>
+      <parameter name="wsdlServiceElement" value="IsoldaWS"/>
+      <parameter name="schemaQualified" value="http://schemas.microsoft.com/2003/10/Serialization/,http://tempuri.org/,http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"/>
+      <parameter name="schemaUnqualified" value="http://tempuri.org/Imports"/>
+      <parameter name="wsdlServicePort" value="BasicHttpBinding_Operations"/>
+      <parameter name="className" value="org.tempuri.BasicHttpBinding_OperationsSkeleton"/>
+      <parameter name="wsdlPortType" value="Operations"/>
+      <parameter name="typeMappingVersion" value="1.2"/>
+      <parameter name="allowedMethods" value="*"/>
+
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:AdditionalAttachmentBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.AdditionalAttachmentBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ErrorMsgBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ErrorMsgBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:StatusSignBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.StatusSignBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseStatusBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseStatusBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:CatalogueIdBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.CatalogueIdBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:InfoMsgBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.InfoMsgBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:FileNameBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.FileNameBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:DataHeaderBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.DataHeaderBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:PetitionBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.PetitionBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:AckBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.AckBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <arrayMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ArrayOfAdditionalAttachmentBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.AdditionalAttachmentBean[]"
+        innerType="cmp-ns:AdditionalAttachmentBean" xmlns:cmp-ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseDataHeader"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseDataHeader"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseCatalogueBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseCatalogueBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseFileName"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseFileName"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseRecordBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseRecordBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:ResponseBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.ResponseBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:Response"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.Response"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+      <typeMapping
+        xmlns:ns="http://schemas.datacontract.org/2004/07/Isolda.Contracts.DataContracts"
+        qname="ns:StatusBean"
+        type="java:org.datacontract.schemas._2004._07.Isolda_Contracts_DataContracts.StatusBean"
+        serializer="org.apache.axis.encoding.ser.BeanSerializerFactory"
+        deserializer="org.apache.axis.encoding.ser.BeanDeserializerFactory"
+        encodingStyle=""
+      />
+  </service>
+</deployment>

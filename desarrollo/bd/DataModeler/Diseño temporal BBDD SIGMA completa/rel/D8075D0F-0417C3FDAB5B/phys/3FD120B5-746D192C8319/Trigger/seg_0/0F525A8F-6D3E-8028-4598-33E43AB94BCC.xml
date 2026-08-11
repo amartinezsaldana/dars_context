@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="HI_REJECTIONS_TRG_AI" directorySegmentName="seg_0" id="0F525A8F-6D3E-8028-4598-33E43AB94BCC">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.REJECTION_ID is null or :NEW.REJECTION_ID = &apos;0&apos;) then &lt;br&gt;    :new.REJECTION_ID := HI_REJECTIONS_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>BEDD3C63-5843-3F58-E04E-7C8F189942FB</table>
+</TriggerOraclev10g>

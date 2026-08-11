@@ -1,0 +1,17 @@
+<!-- <nz-layout >
+  <main class="sg-main-wrapper"> -->
+    <ui-user-data title="Datos de usuario"></ui-user-data>
+    <ui-fb-court-order title="Mandamiento judicial"></ui-fb-court-order>
+    <ui-fb-petition title="Petición"></ui-fb-petition>
+    <ui-fb-additional-petition-data title="Datos adicionales de la petición" [isEditable]='false'></ui-fb-additional-petition-data>
+  <!-- </main>
+</nz-layout> -->
+<div class="custom-footer" style="text-align: right; margin-top: 16px;">
+  <button *ngFor="let btn of footerButtons"
+          nz-button
+
+          (click)="btn.onClick?.()">
+    {{ btn.label }}
+  </button>
+</div>
+

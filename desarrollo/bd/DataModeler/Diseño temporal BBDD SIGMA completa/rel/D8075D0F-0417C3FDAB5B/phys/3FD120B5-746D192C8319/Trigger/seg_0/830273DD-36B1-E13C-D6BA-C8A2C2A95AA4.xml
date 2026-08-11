@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="GET_STATUS_REQUESTS_TRG_AI" directorySegmentName="seg_0" id="830273DD-36B1-E13C-D6BA-C8A2C2A95AA4">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.GET_STATUS_REQUEST_ID is null or :NEW.GET_STATUS_REQUEST_ID = &apos;0&apos;) then &lt;br&gt;    :new.GET_STATUS_REQUEST_ID := GET_STATUS_REQUESTS_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>26B3D569-615B-58E2-8384-9D06046A4E15</table>
+</TriggerOraclev10g>

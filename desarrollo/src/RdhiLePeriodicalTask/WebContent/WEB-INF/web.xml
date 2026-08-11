@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" id="WebApp_ID" version="2.5">
+  <display-name>RdhiLePeriodicalTask</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+  </welcome-file-list>
+  <resource-ref>
+ 	<description>Referencia a BD RDHI</description>
+ 	<res-ref-name>jdbc/DataSourceRDHI</res-ref-name>
+ 	<res-type>javax.sql.DataSource</res-type>
+ 	<res-auth>Container</res-auth>
+  </resource-ref>
+   <resource-ref>
+ 	<description>Referencia a BD RDHI_RSP_CONTROL</description>
+ 	<res-ref-name>jdbc/DataSourceRDHI_RSP_CONTROL</res-ref-name>
+ 	<res-type>javax.sql.DataSource</res-type>
+ 	<res-auth>Container</res-auth>
+  </resource-ref>
+   <servlet>
+    <description></description>
+    <display-name>ListenerLePeriodicTask</display-name>
+    <servlet-name>ListenerLePeriodicTask</servlet-name>
+    <servlet-class>servlets.ListenerLePeriodicTaskServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ListenerLePeriodicTask</servlet-name>
+    <url-pattern>/ListenerLePeriodicTask</url-pattern>
+  </servlet-mapping>
+  <listener>
+        <listener-class>servlets.ListenerLePeriodicTaskServlet</listener-class>
+  </listener>
+  <servlet>
+    <description></description>
+    <display-name>StopRdhiLePeriodicalTask</display-name>
+    <servlet-name>StopRdhiLePeriodicalTask</servlet-name>
+    <servlet-class>servlets.StopRdhiLePeriodicalTaskServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StopRdhiLePeriodicalTask</servlet-name>
+    <url-pattern>/StopRdhiLePeriodicalTask</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>StateRdhiLePeriodicalTask</display-name>
+    <servlet-name>StateRdhiLePeriodicalTask</servlet-name>
+    <servlet-class>servlets.StateRdhiLePeriodicalTaskServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StateRdhiLePeriodicalTask</servlet-name>
+    <url-pattern>/StateRdhiLePeriodicalTask</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>StartRdhiLePeriodicalTask</display-name>
+    <servlet-name>StartRdhiLePeriodicalTask</servlet-name>
+    <servlet-class>servlets.StartRdhiLePeriodicalTaskServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StartRdhiLePeriodicalTask</servlet-name>
+    <url-pattern>/StartRdhiLePeriodicalTask</url-pattern>
+  </servlet-mapping>
+</web-app>

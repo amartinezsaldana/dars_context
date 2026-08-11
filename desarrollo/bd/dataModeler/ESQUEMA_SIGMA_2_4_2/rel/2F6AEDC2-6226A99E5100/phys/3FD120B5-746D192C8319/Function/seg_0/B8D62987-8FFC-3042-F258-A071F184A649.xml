@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FunctionOracle class="oracle.dbtools.crest.model.design.storage.oracle.FunctionOracle" name="GET_LAST_EXISTING_LIID" directorySegmentName="seg_0" id="B8D62987-8FFC-3042-F258-A071F184A649">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>GET_LAST_EXISTING_LIID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:37:08 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<source>CREATE OR REPLACE FUNCTION DWMS_TESTING_USER.GET_LAST_EXISTING_LIID (AUX_LIID_STR IN VARCHAR2 )&lt;br/&gt;  RETURN VARCHAR2 AS &lt;br/&gt;PRAGMA AUTONOMOUS_TRANSACTION;&lt;br/&gt;--------DECLARACION DE VARIABLES---------&lt;br/&gt;compare_date VARCHAR2(200);&lt;br/&gt;compare_liid VARCHAR2(200);&lt;br/&gt;LAST_LIID VARCHAR2(200);&lt;br/&gt;-----------------------------------------&lt;br/&gt;BEGIN&lt;br/&gt;&lt;br/&gt;-- Vamos a sustituir el LIID que teniamos antes por la nueva cadena de comparacion&lt;br/&gt;--DBMS_OUTPUT.PUT_LINE(&apos;Ejecutamos la query para recuperar el aux_liid&apos;);&lt;br/&gt;select SUBSTR(AUX_LIID_STR, 14, 4) INTO compare_date from DUAL;&lt;br/&gt;select REPLACE(AUX_LIID_STR, compare_date, &apos;%%%%&apos;) INTO compare_liid from DUAL;&lt;br/&gt;&lt;br/&gt;--Realizamos un select para recuperar el ultimo LIID existente&lt;br/&gt;SELECT DISTINCT LIID INTO LAST_LIID FROM(SELECT LIID FROM HI1_REQUESTS WHERE LIID LIKE compare_liid ORDER BY LIID DESC) WHERE ROWNUM = 1  ORDER BY LIID DESC;&lt;br/&gt;--DBMS_OUTPUT.PUT_LINE(&apos;query ejecutada para el LIID&apos; || last_req_number);&lt;br/&gt;--DBMS_OUTPUT.PUT_LINE(&apos;selectOK &apos; || LAST_LIID);&lt;br/&gt;RETURN LAST_LIID;&lt;br/&gt;&lt;br/&gt;EXCEPTION&lt;br/&gt;WHEN NO_DATA_FOUND THEN&lt;br/&gt;&lt;br/&gt;LAST_LIID := AUX_LIID_STR;&lt;br/&gt;--DBMS_OUTPUT.PUT_LINE(&apos;selectKO &apos; || LAST_LIID);&lt;br/&gt;&lt;br/&gt;RETURN LAST_LIID;&lt;br/&gt;--Si se produce un error distinto de NO_DATA_FOUND, lanzaremos la excepcion hacia el procedimiento&lt;br/&gt;WHEN OTHERS THEN&lt;br/&gt;RAISE;&lt;br/&gt;  &lt;br/&gt;END GET_LAST_EXISTING_LIID;</source>
+</FunctionOracle>

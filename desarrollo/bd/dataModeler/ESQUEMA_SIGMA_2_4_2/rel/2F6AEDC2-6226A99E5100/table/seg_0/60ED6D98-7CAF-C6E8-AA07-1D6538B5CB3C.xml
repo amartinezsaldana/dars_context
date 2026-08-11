@@ -1,0 +1,138 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="60ED6D98-7CAF-C6E8-AA07-1D6538B5CB3C" name="CSP_IMPLEMENTS_CSP_CASES">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>CSP_IMPLEMENTS_CSP_CASES</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:10 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CSP_IMP_CSP_CASES_PK_ID" id="2116BCF8-6C89-4BC5-6C1D-F69F93FC39A5">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>CSP_IMPLEMENTS_CSP_CASES</sourceObjSchema>
+<sourceObjName>CSP_IMP_CSP_CASES_PK_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CSP_ROOT_ID" id="C8041C45-31EE-0F4D-F502-83683489A8B8">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>CSP_IMPLEMENTS_CSP_CASES</sourceObjSchema>
+<sourceObjName>CSP_ROOT_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="390BAD30-141E-BB31-34D2-BD30C9C82E95" referredColumn="87273B82-68CC-F906-F6F0-07091049868D"/>
+</associations>
+</Column>
+<Column name="CSP_RELATED_ID" id="756A5F61-1C41-CDE1-28A0-CFBC1FCD55E8">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>CSP_IMPLEMENTS_CSP_CASES</sourceObjSchema>
+<sourceObjName>CSP_RELATED_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5DFBD6D3-DB7C-BCC5-FA5A-94F5FBCCFCE7" referredColumn="87273B82-68CC-F906-F6F0-07091049868D"/>
+</associations>
+</Column>
+<Column name="CATALOG_REQ_ID" id="9EA38706-557D-A253-2B44-F126B2AD8D4E">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>CSP_IMPLEMENTS_CSP_CASES</sourceObjSchema>
+<sourceObjName>CATALOG_REQ_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MODULE_ID" id="5113A0D3-F5F6-8D13-F4CD-CF68312D3AC6">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>CSP_IMPLEMENTS_CSP_CASES</sourceObjSchema>
+<sourceObjName>MODULE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:18 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5A3EAABD-B7BD-7777-D809-B06ECBE8252B" referredColumn="EA29E844-8D29-6E5F-2C89-516ABF08383A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="54A0661D-8F75-AC4E-F809-5CDC09CD5839" name="CSP_IMPLEMENTS_CSP_CASES_PK">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>SYS_C0031632</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:33 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2116BCF8-6C89-4BC5-6C1D-F69F93FC39A5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="195A2BFD-9FA0-E9B7-A985-38E1AF5508DB" name="FK_CSPS_RELATED_CSP_IMP">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="756A5F61-1C41-CDE1-28A0-CFBC1FCD55E8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="246A7566-DB43-B1EA-6BF2-4C9EFBC9EF37" name="FK_CSPS_ROOT_CSP_IMP">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C8041C45-31EE-0F4D-F502-83683489A8B8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="83B34361-364B-6C25-0AA5-4705BFCCE2A1" name="FK_MODULE_ID_CSP_IMP">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5113A0D3-F5F6-8D13-F4CD-CF68312D3AC6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

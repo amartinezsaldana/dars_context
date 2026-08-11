@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="INPUT_FIELD_PAYMENT_ID" directorySegmentName="seg_0" id="6F349494-6BF9-9C38-E1C9-FF4DA89D253C">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.INPUT_FIELD_PAYMENT_ID is null or :NEW.INPUT_FIELD_PAYMENT_ID = &apos;0&apos;) then &lt;br&gt;    :new.INPUT_FIELD_PAYMENT_ID := INPUT_FIELDS_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<ref_NEW_AS>New</ref_NEW_AS>
+<ref_OLD_AS>Old</ref_OLD_AS>
+<table>FB08523D-5E77-9011-B555-E7F799FF9D9B</table>
+</TriggerOraclev10g>

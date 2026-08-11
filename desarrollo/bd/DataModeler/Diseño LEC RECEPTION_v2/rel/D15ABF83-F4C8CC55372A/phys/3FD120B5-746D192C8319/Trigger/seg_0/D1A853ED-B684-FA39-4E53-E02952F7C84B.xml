@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="RESPONSES_TRG_AI" directorySegmentName="seg_0" id="D1A853ED-B684-FA39-4E53-E02952F7C84B">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>RESPONSES_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:14 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.RESPONSE_ID is null or :NEW.RESPONSE_ID = &apos;0&apos;) then &lt;br/&gt;    :new.RESPONSE_ID := RESPONSES_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<table>EE34C7CF-E9D1-4669-7522-EA8141D55EF5</table>
+</TriggerOraclev10g>

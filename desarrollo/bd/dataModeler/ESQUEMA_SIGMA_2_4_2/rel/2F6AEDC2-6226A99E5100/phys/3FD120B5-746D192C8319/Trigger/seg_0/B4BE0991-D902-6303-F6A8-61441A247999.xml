@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="SERVICES_TRG_AUTOINCREMENT" directorySegmentName="seg_0" id="B4BE0991-D902-6303-F6A8-61441A247999">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>SERVICES_TRG_AUTOINCREMENT</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.SERVICE_ID is null or :NEW.SERVICE_ID = &apos;0&apos;) then &lt;br/&gt;    :new.SERVICE_ID := SERVICES_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<table>292EEFE2-389D-D5AA-8859-42F0EEDB8DA9</table>
+</TriggerOraclev10g>

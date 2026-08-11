@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+                                         "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+ <session-factory name="">
+  <property name="hbm2ddl.auto">update</property>
+  <property name="dialect">org.hibernate.dialect.Oracle10gDialect</property>
+  <property name="connection.url">jdbc:oracle:oci:@172.23.5.30:1521:DWMS</property>
+  <property name="connection.username">DWMS_SGI_DESA_USER</property>
+  <property name="connection.password">DWMS_SGI_DESA</property>
+  <property name="connection.driver_class">oracle.jdbc.driver.OracleDriver</property>
+  <property name="hibernate.default_schema">DWMS_SGI_DESA_USER</property>
+ </session-factory>
+</hibernate-configuration>

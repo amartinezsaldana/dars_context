@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="AD_H_NODES_TGR_AI" directorySegmentName="seg_0" id="B4DB8890-31F6-7C82-DBB9-E2C83E9564E0">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>AD_H_NODES_TGR_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:52 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.AD_H_NODE_PK_ID is null or :NEW.AD_H_NODE_PK_ID = &apos;0&apos;) then &lt;br/&gt;    :new.AD_H_NODE_PK_ID := AD_HIERARCHY_NODES_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<table>27534962-F434-603D-9F1D-79646FEA06A8</table>
+</TriggerOraclev10g>

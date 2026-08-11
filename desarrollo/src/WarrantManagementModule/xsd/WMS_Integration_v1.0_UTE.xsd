@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xs:element name="integrationDataMessage">
+		<xs:annotation>
+			<xs:documentation>root integration message element</xs:documentation>
+		</xs:annotation>
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="requestID" type="xs:string"/>
+				<xs:element name="leaID" type="xs:string" />
+				<xs:element name="cspID" type="xs:string" />
+				<xs:element name="request_group" type="xs:string" />
+				<xs:element name="request_case" type="xs:string" />
+				<xs:element name="messageSource" type="xs:integer" />
+				<xs:element name="messageCreationDate" type="xs:dateTime" />
+				<xs:element name="systemUsers" type="xs:string" />
+				<xs:element name="warrantData" type="warrantData" />
+				<xs:element name="courtData" type="courtData" />
+				<xs:element name="request_LI_message" type="request_LI_message" minOccurs="0"/>	
+				<xs:element name="request_DR_message" type="request_DR_message" minOccurs="0"/>
+				<xs:element name="requestStatusMessage" type="requestStatusMessage" minOccurs="0"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:complexType name="warrantData">
+		<xs:annotation>
+			<xs:documentation>warrant data element definition</xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="warrantCreationDate" type="xs:dateTime"/>
+			<xs:element name="warrantID" type="xs:string"/>
+			<xs:element name="warrantAttachment" type="xs:base64Binary"/>
+			<xs:element name="warrantAttachmentFileName" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="courtData">
+	<xs:annotation>
+			<xs:documentation>court data element definition</xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="courtProvince" type="xs:string"/>
+			<xs:element name="courtTown" type="xs:string"/>
+			<xs:element name="courtType" type="xs:string"/>
+			<xs:element name="courtNumber" type="xs:string"/>
+			<xs:element name="procedureType" type="xs:string"/>
+			<xs:element name="procedureNumber" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="request_LI_message">
+		<xs:sequence>
+			<xs:element name="request_mode" type="xs:integer" minOccurs="0"/>
+			<xs:element name="is_urgent" type="xs:integer" minOccurs="0"/>
+			<xs:element name="creation_date" type="xs:dateTime" minOccurs="0"/>
+			<xs:element name="start_time" type="xs:dateTime" minOccurs="0"/>
+			<xs:element name="end_time" type="xs:dateTime" minOccurs="0"/>
+			<xs:element name="LI_parameters" type="requestLIParameters" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="request_DR_message">
+		<xs:sequence>
+			<xs:element name="requestMode" type="xs:integer" minOccurs="0"/>
+			<xs:element name="requestCreationDate" type="xs:dateTime" minOccurs="0"/>
+			<xs:element name="requestStartTime" type="xs:dateTime" minOccurs="0"/>
+			<xs:element name="requestEndTime" type="xs:dateTime" minOccurs="0"/>
+			<xs:element name="DR_parameters" type="requestDRParameters" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="requestStatusMessage">
+		<xs:sequence>
+			<xs:element name="CSP_status" type="xs:integer" minOccurs="0"/>
+			<xs:element name="CSP_fail_reason" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="500"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="MC_status" type="xs:integer" minOccurs="0"/>	
+			<xs:element name="MC_fail_reason" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="500"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="WMS_status" type="xs:integer" minOccurs="0"/>	
+			<xs:element name="WMS_fail_reason" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="500"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="requestLIParameters">
+		<xs:sequence>
+			<xs:element name="interception_mode" type="xs:integer" minOccurs="0"/>
+			<xs:element name="target_key" type="target_key" minOccurs="0"/>
+			<xs:element name="CSP_message" type="xs:string" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="target_key">
+		<xs:sequence>
+			<xs:element name="name" type="xs:string" minOccurs="0"/>
+			<xs:element name="LIID" type="xs:string" minOccurs="0"/>
+			<xs:element name="network_id" type="xs:integer" minOccurs="0"/>
+			<xs:element name="interception_criteria" type="xs:integer" minOccurs="0"/>
+			<xs:element name="interception_id" type="xs:string" minOccurs="0"/>
+			<xs:element name="is_stereo" type="xs:integer" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="requestDRParameters">
+		<xs:sequence>
+			<xs:element name="DR_ID" type="xs:string" minOccurs="0"/>
+			<xs:element name="inputFieldType" type="xs:string" minOccurs="0"/>
+			<xs:element name="inputFieldSimpleValue" type="xs:string" minOccurs="0"/>
+			<xs:element name="inputFieldPaymentValue" type="payment" minOccurs="0"/>
+			<xs:element name="inputFieldCoordinatesValue" type="coordinates" minOccurs="0"/>				
+			<xs:element name="additionalAttachment" type="xs:base64Binary" minOccurs="0"/>
+			<xs:element name="additionalAttachmentFileName" type="xs:string" minOccurs="0"/>		
+			<xs:element name="additionalComments" type="xs:string" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="payment">	
+		<xs:sequence>
+			<xs:element name="paymentMethodNumber" type="xs:string" minOccurs="0"/>
+			<xs:element name="paymentAmount" type="xs:string" minOccurs="0"/>
+			<xs:element name="paymentDate" type="xs:dateTime" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="coordinates">
+		<xs:sequence>
+			<xs:element name="latitude" type="xs:string" minOccurs="0"/>
+			<xs:element name="longitude" type="xs:string" minOccurs="0"/>
+			<xs:element name="mapDatum" type="xs:string" minOccurs="0"/>
+			<xs:element name="azimuth" type="xs:string" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+</xs:schema>

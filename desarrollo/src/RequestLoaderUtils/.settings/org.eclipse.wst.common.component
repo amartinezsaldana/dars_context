@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+    <wb-module deploy-name="RequestLoaderUtils">
+        <wb-resource deploy-path="/" source-path="/WebContent" tag="defaultRootSource"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/src"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/configLogs"/>
+        <dependent-module archiveName="AuditBeanLayer.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/AuditBeanLayer/AuditBeanLayer">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="FrontDAPI.war" deploy-path="/WEB-INF/lib" handle="module:/resource/FrontDAPI/FrontDAPI">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="DwmsConfig.war" deploy-path="/WEB-INF/lib" handle="module:/resource/DwmsConfig/DwmsConfig">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="AuditDAOLayer.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/AuditDAOLayer/AuditDAOLayer">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="AuditModule.war" deploy-path="/WEB-INF/lib" handle="module:/resource/AuditModule/AuditModule">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="AuditManagerLayer.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/AuditManagerLayer/AuditManagerLayer">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="RdhiFileTools.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/RdhiFileTools/RdhiFileTools">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="UserManagerLayer.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/UserManagerLayer/UserManagerLayer">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="RdhiTools.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/RdhiTools/RdhiTools">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="RdhiHistoricalFlowState.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/RdhiHistoricalFlowState/RdhiHistoricalFlowState">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="UserManagementModule.war" deploy-path="/WEB-INF/lib" handle="module:/resource/UserManagementModule/UserManagementModule">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="RdhiManagerLayer.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/RdhiManagerControlLayer/RdhiManagerControlLayer">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="RdhiDaoLayer.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/RdhiDaoControlLayer/RdhiDaoControlLayer">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="RdhiBeanLayer.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/RdhiBeanControlLayer/RdhiBeanControlLayer">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <property name="java-output-path" value="/RequestLoaderUtils/build/classes"/>
+        <property name="context-root" value="RequestLoaderUtils"/>
+    </wb-module>
+</project-modules>

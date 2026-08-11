@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="HI1_INTEGRATION_MESSAGES" directorySegmentName="seg_1" id="C3A0E557-5D7A-89EF-3516-6B340428EA2E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:11 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="MC_MESSAGE" id="03EC5082-D550-B25B-AF84-DEB8FF9ECEA3">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="HI1_INTEGRATION_MESSAGES_PK_ID" id="30D82575-9EA1-FCDC-5F28-6DED4A888D15">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="REQUEST_INTEGRATION_ID" id="B6F6CE91-0CF3-841B-4E2B-7C30E18B3B4D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CSP_MESSAGE" id="C0BA275C-437E-3049-5CD8-567230E8EC47">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="WMS_MESSAGE" id="DBB44F2E-C662-2916-299A-81D9D078A355">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:21 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="HI1_INTEGRATION_MESSAGES_PK_ID" id="8D9F9E90-8C5C-6AC9-1EF4-C38C957A2E4B">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:34 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="REQUEST_INTEGRATION_PK_ID" id="EE858ADF-F513-D0AE-4174-E610586858D5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="HI1_INTEGRATION_MESSAGES_PK_ID" id="47289A64-0B24-2276-2F89-66C74398FC24">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:43 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>8D9F9E90-8C5C-6AC9-1EF4-C38C957A2E4B</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

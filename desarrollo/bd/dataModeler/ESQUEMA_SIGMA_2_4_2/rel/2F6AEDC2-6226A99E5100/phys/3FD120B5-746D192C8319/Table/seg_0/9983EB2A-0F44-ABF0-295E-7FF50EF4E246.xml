@@ -1,0 +1,68 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="INPUT_FIELD_COORDINATES" directorySegmentName="seg_0" id="9983EB2A-0F44-ABF0-295E-7FF50EF4E246">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:12 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LONGITUDE" id="0EF2C0AB-C265-53A2-10C9-7B01087D27EA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:25 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_COORD_ID" id="46E65233-E605-A5CC-056F-25A6EC052A94">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:24 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LATITUDE" id="98B5B3DE-589D-FD09-2AF1-2F7A23F567D0">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:25 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="INPUT_FIELD_TYPE_ID" id="A1DEF9F2-A8A8-909F-2BF6-90DA3DDB81DA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:24 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AZIMUTH" id="C412C86A-3364-5F0D-026B-5F83A3C9B10D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:25 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MAP_DATUM" id="CB87229C-345F-A852-EAAB-6D3ED45613AB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:25 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="INPUT_FIELD_UTM_COORD_PK" id="ED30979F-7620-0EDB-1C8D-536534B31200">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:34 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="INPUT_FIELD_UTM_COORD_PK" id="5BEB5CA2-C7BF-132B-34BC-D46350F8E5EF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:45 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>ED30979F-7620-0EDB-1C8D-536534B31200</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

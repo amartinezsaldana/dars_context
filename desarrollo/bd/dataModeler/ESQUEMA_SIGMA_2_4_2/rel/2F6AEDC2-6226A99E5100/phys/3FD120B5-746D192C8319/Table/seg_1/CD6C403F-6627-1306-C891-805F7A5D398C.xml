@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="PREALTAS" directorySegmentName="seg_1" id="CD6C403F-6627-1306-C891-805F7A5D398C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:13 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>22AC59D0-0D9B-CD1C-AC3B-DA2FA1EFA6C0</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="EDITING_USER_NAME" id="0CCFA8BD-9E9F-D184-02AE-92EF936037AD">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:28 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PREALTA_STATE_NAME" id="52CE958B-6499-2C87-6A20-C50D7ACFC70F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:28 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_GRUPO" id="7A3EFA81-ACA5-A7DA-275D-66F8DFB88E9C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:28 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AD_H_NODE_ID" id="875DC194-4BE3-0ED5-8D90-276846FFD739">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:28 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CREATION_DATE" id="8B130D11-33E2-C1CD-2C6E-83DD96371197">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:28 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PREALTA_PK_ID" id="B82E72B7-1BF6-11E4-6D13-EC8BC96DACE5">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:28 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CSP_ID" id="BA8DE8E2-BD4A-6AAA-7B52-43F4C02C9BC6">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:28 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PREALTA_ID" id="C9AE8A5C-818D-8414-96BD-1FC9DAD9E494">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:28 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PREALTAS_PK" id="68E312E9-1915-ED6F-574C-943E4F528460">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:35 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_AD_H_NODE_ID_PRE" id="59A953D0-98A5-BFA0-52EE-A87690B4942A">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:54 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PREALTAS_PK" id="3F1B2D78-9248-B82F-9781-609D26C06793">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:48 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<segment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</segment>
+<tableSpace>58DB4076-D802-0AE0-CD13-56D3A1F3883E</tableSpace>
+<existingIndex>68E312E9-1915-ED6F-574C-943E4F528460</existingIndex>
+<indexSegment>D403F482-B898-A6E8-8DA6-5C2ED6EC3CCB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

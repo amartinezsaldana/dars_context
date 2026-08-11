@@ -1,0 +1,139 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7B250EFE-37D3-481F-A974-F343C44E0C0C" name="LC006_PERMISSIONS">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>LC006_PERMISSIONS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:04 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC006_USER_ID" id="D997F9A9-6E74-72CA-EF6A-05A1C7DEA4FC">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC006_PERMISSIONS</sourceObjSchema>
+<sourceObjName>LC006_USER_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9BB942B2-959F-EDBA-F47B-CFB0405A220B" referredColumn="9C08BEAC-D2B2-793C-4BC1-430E8363AF5F"/>
+</associations>
+</Column>
+<Column name="LC006_LC003_ID" id="16AB13EC-8CBF-142C-CC59-ED73E4D1FDE7">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC006_PERMISSIONS</sourceObjSchema>
+<sourceObjName>LC006_LC003_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5567AE1C-7D60-614D-23A3-6CC2E00C3DE7" referredColumn="33E0B3FE-3C2D-9028-2D2C-69721C785A6F"/>
+</associations>
+</Column>
+<Column name="LC006_VISIBILITY" id="7C583509-11EA-FE05-F5D7-00F01C9914FF">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>LC006_PERMISSIONS</sourceObjSchema>
+<sourceObjName>LC006_VISIBILITY</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:07 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="364642D1-BA98-57DB-4F1C-630378EC1740" name="PK_LC006">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_LC006</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:15 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D997F9A9-6E74-72CA-EF6A-05A1C7DEA4FC"/>
+<colUsage columnID="16AB13EC-8CBF-142C-CC59-ED73E4D1FDE7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FA5EBE2C-374E-D402-FEC0-F6D53C91AAF4" name="IDX_LC006">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>IDX_LC006</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="16AB13EC-8CBF-142C-CC59-ED73E4D1FDE7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1475D6A8-439F-80F3-BD9A-2A58B8967544" name="IDX_LC006V1">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>IDX_LC006V1</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D997F9A9-6E74-72CA-EF6A-05A1C7DEA4FC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CCF0B5CD-2FF5-D2CA-464F-83391E461351" name="PK_LC006">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_LC006</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:11 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D997F9A9-6E74-72CA-EF6A-05A1C7DEA4FC"/>
+<colUsage columnID="16AB13EC-8CBF-142C-CC59-ED73E4D1FDE7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BE025AB1-5D72-0A1D-8D82-F97FCBEA6E36" name="FK_LC006_LC003">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="16AB13EC-8CBF-142C-CC59-ED73E4D1FDE7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="241B067A-F556-7883-93D2-58258A792AD9" name="FK_LC006_USERS">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D997F9A9-6E74-72CA-EF6A-05A1C7DEA4FC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="FILES_WITH_ACK_TRIGGER" directorySegmentName="seg_0" id="C04838A1-E819-E978-FF22-5CA9E4B084EE">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>FILES_WITH_ACK_TRIGGER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.FILENAME_ID is null or :NEW.FILENAME_ID = &apos;0&apos;) then &lt;br/&gt;    :new.FILENAME_ID := FILES_WITH_ACK_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>48F71591-2C1D-B3CB-674F-B7FC40A08049</table>
+</TriggerOraclev10g>

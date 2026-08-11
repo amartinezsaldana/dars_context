@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="DATA_CATEGORIES_TRG_AI" directorySegmentName="seg_0" id="D2180D4F-535C-EFB8-6C5B-30D1D3BD934A">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>DATA_CATEGORIES_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.DATA_CATEGORY_ID is null or :NEW.DATA_CATEGORY_ID = &apos;0&apos;) then &lt;br/&gt;    :new.DATA_CATEGORY_ID := DATA_CATEGORIES_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>51065435-7559-E817-90C8-6EF84286E4CE</table>
+</TriggerOraclev10g>

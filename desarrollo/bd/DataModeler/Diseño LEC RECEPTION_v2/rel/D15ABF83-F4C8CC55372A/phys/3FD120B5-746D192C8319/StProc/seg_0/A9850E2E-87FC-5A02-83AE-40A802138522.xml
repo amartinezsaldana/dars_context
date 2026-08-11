@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StoredProcedureOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.StoredProcedureOraclev10g" name="INSERT_RSP_WARRANT" directorySegmentName="seg_0" id="A9850E2E-87FC-5A02-83AE-40A802138522">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>INSERT_RSP_WARRANT</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:22 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<source>CREATE OR REPLACE PROCEDURE DWMS_RSP_CONTROL_DESA_USER.INSERT_RSP_WARRANT (P_WARRANT_ID_XML IN VARCHAR2,P_CREATION_DATE IN VARCHAR2, P_WARRANT_ATTACH_ID IN NUMBER ,P_PROCEDURE_TYPE_ID IN NUMBER,P_PROCEDURE_NUMBER IN VARCHAR2, P_WARRANT_ID OUT INT )&lt;br/&gt;IS&lt;br/&gt;lock_id             number := 7890;&lt;br/&gt;l_Lock_Status       number;&lt;br/&gt;b_release_on_commit boolean := true;&lt;br/&gt;/*last_warrant_id_xml VARCHAR2(200);&lt;br/&gt;new_warrant_id_xml VARCHAR2(200);*/&lt;br/&gt;PRAGMA AUTONOMOUS_TRANSACTION;  &lt;br/&gt;BEGIN&lt;br/&gt;l_Lock_Status:= dbms_lock.request&lt;br/&gt;     (id               =&gt;lock_id&lt;br/&gt;      ,lockmode         =&gt;dbms_lock.x_mode&lt;br/&gt;      ,release_on_commit=&gt; TRUE);&lt;br/&gt;  &lt;br/&gt;  INSERT INTO WARRANTS (WARRANT_ID_XML, WARRANT_CREATION_DATE, WARRANT_ATTACHMENT_ID, PROCEDURE_TYPE_ID, PROCEDURE_NUMBER) &lt;br/&gt;  VALUES (P_WARRANT_ID_XML, P_CREATION_DATE, P_WARRANT_ATTACH_ID, P_PROCEDURE_TYPE_ID, P_PROCEDURE_NUMBER)&lt;br/&gt;  RETURNING WARRANT_PK_ID INTO P_WARRANT_ID; &lt;br/&gt;  COMMIT;&lt;br/&gt;&lt;br/&gt;EXCEPTION &lt;br/&gt;WHEN OTHERS THEN&lt;br/&gt;  /*Liberamos el lock si nos devuelve un 0 ( Success)*/&lt;br/&gt;  ROLLBACK;&lt;br/&gt;  IF dbms_lock.release(id =&gt; lock_id) &gt; 0&lt;br/&gt;    THEN&lt;br/&gt;      raise_application_error(-20000, &apos;Cannot release lock&apos;);&lt;br/&gt;  END IF; &lt;br/&gt;END;</source>
+</StoredProcedureOraclev10g>

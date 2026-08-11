@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="ROLE_ACTION_PERMISSIONS_TRG_AI" directorySegmentName="seg_0" id="808E7AAC-7FAD-F948-0BFD-BCA9239D9DD9">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.ROLE_ACTION_PERMISSION_ID is null or :NEW.ROLE_ACTION_PERMISSION_ID = &apos;0&apos;) then &lt;br&gt;    :new.ROLE_ACTION_PERMISSION_ID := ROLE_ACTION_PERMISSIONS_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>F2F3A302-3376-3F7B-6B3B-F3EB2053D4F1</table>
+</TriggerOraclev10g>

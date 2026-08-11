@@ -1,0 +1,115 @@
+{
+  "name": "mfe-incidents-management",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/incidents-management/src",
+  "prefix": "app",
+  "generators": {
+    "@schematics/angular:component": {
+      "style": "scss"
+    }
+  },
+  "targets": {
+    "build": {
+      "executor": "@nx/angular:webpack-browser",
+      "options": {
+        "outputPath": "dist/incidents-management",
+        "index": "apps/incidents-management/src/index.html",
+        "polyfills": [
+          "zone.js"
+        ],
+        "tsConfig": "apps/incidents-management/tsconfig.app.json",
+        "inlineStyleLanguage": "scss",
+        "assets": [
+          "apps/incidents-management/src/favicon.ico",
+          "apps/incidents-management/src/assets",
+          {
+            "input": "libs/shared-assets/src/mocks",
+            "glob": "**/*",
+            "output": "assets/mocks"
+          }
+        ],
+        "styles": [
+          "libs/theme/src/lib/variants/_active.less",
+          "apps/incidents-management/src/styles.scss"
+        ],
+        "scripts": [],
+        "main": "apps/incidents-management/src/main.ts",
+        "commonChunk": false,
+        "customWebpackConfig": {
+          "path": "apps/incidents-management/webpack.config.ts"
+        }
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "10mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all",
+          "customWebpackConfig": {
+            "path": "apps/incidents-management/webpack.prod.config.ts"
+          }
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true
+        }
+      },
+      "defaultConfiguration": "production",
+      "outputs": [
+        "{options.outputPath}"
+      ]
+    },
+    "serve": {
+      "executor": "@nx/angular:module-federation-dev-server",
+      "configurations": {
+        "production": {
+          "buildTarget": "mfe-incidents-management:build:production"
+        },
+        "development": {
+          "buildTarget": "mfe-incidents-management:build:development"
+        }
+      },
+      "defaultConfiguration": "development",
+      "options": {
+        "port": 4401,
+        "publicHost": "http://localhost:4401",
+        "proxyConfig": "proxy.conf.json"
+      }
+    },
+    "extract-i18n": {
+      "executor": "ngx-build-plus:extract-i18n",
+      "options": {
+        "buildTarget": "mfe-incidents-management:build"
+      }
+    },
+    "serve-static": {
+      "continuous": true,
+      "executor": "@nx/web:file-server",
+      "defaultConfiguration": "production",
+      "options": {
+        "buildTarget": "mfe-incidents-management:build",
+        "port": 4401,
+        "watch": false
+      },
+      "configurations": {
+        "development": {
+          "buildTarget": "mfe-incidents-management:build:development"
+        },
+        "production": {
+          "buildTarget": "mfe-incidents-management:build:production"
+        }
+      }
+    }
+  }
+}

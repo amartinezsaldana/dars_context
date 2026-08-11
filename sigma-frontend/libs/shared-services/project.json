@@ -1,0 +1,24 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "shared-services",
+  "projectType": "library",
+  "sourceRoot": "libs/shared-services",
+  "prefix": "lib",
+  "targets": {
+    "build": {
+      "executor": "@nx/angular:ng-packagr-lite",
+      "options": {
+        "project": "libs/shared-services/ng-package.json"
+      },
+      "configurations": {
+        "production": {
+          "tsConfig": "libs/shared-services/tsconfig.lib.json"
+        },
+        "development": {
+          "tsConfig": "libs/shared-services/tsconfig.lib.json"
+        }
+      },
+      "defaultConfiguration": "production"
+    }
+  }
+}

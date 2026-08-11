@@ -1,0 +1,506 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="16EC9EBF-2EB0-2DB4-36CC-84FFF1BD8F9D" schemaObject="4720C69C-D35F-6E8A-0248-1F333711455D" name="V001_LECRIM_REQUESTS">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>V001_LECRIM_REQUESTS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<userDefined>true</userDefined>
+<userDefinedSQL>CREATE OR REPLACE VIEW V001_LECRIM_REQUESTS&lt;br/&gt;AS &lt;br/&gt;SELECT&lt;br/&gt;        LC003_REQUESTS.LC003_ID,&lt;br/&gt;        LC003_REQUESTS.LC003_LEC_NUMBER,&lt;br/&gt;        /*USUARIO CREADOR*/&lt;br/&gt;        LC003_REQUESTS.LC003_HI_STATE_ID,&lt;br/&gt;        LC003_REQUESTS.LC003_CREATION_DATE,&lt;br/&gt;        LC003_REQUESTS.LC003_FLOW_STATE_ID,&lt;br/&gt;        LC003_REQUESTS.LC003_START_DATE,&lt;br/&gt;        LC003_REQUESTS.LC003_END_DATE,&lt;br/&gt;		LC003_REQUESTS.LC003_IS_DELETED,&lt;br/&gt;        LC002_OFICIOS.LC002_OFICIO_XML_ID,&lt;br/&gt;        LC002_OFICIOS.LC002_PROC_NUMBER,&lt;br/&gt;        LC019_IN_FIELD_CORE.LC019_IN_FIELD_VALUE,&lt;br/&gt;        LC019_IN_FIELD_CORE.LC019_IN_FIELD_SHOW,&lt;br/&gt;        CSPS.CSP_SHOW,&lt;br/&gt;        AD_HIERARCHY_NODES.COD_H_NODE_STR,&lt;br/&gt;        INPUT_FIELD_TYPES.IN_FIELD_TYPE_VALUE,&lt;br/&gt;        PRIORITIES.PRIORITY_ID,&lt;br/&gt;        PRIORITIES.PRIORITY_DESC,&lt;br/&gt;		AD_USERS.USER_CODE&lt;br/&gt;    FROM&lt;br/&gt;        LC003_REQUESTS&lt;br/&gt;        INNER JOIN LC019_IN_FIELD_CORE ON LC003_REQUESTS.LC003_ID = LC019_IN_FIELD_CORE.LC019_LC003_ID&lt;br/&gt;        INNER JOIN LC002_OFICIOS ON LC003_REQUESTS.LC003_LC002_ID = LC002_OFICIOS.LC002_ID&lt;br/&gt;        INNER JOIN CSPS ON LC002_OFICIOS.LC002_CSP_ID = CSPS.CSP_ID&lt;br/&gt;        INNER JOIN AD_HIERARCHY_NODES ON LC003_REQUESTS.LC003_AD_H_NODE_ID = AD_HIERARCHY_NODES.AD_H_NODE_PK_ID&lt;br/&gt;        INNER JOIN LC009_CATALOGUE ON LC003_REQUESTS.LC003_LC009_ID = LC009_ID&lt;br/&gt;        INNER JOIN INPUT_FIELD_TYPES ON LC009_CATALOGUE.LC009_IN_FIELD_TYP_ID = INPUT_FIELD_TYPES.IN_FIELD_TYPE_ID&lt;br/&gt;        INNER JOIN PRIORITIES ON LC003_REQUESTS.LC003_PRIORITY_ID = PRIORITIES.PRIORITY_ID&lt;br/&gt;		INNER JOIN AD_USERS ON LC003_REQUESTS.LC003_CREATE_USER = AD_USERS.AD_USER_PK_ID</userDefinedSQL>
+<parsed>true</parsed>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC003_ID" id="ADB74860-A55E-0993-F729-9B323AB0899B">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC003_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC003_ID</alias>
+<dataType>VARCHAR2 (30 CHAR)</dataType>
+<headerAlias>LC003_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>A7FFC641-8055-BF88-C367-6513D2769F05</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC003_LEC_NUMBER" id="848453F8-1017-88F5-5E8F-861547C8157B">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC003_LEC_NUMBER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC003_LEC_NUMBER</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>LC003_LEC_NUMBER</headerAlias>
+<reference>false</reference>
+<referencedColumn>DD4A7B3C-9B55-E115-55FF-183252FA45B9</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC003_HI_STATE_ID" id="B2E3D651-BDAB-5857-007D-3B04E36D2B98">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC003_HI_STATE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC003_HI_STATE_ID</alias>
+<dataType>TIMESTAMP WITH TIME ZONE</dataType>
+<headerAlias>LC003_HI_STATE_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>31815100-4C61-798E-63DB-DA31764621DF</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC003_CREATION_DATE" id="3DD78142-BEEC-EDD6-91EC-87E6388F2392">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC003_CREATION_DATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC003_CREATION_DATE</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>LC003_CREATION_DATE</headerAlias>
+<reference>false</reference>
+<referencedColumn>2FA3D08F-BD70-9350-67D0-B4817D11AAC4</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC003_FLOW_STATE_ID" id="1A6AD7CB-12B1-93BC-98CC-0C96EB586256">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC003_FLOW_STATE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC003_FLOW_STATE_ID</alias>
+<dataType>TIMESTAMP WITH TIME ZONE</dataType>
+<headerAlias>LC003_FLOW_STATE_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>47D20706-6DC7-AB02-D173-0688B67CE1DF</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC003_START_DATE" id="C249DD77-6C3A-A0DD-3F99-EFE3447DB632">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC003_START_DATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC003_START_DATE</alias>
+<dataType>TIMESTAMP WITH TIME ZONE</dataType>
+<headerAlias>LC003_START_DATE</headerAlias>
+<reference>false</reference>
+<referencedColumn>B6F5D46E-AE23-C49F-EDD8-1C4F2FE893B7</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC003_END_DATE" id="A368B637-6B6F-5826-E590-7CBC99C0A864">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC003_END_DATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC003_END_DATE</alias>
+<dataType>NUMBER (1)</dataType>
+<headerAlias>LC003_END_DATE</headerAlias>
+<reference>false</reference>
+<referencedColumn>05B44D27-DADE-DA7A-54C2-ADC0579CBAD9</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC003_IS_DELETED" id="BB5BF597-6EF9-7351-73FF-FB2929A38D3E">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC003_IS_DELETED</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC003_IS_DELETED</alias>
+<dataType>VARCHAR2 (30 CHAR)</dataType>
+<headerAlias>LC003_IS_DELETED</headerAlias>
+<reference>false</reference>
+<referencedColumn>D53AFCFB-FDA5-E69C-1F3B-6C6BE24D21F7</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC002_OFICIO_XML_ID" id="01EDFEF3-375F-56FB-CEBD-F5CA08F9645B">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC002_OFICIO_XML_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC002_OFICIO_XML_ID</alias>
+<dataType>VARCHAR2 (30 CHAR)</dataType>
+<headerAlias>LC002_OFICIO_XML_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>372160A2-B68D-F7F3-B294-03B3AD7C366D</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC002_PROC_NUMBER" id="4EA26F7E-8F65-CDD6-0D73-761FE3EA35F3">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC002_PROC_NUMBER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC002_PROC_NUMBER</alias>
+<dataType>VARCHAR2 (500 CHAR)</dataType>
+<headerAlias>LC002_PROC_NUMBER</headerAlias>
+<reference>false</reference>
+<referencedColumn>1EF8B8D0-E40D-35E5-14F3-C82E8E11B456</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC019_IN_FIELD_VALUE" id="16C948E8-84C8-B031-F0D9-6BB870EC611C">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC019_IN_FIELD_VALUE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC019_IN_FIELD_VALUE</alias>
+<dataType>VARCHAR2 (500 CHAR)</dataType>
+<headerAlias>LC019_IN_FIELD_VALUE</headerAlias>
+<reference>false</reference>
+<referencedColumn>338EFD60-069B-B0D9-D50A-EF3E97EE3482</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="LC019_IN_FIELD_SHOW" id="48BE72D0-A16B-EF10-0076-3E084B24CE4F">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>LC019_IN_FIELD_SHOW</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>LC019_IN_FIELD_SHOW</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>LC019_IN_FIELD_SHOW</headerAlias>
+<reference>false</reference>
+<referencedColumn>CD5222E4-E8C4-7301-62DD-C4595E693855</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_SHOW" id="DAB21A3A-D87E-57E2-E4E2-5BCF416972DB">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>CSP_SHOW</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_SHOW</alias>
+<dataType>VARCHAR2 (500 CHAR)</dataType>
+<headerAlias>CSP_SHOW</headerAlias>
+<reference>false</reference>
+<referencedColumn>85BC191F-5F59-7656-2D69-88F0545088E2</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="COD_H_NODE_STR" id="817C6FD3-72C5-2D4B-BEA2-7CBAD61075C8">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>COD_H_NODE_STR</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>COD_H_NODE_STR</alias>
+<dataType>VARCHAR2 (50 CHAR)</dataType>
+<headerAlias>COD_H_NODE_STR</headerAlias>
+<reference>false</reference>
+<referencedColumn>2A1FA0C2-D04B-FF32-5F6C-1ECD087761E0</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="IN_FIELD_TYPE_VALUE" id="AA3909A2-7C9D-EC51-34BC-C6F5950811D8">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>IN_FIELD_TYPE_VALUE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>IN_FIELD_TYPE_VALUE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>IN_FIELD_TYPE_VALUE</headerAlias>
+<reference>false</reference>
+<referencedColumn>C6554AF7-69BC-2F58-7582-2FDA6843D052</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PRIORITY_ID" id="3791F3E2-6DCF-82D3-CD5D-17C6AD699481">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>PRIORITY_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PRIORITY_ID</alias>
+<dataType>VARCHAR2 (100 CHAR)</dataType>
+<headerAlias>PRIORITY_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>E1C1BEFC-ED18-1AB6-C1E8-FF4E8E6133F6</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PRIORITY_DESC" id="0AD456BF-8F42-F3CB-7E24-D4CEC5CADE9A">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>PRIORITY_DESC</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PRIORITY_DESC</alias>
+<dataType>NUMBER (19)</dataType>
+<headerAlias>PRIORITY_DESC</headerAlias>
+<reference>false</reference>
+<referencedColumn>C13D1395-EB84-C24E-53F9-24E7AC1AF90B</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="USER_CODE" id="BC143549-9F18-D6BB-E179-F9D7B4142FBF">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>V001_LECRIM_REQUESTS</sourceObjSchema>
+<sourceObjName>USER_CODE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>USER_CODE</alias>
+<dataType>NUMBER (19)</dataType>
+<headerAlias>USER_CODE</headerAlias>
+<reference>false</reference>
+<referencedColumn>781D9411-C7EA-D6CA-C64E-B01B0BCABF47</referencedColumn>
+</viewElement>
+</viewElements>
+<usedObjects>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="A7FFC641-8055-BF88-C367-6513D2769F05">
+<columnName>LC003_LEC_NUMBER</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="DD4A7B3C-9B55-E115-55FF-183252FA45B9">
+<columnName>LC003_HI_STATE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="31815100-4C61-798E-63DB-DA31764621DF">
+<columnName>LC003_CREATION_DATE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="2FA3D08F-BD70-9350-67D0-B4817D11AAC4">
+<columnName>LC003_FLOW_STATE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="47D20706-6DC7-AB02-D173-0688B67CE1DF">
+<columnName>LC003_START_DATE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="B6F5D46E-AE23-C49F-EDD8-1C4F2FE893B7">
+<columnName>LC003_END_DATE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="05B44D27-DADE-DA7A-54C2-ADC0579CBAD9">
+<columnName>LC003_IS_DELETED</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D53AFCFB-FDA5-E69C-1F3B-6C6BE24D21F7">
+<columnName>LC002_OFICIO_XML_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC002_OFICIOS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="372160A2-B68D-F7F3-B294-03B3AD7C366D">
+<columnName>LC002_PROC_NUMBER</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC002_OFICIOS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="1EF8B8D0-E40D-35E5-14F3-C82E8E11B456">
+<columnName>LC019_IN_FIELD_VALUE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC019_IN_FIELD_CORE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="338EFD60-069B-B0D9-D50A-EF3E97EE3482">
+<columnName>LC019_IN_FIELD_SHOW</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC019_IN_FIELD_CORE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="CD5222E4-E8C4-7301-62DD-C4595E693855">
+<columnName>CSP_SHOW</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="85BC191F-5F59-7656-2D69-88F0545088E2">
+<columnName>COD_H_NODE_STR</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>AD_HIERARCHY_NODES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="2A1FA0C2-D04B-FF32-5F6C-1ECD087761E0">
+<columnName>IN_FIELD_TYPE_VALUE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>INPUT_FIELD_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C6554AF7-69BC-2F58-7582-2FDA6843D052">
+<columnName>PRIORITY_DESC</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>PRIORITIES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="E1C1BEFC-ED18-1AB6-C1E8-FF4E8E6133F6">
+<columnName>USER_CODE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>AD_USERS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="77AB52E2-55F8-5FEE-5CD0-CDF7E3E75952">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="54D9F649-AB71-D771-E6BF-EEF63778A342">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC019_IN_FIELD_CORE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C13D1395-EB84-C24E-53F9-24E7AC1AF90B">
+<columnName>LC003_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="781D9411-C7EA-D6CA-C64E-B01B0BCABF47">
+<columnName>LC019_LC003_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC019_IN_FIELD_CORE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D60FD9BE-811E-CE09-12D3-50FE2B1CA464">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC002_OFICIOS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="BE2C515B-53DA-8B32-FF5B-042188B05927">
+<columnName>LC003_LC002_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="5DE218B8-70A1-7B5B-8748-3952F2805CEC">
+<columnName>LC002_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC002_OFICIOS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D439B61D-445D-51CC-F890-E2540AA9A49E">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D2E112D2-8579-330E-E474-B1D19626C3C7">
+<columnName>LC002_CSP_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC002_OFICIOS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="EB1262CA-4ADF-3FE9-CCC0-376FEDBC3C6C">
+<columnName>CSP_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="BFEB3954-75A2-B2B5-09E2-30FCBBCA6B5F">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>AD_HIERARCHY_NODES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="312BD79F-CAA1-24FA-DE72-B966181890A5">
+<columnName>LC003_AD_H_NODE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="232F11E6-6010-695F-975A-EBD60390114B">
+<columnName>AD_H_NODE_PK_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>AD_HIERARCHY_NODES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="092DBD4B-75D8-1258-3BC6-DD2047F9AE04">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC009_CATALOGUE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="4A0F29D3-51CF-F491-0463-2864D201FAE6">
+<columnName>LC003_LC009_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C54CB84F-84E5-FC3D-723E-57EC810D82DC">
+<columnName>LC009_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC009_CATALOGUE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D860FF9F-CFCB-8454-8EB5-1A1956D0C930">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>INPUT_FIELD_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="6B2825E4-0A73-E782-5176-DF1B71377A06">
+<columnName>LC009_IN_FIELD_TYP_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC009_CATALOGUE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="03D78F9E-A797-1827-B76F-FBE600AEB6E2">
+<columnName>IN_FIELD_TYPE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>INPUT_FIELD_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="1AC4A592-D7F8-720A-EECA-D0B7D87C4870">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>PRIORITIES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="9CA2978D-FF63-4E1B-EA16-83E88F9ECFF2">
+<columnName>LC003_PRIORITY_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="8D39DC43-004D-454D-D2E0-FCFF1B74023E">
+<columnName>PRIORITY_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>PRIORITIES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D2495D9D-5A1E-CE9A-DDD5-6086601B33B2">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>AD_USERS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="BF273F84-E9B4-C594-5AFE-E55A6C17B55C">
+<columnName>LC003_CREATE_USER</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>LC003_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="FA33E0BE-8699-FE4B-80EF-34BDFA3F3D5E">
+<columnName>AD_USER_PK_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>AD_USERS</tableName>
+</UsedObject>
+</usedObjects>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.ViewIndex">
+<ind_PK_UK id="CDA8AD82-E0DF-998F-146B-A4CEC0F566A9" name="PK_V001">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PK_V001</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:30 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="ADB74860-A55E-0993-F729-9B323AB0899B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</TableView>

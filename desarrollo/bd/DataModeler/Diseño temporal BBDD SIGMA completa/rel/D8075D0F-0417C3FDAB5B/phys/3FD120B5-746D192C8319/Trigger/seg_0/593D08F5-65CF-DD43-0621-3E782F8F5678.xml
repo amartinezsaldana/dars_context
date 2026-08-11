@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="INFO_PATH_TRG_AI" directorySegmentName="seg_0" id="593D08F5-65CF-DD43-0621-3E782F8F5678">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.INFO_PATH_ID  is null or :NEW.INFO_PATH_ID  = &apos;0&apos;) then &lt;br&gt;    :new.INFO_PATH_ID  := INFO_PATH_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>9B6911FE-F223-56E6-81FB-5835320F84C0</table>
+</TriggerOraclev10g>

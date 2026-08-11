@@ -1,0 +1,102 @@
+/* You can add global styles to this file, and also import other style files */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+legend {
+  @apply text-lg font-semibold;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+  align-items: first baseline;
+
+  &.columns-2 {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  &.columns-3 {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  &.columns-4 {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .ant-form-item {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.report-label {
+  font-weight: 600;
+  width: 220px;
+  overflow-wrap: break-word;
+  white-space: normal;
+
+  text-align: left;
+}
+
+.report-item {
+  margin-bottom: 0;
+  align-items: baseline;
+}
+
+button, [type="button"] {
+  background-color: #157fcc;
+}
+
+
+// Sidebar menu
+.sg-wrapper{
+    display: flex;
+    height: 100%;
+}
+
+.sg-sider{
+    position: sticky;
+    top: 0px;
+    align-self: flex-start;
+    overflow: hidden auto;
+    height: 100%;
+    flex: 0 0 250px;
+    max-width: 250px;
+    min-width: 250px;
+    width: 250px;
+    padding: 24px 0;
+}
+.sg-main-content {
+    flex: 1; 
+    overflow: auto;
+    background-color: white;
+}
+
+// // States
+.sg-state {
+  font-size: 16px;
+  display: flex; 
+  justify-content: center;
+
+  &__success {
+    color: #52c41a;
+  }
+  &__warning {
+    color: #fa8c16;
+  }
+  &__error {
+    color: #f5222d;
+  }
+  &__info {
+    color: #1890ff;
+  }
+  &__default {
+    color: #8c8c8c;
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FunctionOracle class="oracle.dbtools.crest.model.design.storage.oracle.FunctionOracle" name="GET_LAST_EXISTING_REQ_ID" directorySegmentName="seg_0" id="35A5F084-A2A4-2333-700B-91FE65F67BCF">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>GET_LAST_EXISTING_REQ_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:37:08 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<source>CREATE OR REPLACE FUNCTION DWMS_TESTING_USER.GET_LAST_EXISTING_REQ_ID (AUX_REQ_ID_STR IN VARCHAR2 )&lt;br/&gt;  RETURN VARCHAR2 AS &lt;br/&gt;PRAGMA AUTONOMOUS_TRANSACTION;&lt;br/&gt;--------DECLARACION DE VARIABLES---------&lt;br/&gt;compare_date VARCHAR2(200);&lt;br/&gt;compare_request_id VARCHAR2(200);&lt;br/&gt;LAST_REQ_ID VARCHAR2(200);&lt;br/&gt;-----------------------------------------&lt;br/&gt;BEGIN&lt;br/&gt;&lt;br/&gt;-- Vamos a sustituir el REQ_ID que teniamos antes por la nueva cadena de comparacion&lt;br/&gt;select SUBSTR(AUX_REQ_ID_STR, 17, 4) INTO compare_date from DUAL;&lt;br/&gt;select REPLACE(AUX_REQ_ID_STR, compare_date, &apos;%%%%&apos;) INTO compare_request_id from DUAL;&lt;br/&gt;&lt;br/&gt;SELECT DISTINCT REQUEST_ID INTO LAST_REQ_ID FROM(SELECT REQUEST_ID FROM HI1_REQUESTS WHERE REQUEST_ID LIKE compare_request_id ORDER BY REQUEST_ID DESC) WHERE ROWNUM = 1 ORDER BY REQUEST_ID DESC;&lt;br/&gt;--DBMS_OUTPUT.PUT_LINE(&apos;query ejecutada para el LIID&apos; || last_req_number);&lt;br/&gt;--DBMS_OUTPUT.PUT_LINE(&apos;selectOK &apos; || LAST_REQ_ID);&lt;br/&gt;RETURN LAST_REQ_ID;&lt;br/&gt;&lt;br/&gt;EXCEPTION&lt;br/&gt;WHEN NO_DATA_FOUND THEN&lt;br/&gt;&lt;br/&gt;LAST_REQ_ID := AUX_REQ_ID_STR;&lt;br/&gt;--DBMS_OUTPUT.PUT_LINE(&apos;selectKO &apos; || LAST_REQ_ID);&lt;br/&gt;&lt;br/&gt;RETURN LAST_REQ_ID;&lt;br/&gt;&lt;br/&gt;WHEN OTHERS THEN&lt;br/&gt;RAISE;&lt;br/&gt;&lt;br/&gt;END GET_LAST_EXISTING_REQ_ID;</source>
+</FunctionOracle>

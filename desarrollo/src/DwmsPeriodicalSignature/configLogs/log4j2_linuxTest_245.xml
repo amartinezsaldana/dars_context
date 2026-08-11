@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xml>
+<Configuration status="WARN">
+  <Appenders>
+  	<Console name="Console" target="SYSTEM_OUT">
+      <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+    </Console>
+    <RollingFile name="fileInfo" fileName="/nas-dmz/DWMS/LOGS/TOMCAT/DWMS_SIGNATURE/dwmsSignatureInfoLog.log"  filePattern="/nas-dmz/DWMS/LOGS/TOMCAT/DWMS_SIGNATURE/backupInfo/%d{yyyy}/%d{MM}/dwmsSignatureInfoLog_%d{yyyy-MM-dd}.log">
+      <PatternLayout>
+        <Pattern>>> %d{dd/MM/yyyy HH:mm:ss} %p [%X{USERID}--%X{USERNAME}] %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>  
+            <SizeBasedTriggeringPolicy size="2mb" />
+      </Policies>      
+    </RollingFile>
+    <RollingFile name="fileError" fileName="/nas-dmz/DWMS/LOGS/TOMCAT/DWMS_SIGNATURE/dwmsSignatureErrorLog.log"  filePattern="/nas-dmz/DWMS/LOGS/TOMCAT/DWMS_SIGNATURE/backupError/%d{yyyy}/%d{MM}/dwmsSignatureErrorLog_%d{yyyy-MM-dd}.log">
+      <PatternLayout>
+        <Pattern> %d{dd/MM/yyyy HH:mm:ss} %p  [%X{USERID}--%X{USERNAME}] >> Message : %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>   
+            <SizeBasedTriggeringPolicy size="2mb" />
+      </Policies>
+    </RollingFile>
+  </Appenders>
+  <Loggers>
+  	<Root level="DEBUG" additivity="false">
+    </Root>
+	<Logger name = "utilities.Log4jGenerator" additivity="false">
+		<AppenderRef ref="fileInfo" level="ERROR"/>
+		<AppenderRef ref="fileInfo" level="INFO"/>
+		<AppenderRef ref="fileInfo" level="DEBUG"/>
+	</Logger>
+	<Logger name = "utilities.Log4jGeneratorError" additivity="false">
+		<AppenderRef ref="fileError" level="ERROR"/>
+	</Logger>
+  </Loggers>
+</Configuration>

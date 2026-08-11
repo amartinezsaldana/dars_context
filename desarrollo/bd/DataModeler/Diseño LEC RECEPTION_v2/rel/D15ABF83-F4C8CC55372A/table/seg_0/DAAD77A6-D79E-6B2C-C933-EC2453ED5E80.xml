@@ -1,0 +1,187 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DAAD77A6-D79E-6B2C-C933-EC2453ED5E80" name="LC025_RESPONSES">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<ordsAlias>responsesv1</ordsAlias>
+<abbreviation>LC0025</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC025_ID" id="8F33ABF9-D34D-2367-757E-C67ABC976EBB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_LC003_ID" id="BB7C9782-848E-F167-9E59-1B7159E284EA">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_RECEPTION_DATE" id="D62CF7A0-D524-283A-9E08-43BA9EEB13A8">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_STATUS" id="74B555FC-6EB3-9F83-8CCD-BE92BDB9B42F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_DATA_TYPE" id="DF272A15-DFA8-B7DB-5772-2EE36E3D187C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_ADDITIONAL_OTHER_INFO" id="1C7427D0-74C9-5162-4315-AFA0E0512F9C">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_ADDITIONAL_CONTACT_INFO" id="EE406B59-2722-A52E-DB39-A92AC941E851">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_RSP_STATUS_ID" id="BF142C74-4EE4-31F0-21DA-5AA872DB30FB">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_FILENAME" id="A68C36E6-FDE6-1F67-5DE6-6380E76E7B3E">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_FILEPATH" id="40E61B4E-763C-E33B-7FBD-993466E17B94">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC025_LC027_ID" id="B7678C1C-B724-E99E-105D-A465F18C91BF">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 11:04:57 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="69623FD7-70BD-2B80-C56A-3DCC2C5E0E08" referredColumn="86A04DBF-44A5-0532-5C7D-0C1549CF9C5B"/>
+</associations>
+</Column>
+<Column name="LC025_ETSI_TYPE" id="5BACDC55-DF28-94DB-2FAC-70FA291E6241">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-18 15:51:11 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8F4D7C19-056E-FB54-5863-3AB2013239A3" name="PK_LC025">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8F33ABF9-D34D-2367-757E-C67ABC976EBB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="766693EA-6EB7-FD28-08EA-8EAEEA7F4743" name="IDX_LC025">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-14 09:15:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8F33ABF9-D34D-2367-757E-C67ABC976EBB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7E0FFA8B-1F92-748E-BA40-FE905D44DF7E" name="FK_LC025_LC027">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 11:04:57 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B7678C1C-B724-E99E-105D-A465F18C91BF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

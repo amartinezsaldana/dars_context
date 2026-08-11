@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TIPO_07_FACT_Y_PAGO_AI" directorySegmentName="seg_0" id="BBA4A700-DD64-5F2E-199B-7D685453DC2D">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>TIPO_07_FACT_Y_PAGO_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:14 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  if (:NEW.TIPO_07_ID is null or :NEW.TIPO_07_ID = &apos;0&apos;) then     :new.TIPO_07_ID := TIPO_07_FACT_Y_PAGO_SEQ.nextval;  end if;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<table>31DC88A7-B8D6-5B71-2070-21B91BA7DA36</table>
+</TriggerOraclev10g>

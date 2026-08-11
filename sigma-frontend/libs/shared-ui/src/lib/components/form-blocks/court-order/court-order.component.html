@@ -1,0 +1,133 @@
+<nz-card nzBordered="false">
+  <legend nz-typography *ngIf="showTitle">{{title}}</legend>
+  
+  <form
+    [formGroup]="form"
+    (ngSubmit)="onSubmit()"
+    nz-form
+    [nzLayout]="'vertical'"
+    class="form-grid"
+    [ngClass]="'columns-' + columns"
+  >
+    <!-- Provincia -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true" nzFor="provincia">Provincia</nz-form-label>
+      <nz-form-control [nzErrorTip]="'Campo requerido'">
+        <nz-select formControlName="provincia" (ngModelChange)="onProvinciaChange($event)" nzPlaceHolder="Seleccione" nzShowSearch nzAllowClear>
+          <nz-option *ngFor="let provincia of provincias" [nzValue]="provincia.PROVINCE_NAME" [nzLabel]="provincia.PROVINCE_NAME"></nz-option>
+        </nz-select>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Localidad -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true" nzFor="localidad">Localidad</nz-form-label>
+      <nz-form-control [nzErrorTip]="'Campo requerido'">
+        <nz-select formControlName="localidad" (ngModelChange)="onLocalidadChange($event)" nzPlaceHolder="Seleccione" [nzDisabled]="!form.get('provincia')?.value" nzShowSearch nzAllowClear>
+          <nz-option *ngFor="let localidad of localidades" [nzValue]="localidad.TOWN_NAME" [nzLabel]="localidad.TOWN_NAME"></nz-option>
+        </nz-select>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Juzgado -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true" nzFor="juzgado">Juzgado</nz-form-label>
+      <nz-form-control [nzErrorTip]="'Campo requerido'">
+        <nz-select formControlName="juzgado" nzPlaceHolder="Seleccione" [nzDisabled]="!form.get('localidad')?.value" nzShowSearch nzAllowClear>
+          <nz-option *ngFor="let juzgado of juzgados" [nzValue]="juzgado.COURT_SHOW" [nzLabel]="juzgado.COURT_SHOW"></nz-option>
+        </nz-select>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Tipo de procedimiento -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true" nzFor="tipoProcedimiento">Tipo de procedimiento</nz-form-label>
+      <nz-form-control [nzErrorTip]="'Campo requerido'">
+        <nz-select formControlName="tipoProcedimiento" nzPlaceHolder="Seleccione" nzShowSearch nzAllowClear>
+          <nz-option *ngFor="let procedimiento of procedimientos" [nzValue]="procedimiento.PROCEDURE_TYPE_SHOW" [nzLabel]="procedimiento.PROCEDURE_TYPE_SHOW"></nz-option>
+        </nz-select>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Número de procedimiento -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true" nzFor="numeroProcedimiento">
+        Número de procedimiento
+        <i nz-icon nzType="info-circle" nz-tooltip="Número de procedimiento no válido. Debe tener formato N/AAAA y una longitud de entre 6 y 16 caracteres, donde N no puede contener 0 a la izquierda y AAAA debe ser un año entre 2000 y el actual."></i>
+      </nz-form-label>
+      <nz-form-control [nzErrorTip]="'Formato inválido'">
+        <input nz-input formControlName="numeroProcedimiento" />
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Operadora -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true" nzFor="operadora">Operadora</nz-form-label>
+      <nz-form-control [nzErrorTip]="'Campo requerido'">
+        <nz-select formControlName="operadora" nzPlaceHolder="Seleccione" nzShowSearch nzAllowClear>
+          <nz-option *ngFor="let operadora of operadoras" [nzValue]="operadora.CSP_SHOW" [nzLabel]="operadora.CSP_SHOW"></nz-option>
+        </nz-select>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Monitorización -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true" nzFor="monitorizacion">Monitorización</nz-form-label>
+      <nz-form-control [nzErrorTip]="'Campo requerido'">
+        <nz-select formControlName="monitorizacion" nzPlaceHolder="Seleccione" nzShowSearch nzAllowClear>
+          <nz-option *ngFor="let monitorizacion of monitorizaciones" [nzValue]="monitorizacion.SERVICE_SHOW" [nzLabel]="monitorizacion.SERVICE_SHOW"></nz-option>
+        </nz-select>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Fecha del Mandamiento -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true" nzFor="fechaMandamiento">Fecha del Mandamiento</nz-form-label>
+      <nz-form-control [nzErrorTip]="'Campo requerido'">
+        <nz-date-picker formControlName="fechaMandamiento" nzFormat="dd/MM/yyyy"></nz-date-picker>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Número de investigación -->
+    <nz-form-item>
+      <nz-form-label nzFor="niv">N.I.V</nz-form-label>
+      <nz-form-control>
+        <input nz-input formControlName="niv" />
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Adjuntar archivo -->
+    <nz-form-item>
+      <nz-form-label [nzRequired]="true">Adjuntar archivo (PDF)</nz-form-label>
+      <nz-form-control [nzErrorTip]="'Archivo requerido. Solo PDF.'">
+        <nz-upload
+          [nzSize]="'5000'"
+          nzFileType="application/pdf"
+          [(nzFileList)]="fileList"
+          (nzChange)="handleChange($event)"
+          [nzShowUploadList]="false"   
+          [nzMultiple]="false"
+          [nzDisabled]="!isEditable"
+          style="display: flex; gap: 16px;"
+        >
+          <button nz-button>
+            <i nz-icon nzType="upload" ></i>
+            Adjuntar archivo
+          </button>
+        </nz-upload>
+
+        <div *ngIf="fileList.length > 0" style="display: flex; align-items: center; gap: 8px; margin-top: 8px;">
+          <a href="#" (click)="viewFile(fileList[0]); $event.preventDefault()">
+            {{ fileList[0].name }}
+          </a>
+          <button nz-button nzType="default" (click)="viewFile(fileList[0])" nz-tooltip nzTooltipTitle="Ver PDF">
+            <i nz-icon nzType="eye"></i>
+          </button>
+          <button nz-button nzType="default" (click)="removeFile(fileList[0])" nz-tooltip nzTooltipTitle="Eliminar PDF">
+            <i nz-icon nzType="delete"></i>
+          </button>
+        </div>
+      </nz-form-control>
+    </nz-form-item>
+  </form>
+</nz-card>

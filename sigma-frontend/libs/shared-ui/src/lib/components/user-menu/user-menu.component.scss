@@ -1,0 +1,60 @@
+
+ nz-badge {
+  margin-right: 20px;
+}
+
+.sg-user-menu {
+  display: flex; 
+  align-items: center; 
+  gap: 8px; 
+  color: #000;
+}
+
+.sg-user-menu__notification {
+  cursor: pointer;
+  color: #000;
+  font-size: 18px;
+}
+
+.sg-user-menu__profile {
+  display: flex; 
+  align-items: center; 
+  
+
+  cursor: pointer;
+  max-width: 200px;
+
+  &-dropdown {
+    font-size: 12px;
+  }
+
+  &-name {
+    display: flex; 
+    flex-direction: column; 
+    line-height: 1.2; 
+    cursor: pointer; 
+    overflow: hidden; 
+    white-space: nowrap; 
+    text-overflow: ellipsis;
+    max-width: 120px;
+    width: 120px;
+
+    &__username {
+      font-weight: 500;
+    }
+
+    &__role {
+      font-size: 12px; 
+      color: #9ca3af; 
+      text-overflow: ellipsis; 
+      overflow: hidden;
+    }
+  }
+
+  &-icon {
+    cursor: pointer;
+    margin-left: 4px;
+  }
+
+
+}

@@ -1,0 +1,30 @@
+<nz-card >
+    <legend nz-typography *ngIf="showTitle">{{title}}</legend>
+
+    <nz-table #basicTable [nzData]="dataSet" nzSize="small" [nzBordered]="false" [nzFrontPagination]="false" [nzPageSize]="5">
+      <thead>
+        <tr>
+          <th nzWidth="50px"></th>
+          <th nzShowSort
+          [nzSortFn]="sortByCatalogueRequestShow">Seleccione una petición del catálogo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let data of basicTable.data">
+          <td nzAlign="center" >
+            <label nz-checkbox
+                  [(ngModel)]="data.checked"
+                  (ngModelChange)="onSelectChange(data)">
+            </label>
+          </td>
+          <td>{{data.CATALOGUE_REQUEST_SHOW}}</td>
+        </tr>
+      </tbody>
+    </nz-table>
+
+  <div style="margin-top: 16px; text-align: right;">
+    <button nz-button nzType="primary" [disabled]="selectedRequests.length === 0" (click)="onAdd()">
+      Añadir
+    </button>
+  </div>
+</nz-card>

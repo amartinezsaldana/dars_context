@@ -1,0 +1,40 @@
+package managers.Reception.WithControl.ResponseToBean;
+
+import generatedClasses.ResponseRecord;
+import generatedClasses.TimeSpan;
+import hibernateRspWithControlDaos.Tipo23EstadoServicioDAO;
+
+import java.util.ArrayList;
+import java.util.List;
+/**
+ * Clase que mapea una lista de ResponseRecord a una lista de Tipo23EstadoServicioDAO.
+ * @author DARS
+ *
+ */
+public class MapToTipo23DAOWithControl {
+	public List<Tipo23EstadoServicioDAO> mapDAOFromResponse(List<ResponseRecord> responseRecordList) {
+		List<Tipo23EstadoServicioDAO> lisDaos = new ArrayList<Tipo23EstadoServicioDAO>();
+		TimeSpan timeSpan;
+		if(responseRecordList != null) {
+			for(ResponseRecord responseRecord : responseRecordList) {
+				Tipo23EstadoServicioDAO customTipo23EstadoServicioDAO = new Tipo23EstadoServicioDAO();
+				customTipo23EstadoServicioDAO.setRECORD_NUMBER(responseRecord.getRecordNumber() == null ? 0 : responseRecord.getRecordNumber().intValue());
+				if(responseRecord.getAdditionalInformation() != null) {
+					customTipo23EstadoServicioDAO.setADDITIONAL_CONTACT_INFO(responseRecord.getAdditionalInformation().getContactInformation() == null ? "" : responseRecord.getAdditionalInformation().getContactInformation());
+					customTipo23EstadoServicioDAO.setADDITIONAL_OTHER_INFO(responseRecord.getAdditionalInformation().getOtherInformation() == null ? "" : responseRecord.getAdditionalInformation().getOtherInformation());
+				}
+				try {
+					timeSpan = responseRecord.getRecordPayload().getMessageRecord().getMsgSubscriber().getValidity();
+					customTipo23EstadoServicioDAO.setFECHA_ALTA(timeSpan.getStartTime() == null ? null : timeSpan.getStartTime());
+					customTipo23EstadoServicioDAO.setFECHA_BAJA(timeSpan.getEndTime() == null ? null : timeSpan.getEndTime());
+				}catch(Exception e) {
+					//Por si el XML insertado no posee informacion dentro de su TimeSpan.
+					timeSpan = null;
+				}finally {
+					lisDaos.add(customTipo23EstadoServicioDAO);
+				}
+			}
+		}
+		return lisDaos;
+	}
+}

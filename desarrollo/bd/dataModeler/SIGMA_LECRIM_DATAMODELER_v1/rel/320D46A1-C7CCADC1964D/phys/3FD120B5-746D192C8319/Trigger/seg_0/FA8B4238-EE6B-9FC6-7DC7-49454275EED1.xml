@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="PREALTA_PK_ID_TRG" directorySegmentName="seg_0" id="FA8B4238-EE6B-9FC6-7DC7-49454275EED1">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>PREALTA_PK_ID_TRG</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.PREALTA_PK_ID is null or :NEW.PREALTA_PK_ID = &apos;0&apos;) then &lt;br/&gt;    :new.PREALTA_PK_ID := PREALTA_PK_ID_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>7F4566AD-84E3-1A86-5714-B74FB5B87996</table>
+</TriggerOraclev10g>

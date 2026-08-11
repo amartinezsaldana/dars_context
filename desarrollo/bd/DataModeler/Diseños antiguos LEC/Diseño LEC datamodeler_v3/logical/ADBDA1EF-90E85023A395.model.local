@@ -1,0 +1,3168 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="ADBDA1EF-4C59-FCCC-B49C-90E85023A395" mainViewID="7862C103-7054-3B10-CC1B-9627E1433CE3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 07:54:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<Entities>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="147A638E-5A60-6B44-71D5-FF7F7C17DCAA" name="AD_HIERARCHY_RELS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:17:13 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>AD_H_RELS</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="AD_H_NODE_ID" id="5DA137D7-5F89-8C1E-2401-43B684CFECD6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:24:35 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="USER_ID" id="C9EE6A07-411C-C73B-DA47-2959C7CD577E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:24:35 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1A285AB7-722C-5496-7BE7-0F18D00F4921" name="AD_HIERARCHY_RELS PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:24:49 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>C9EE6A07-411C-C73B-DA47-2959C7CD577E</attributeRef>
+<attributeRef>5DA137D7-5F89-8C1E-2401-43B684CFECD6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="80229C9D-68ED-00AB-67F8-8F6B9EE6E796" name="AUDIT_LEC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:54:00 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>AU_LEC</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="AU_LEC_ID" id="267880C7-18DC-95EE-01C5-D83A8CA456CD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:55:15 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="AU_LEC_DATE" id="E0987116-FAD5-42B1-B9DB-96852DBD2C96">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:55:46 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="AUDIT_ACTION_ID" id="AC7A1A7D-F160-1534-FFDA-9598FCCDBE6E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:56:43 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="USER_NAME" id="BBA625C4-7016-0315-4E73-4C605878C9D0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:56:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LEC_REQUEST_NUMBER" id="4551BC2B-D722-974D-77F1-5805D313CB50">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:56:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="COD_GRUPO" id="5441A215-FD87-0342-547A-85C0FA721623">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:56:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="ORIGINAL_LEC_REQ_ID" id="983D16BE-E70F-1F4C-8FE4-FE40EE35FBE1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:56:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E8C0AAA6-DA84-1431-DFC6-1888C0EC217A" name="AUDIT_ORDENANZA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:59:28 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>AU_ORD</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="AU_ORD_ID" id="B47C8ADD-C26F-39E3-219F-294FF0283E82">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 13:59:58 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="AU_ORD_DATE" id="4F56FEE4-5794-674E-239F-6554237059FE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-07 14:00:09 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D257655F-C585-80EE-5ED8-D53079C7E2F4" name="AUDIT_ORDENANZA PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 10:48:18 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>B47C8ADD-C26F-39E3-219F-294FF0283E82</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C4D4CCD2-34C6-93DC-C802-9A01F888FAA8" name="COURTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:53:59 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="COURT PK ID" id="6C90BBAD-AD51-BDD8-E319-09938E84AA87">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:54:07 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="COURT TYPE ID" id="41511018-F901-B4CB-F12C-8AF0A92B2F7D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:56:08 UTC</createdTime>
+<generatorID>EE8BD09F-DAAD-BE36-5059-551928ED344D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>3D89DA31-CC39-99D2-7B17-7FB64DA4F271</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="92B8C144-658B-5099-3E68-3385F6D3F20E" name="COURTS PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:54:15 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>6C90BBAD-AD51-BDD8-E319-09938E84AA87</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5B1178E9-727D-CCF2-F725-E74C09F811A0" name="COURT TYPE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:54:23 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="COURT TYPE PK ID" id="3D89DA31-CC39-99D2-7B17-7FB64DA4F271">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:54:29 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FBA38CFD-330D-9D33-0F8F-954ECD5AE386" name="COURT_TYPE_PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:55:13 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>3D89DA31-CC39-99D2-7B17-7FB64DA4F271</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="868CA873-582C-0AEA-7EB5-51D851CA9C03" name="CSPS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:42:54 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="CSP PK ID" id="6A48010C-3C7E-5675-5605-4E7C7BD7EEA6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:43:10 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EA2C045D-CD2E-3CB2-B667-7425A407EB27" name="CSPS PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:46:27 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>6A48010C-3C7E-5675-5605-4E7C7BD7EEA6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F2D7B744-5AA2-A87C-E7AA-33B6F7E748C8" name="FLOW STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:07:58 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="FLOW STATED PK ID" id="D08EE3D4-EF9F-B827-7DE5-1AE8FE31ADD9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:08:05 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7D369273-E737-3877-8926-D0D73402A045" name="FLOW_STATES_PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:08:18 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>D08EE3D4-EF9F-B827-7DE5-1AE8FE31ADD9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="56D50FC9-8658-156B-E250-A005B2E71248" name="HI STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:07:12 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="HI STATE PK ID" id="C796238A-513F-ADB3-17DF-FC5CDCA816D4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:07:24 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7B725DB9-5198-654D-9875-43C8ABB836E4" name="HI_STATES_PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:07:36 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>C796238A-513F-ADB3-17DF-FC5CDCA816D4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3C55A650-87B7-EEFC-F5D8-617165AE0398" name="IN FIELD TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:02:34 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="IF TYPE PK ID" id="B6236A81-793F-EB6B-198B-64B1B38784DA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:02:54 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3D3750F4-17CE-B471-9785-898A9E93E291" name="IN_FIELD_TYPES_PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:03:14 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>B6236A81-793F-EB6B-198B-64B1B38784DA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B4E2BB9A-545A-BE38-C3DD-0228407497F4" name="LC001_DILIGENCIAS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:59:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC001</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC001_ID" id="5C090934-C9A9-04CD-3A4C-68956615981D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:59:33 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC001_DIL PREV CODE" id="3DBF1AD2-FE0D-3B61-1BD6-7B97C5159704">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:52:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC001_YEAR" id="5C3469C1-4930-C1B0-3989-4D70C8317DB1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:52:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>6A69A048-F3E9-968C-50A8-1BAE03ED9D8C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC001_AD H NODE ID" id="0AD01C0C-EFAD-567E-1637-D74FA55DEB1E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:52:44 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>6A69A048-F3E9-968C-50A8-1BAE03ED9D8C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2D6F67C2-9286-F24C-73C0-999B159E3387" name="PK_LC001">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:59:33 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>5C090934-C9A9-04CD-3A4C-68956615981D</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>5C090934-C9A9-04CD-3A4C-68956615981D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="CDECFB1C-6C30-1537-3EAA-6EA27C4CDA6D" name="LC002_OFICIOS_JUDICIALES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:10:34 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC002</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC002_ID" id="0AF793B2-C7FC-D232-6F88-2F3274444245">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:12:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC002_OFICIO_XML ID" id="D418E5CD-B619-A779-A87B-C50A7AA021D3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 06:11:33 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC002_CREATION_DATE" id="477C5064-631B-CE76-DF6C-9D9988F6CA8F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 06:14:06 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC002 DOCUMENT DATE" id="7D20ADEE-2CA2-3A2B-1946-A4BBC01A569D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:54:49 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="CSP ID" id="EB23D1BB-742C-DC77-2046-3786A228FADA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:47:39 UTC</createdTime>
+<generatorID>6767CC96-2E53-3335-41BB-386A3F09D07D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>6A48010C-3C7E-5675-5605-4E7C7BD7EEA6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC002_LC001_ID" id="B1D338A6-AB92-3FF5-7050-15D5E9529FC0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:59:55 UTC</createdTime>
+<generatorID>6047528F-FFFE-8D13-3DAE-7638C86826B8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>5C090934-C9A9-04CD-3A4C-68956615981D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="COURT PK ID" id="D16700B9-9729-6E02-D6A7-860EB7D52778">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:57:57 UTC</createdTime>
+<generatorID>313B6EC4-E79D-E256-9F12-5299CB807037</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>6C90BBAD-AD51-BDD8-E319-09938E84AA87</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC002_PROC_NUMBER" id="FA00C7D3-8A32-035F-B6E2-8427D0014550">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 06:37:49 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC002_PROC TYPE PK ID" id="D15C8794-AC6E-1568-D97F-5EC4876F800B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:01:37 UTC</createdTime>
+<generatorID>8E9ABD68-DB3A-760F-108E-586F60A659D6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>DAD1C360-8C59-3E72-BF16-ABD9B847569E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC002_EDITING_USER" id="1FC3E975-63C4-A925-1866-7DD8BE327FE7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:56:06 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC002_IS DELETED" id="B990A253-515E-6970-8D5C-E6F188F592C4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:38:28 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0DF00034-4E14-6D95-F55A-560B285752D9" name="PK_L002">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:12:41 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>0AF793B2-C7FC-D232-6F88-2F3274444245</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>0AF793B2-C7FC-D232-6F88-2F3274444245</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D0FD2CC9-3F39-A39A-5DD2-88977344EB5C" name="LC003_REQUESTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 08:24:45 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>YES</adequatelyNormalized>
+<expectedVolumes>99999999</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>100</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Fourth</normalForm>
+<shortName>LC003</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC003 ID" id="FF97AF4F-80C2-9C66-64C6-97ABD2881AB4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 08:28:28 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_LEC_NUMBER" id="1B72D44D-F55D-E403-4A75-3BE2DB10209C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 08:29:30 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_LC002_ID" id="9B2770C0-E90C-412E-600A-212817C51DC0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:18:35 UTC</createdTime>
+<generatorID>294D1D3D-8A3D-B86C-90CE-9DEE2ACB2967</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>0AF793B2-C7FC-D232-6F88-2F3274444245</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_LC005_ID" id="302D0DB5-3288-481A-1F22-DE8CAE4108B1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:28:26 UTC</createdTime>
+<generatorID>B9DFC8E6-CAA0-256E-E13E-35C5EE2D3DBB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>5B152471-D3D2-D512-9C45-AD6370084316</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_CREATION DATE" id="B7966D99-1C03-E691-E6F1-DCD508125405">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:04:22 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_MODIFICATION_DATE" id="4A60F7C3-78EE-F8A3-7A8C-5B13B34BCE8F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-14 09:56:17 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_START DATE" id="8DFE2F79-0EC7-4D64-13AF-31901EC1D1C9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:04:59 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_END DATE" id="AC7112E0-D882-B96D-185B-8510FC09F5E5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:05:10 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_HI_STATE_ID" id="23536299-FA25-2226-CB6B-94A3271789F5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:07:40 UTC</createdTime>
+<generatorID>70B01467-506D-1D42-DA84-B91123A0BF54</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>C796238A-513F-ADB3-17DF-FC5CDCA816D4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_FLOW_STATE_ID" id="EF715ADC-3794-D9BE-F99C-4CDFBA6DE8C2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:08:24 UTC</createdTime>
+<generatorID>ED6007E2-791D-DF9E-4386-D3F4239BAE0E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>D08EE3D4-EF9F-B827-7DE5-1AE8FE31ADD9</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_LC009_ID" id="E26CC63C-4998-C98D-38F7-5CAEF23B7C67">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:08:51 UTC</createdTime>
+<generatorID>F99DA6F3-0476-73E6-1EB4-2AC316CE452D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>BFCDC82B-A1D1-F4B8-5A10-0C7DB7D1C3F6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_AD_H_NODE_ID" id="DC433F3C-AA03-9E30-4B4E-0C6CA7524F39">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:25:56 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_EDITING_USER" id="1482F872-063A-2A19-35D4-909A24F8250F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:59:39 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC003_IS_DELETED" id="D8E9C497-F545-2FC5-EBC9-B8AB3A54EEEA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 07:00:30 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D9B10397-F596-1FA8-8D71-BFEE042323D3" name="PK_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 08:28:57 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>FF97AF4F-80C2-9C66-64C6-97ABD2881AB4,294D1D3D-8A3D-B86C-90CE-9DEE2ACB2967</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>FF97AF4F-80C2-9C66-64C6-97ABD2881AB4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F0C5F7E8-E1D8-2BB0-D607-16AEB994B9BC" name="LC004 REQ FILES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:12:52 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC004</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC004_LC003 ID" id="B318499F-8C86-E3AF-9452-B5454AA3426C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 08:13:19 UTC</createdTime>
+<generatorID>815DB2CD-6341-C4C5-FBE4-3883599CA102</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>FF97AF4F-80C2-9C66-64C6-97ABD2881AB4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC004_FILENAME" id="C5D6CF07-CD51-E29B-870C-9D6E490AC6A2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 07:58:46 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC004_FILEPATH" id="C82B69B0-1CF6-FB21-716C-2E95CC3ED9E6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 07:58:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="07C59E8D-0879-6606-E16D-F92053CC1920" name="PK_LC004">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:13:29 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>815DB2CD-6341-C4C5-FBE4-3883599CA102</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>B318499F-8C86-E3AF-9452-B5454AA3426C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7101FB62-0DF6-C3C3-ED59-29FDB9A74AA5" name="LC005  REQ ATTACHMENTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:13:33 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC005</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC005_ID" id="5B152471-D3D2-D512-9C45-AD6370084316">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:14:17 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC005_ATT_FILENAME" id="89925195-628E-25D9-FBFD-A0B3EFEB7CFD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:13:12 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC005_ATT_FILEPATH" id="3A2802F5-E1BB-90C6-A914-E031E1D1858C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:13:13 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="318EC226-70E4-80FE-6BC3-0AC2C4A918AA" name="PK_LC005">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:14:25 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>5B152471-D3D2-D512-9C45-AD6370084316</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>5B152471-D3D2-D512-9C45-AD6370084316</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F5CAF3C4-C073-36FA-F07C-6BEBBDCC6320" name="LC006_PERMISSIONS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:14:18 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC006</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC006_USER_ID" id="8C6DA097-7059-9F42-CC15-4EEB4A8556C9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:49:46 UTC</createdTime>
+<generatorID>A224BC78-1F0E-3F93-7090-8CB9367E42CA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>573C949D-9B2F-3CB9-F15B-0982AA34B771</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC006_LC003_ID" id="ADC919DC-6316-40B0-73B3-EC769DFC39FB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:50:06 UTC</createdTime>
+<generatorID>6BDE10D2-9112-DC29-6796-A90C2FD2AD02</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>FF97AF4F-80C2-9C66-64C6-97ABD2881AB4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC006_VISIBILITY" id="7C3158C0-DA97-5E49-75C1-417FE0193366">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:21:25 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="40F3BE28-88BB-2737-DA65-442EC13F932B" name="PK_LC006">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:21:39 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>A224BC78-1F0E-3F93-7090-8CB9367E42CA,6BDE10D2-9112-DC29-6796-A90C2FD2AD02</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>8C6DA097-7059-9F42-CC15-4EEB4A8556C9</attributeRef>
+<attributeRef>ADC919DC-6316-40B0-73B3-EC769DFC39FB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4CBE4500-6F83-AD9B-D006-4F4E345D959E" name="LC007_HISTORICAL">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-30 10:34:54 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC007</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC007_LC003_ID" id="F3E632EC-881A-BA76-C636-BEC98094FE72">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 08:14:56 UTC</createdTime>
+<generatorID>0013B2D8-4EF1-0B7B-EEB4-FE5FF007481E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>FF97AF4F-80C2-9C66-64C6-97ABD2881AB4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC007_ID" id="59496B86-EA54-3B72-46EA-A57A5BF2881B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 08:16:33 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC007_USER_ID" id="0F462407-8C09-1C80-CEDE-943BEF8B176A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:11:49 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC007_ACTION_DATE" id="63B6E702-7515-B045-AEB8-37A0DEBCADBB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:12:34 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC007_ADDITIONAL_INFO" id="DE2F2EDB-E85B-D20B-7931-A38FE6A9966C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:12:55 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC007_LC008_ID" id="0B7C8F06-8856-8F20-B990-84A7FBAFF9FA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:17:42 UTC</createdTime>
+<generatorID>6DF44DE1-32EE-1B02-D5DF-CAF270A6639D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>0FC5D205-07C1-DAC0-F266-9A05A2DFC03F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2EC779D7-6123-4324-FF39-3AAFCB6B14B9" name="LC007_HISTORICAL PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 11:38:30 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>0013B2D8-4EF1-0B7B-EEB4-FE5FF007481E,59496B86-EA54-3B72-46EA-A57A5BF2881B</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>F3E632EC-881A-BA76-C636-BEC98094FE72</attributeRef>
+<attributeRef>59496B86-EA54-3B72-46EA-A57A5BF2881B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EF27081B-4EBA-23AF-28E4-40DF717B8664" name="LC008_HIST_ACTION_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:15:23 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC008</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC008_ID" id="0FC5D205-07C1-DAC0-F266-9A05A2DFC03F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:16:16 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC008_ACTION_DESC" id="37AA1882-78F5-1277-24B1-E183CD4EDB9B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:16:25 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BE18F013-BBD5-C112-A30C-F94AD642FF47" name="PK_LC008">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:17:41 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>0FC5D205-07C1-DAC0-F266-9A05A2DFC03F</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>0FC5D205-07C1-DAC0-F266-9A05A2DFC03F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="58F9974C-F333-B763-DB1A-8FE297CDA4A1" name="LC009_CATALOGUE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:00:01 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC009</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC009_ID" id="BFCDC82B-A1D1-F4B8-5A10-0C7DB7D1C3F6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:00:59 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_CATALOG_TYPE_ ID" id="D9BFF68C-9B42-5D20-1D0B-93BCCB3FCF13">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_CATALOG_VALUE" id="D7086F0C-EF4C-086D-1FA1-4AE83691A9D2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_CATALOG_SHOW" id="1A88ED4C-67A6-9A3F-B631-628642BADEC5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_CATALOG_DESC" id="46C3FF9B-B419-CB0A-6711-E59C7011CD19">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_IN_FIELD_TYP_ID" id="CDDB0AB1-DBC0-D446-0125-4A7E03BBD442">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_SERVICE ID" id="50149D1E-DF3C-A5DE-874F-D38D4D7B7515">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_SERVICE BLOCK ID" id="89572F47-22BF-6539-F4CB-2BA2304A3CF8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_DATA CATEGORY ID" id="1D3BEB5D-BABB-70B2-EA43-03BF331B2468">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_QUERY TYPE ID" id="484BE799-3B44-811A-85E1-CD432C96A8EB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_REQ FIELD TYPE ID" id="87565CF5-DB19-22C0-2492-486A74E54500">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC009_REQ RSP DATA TYPE ID" id="C5C2AF8B-80D8-1ACF-012E-0DE0BC5D099C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 06:46:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="58D730A7-4E04-DA71-76DF-7880685A3BD5" name="PK_LC009">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:01:33 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>BFCDC82B-A1D1-F4B8-5A10-0C7DB7D1C3F6</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>BFCDC82B-A1D1-F4B8-5A10-0C7DB7D1C3F6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="40FCA6C0-F529-E783-8853-A2E986223293" name="LC010_CSPS_IMP_CR">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 07:58:15 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC010</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC010_ID" id="354B7674-1769-A4BC-E73D-F1935DE48254">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:11:16 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC010_CSP PK ID" id="A0C6C406-2D33-16FF-826C-1D3C3F4D3864">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:10:06 UTC</createdTime>
+<generatorID>81DD80BB-894F-94FA-B599-EE5C77273DA0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>6A48010C-3C7E-5675-5605-4E7C7BD7EEA6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC010_LC009_ID" id="DB115E4D-F2F0-916D-41C2-2FDE1725DBC5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:10:29 UTC</createdTime>
+<generatorID>DFACD00E-0B91-51D5-76A9-451F5577365C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>BFCDC82B-A1D1-F4B8-5A10-0C7DB7D1C3F6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4307103B-1995-B0F2-EB55-3D5DA440C0C8" name="PK_LC010">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:11:47 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>354B7674-1769-A4BC-E73D-F1935DE48254</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>354B7674-1769-A4BC-E73D-F1935DE48254</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6D971761-B8B5-9E90-A723-607C5C945D72" name="LC011_INPUT_FIELD_CORE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:43:30 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC011</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC011_LC003_ID" id="AD0E14F3-82D4-084A-55CF-AC30192B8EEB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 08:37:41 UTC</createdTime>
+<generatorID>A10119B7-AFC9-3DA2-BE45-2A80F0FF427B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>FF97AF4F-80C2-9C66-64C6-97ABD2881AB4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC011_IN FIELD VALUE" id="03051F1E-FF05-A72D-B828-A37589BCA0D4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:02:02 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC011_IN FIELD SHOW" id="DC2C764E-3CFA-3179-8F61-E7713F50AC73">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-23 10:31:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="LC011_IF TYPE PK ID" id="9DD43B63-C0C1-597B-F6A3-E71EA561F261">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:03:18 UTC</createdTime>
+<generatorID>EB698281-7087-9E58-2DDC-D9821BE64538</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>B6236A81-793F-EB6B-198B-64B1B38784DA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="08ABA4F8-EB73-5898-CE2A-4E3676702747" name="PK_LC011">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:43:54 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>A10119B7-AFC9-3DA2-BE45-2A80F0FF427B</newElementsIDs>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>AD0E14F3-82D4-084A-55CF-AC30192B8EEB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="41EC952F-E89D-F38D-4335-A191A344197E" name="LC012_INPUT_FIELD_DATA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:34:01 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>LC012</shortName>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC012_LC011_ID" id="BA7BBD64-43CB-2250-A1AA-A1145B7C65DD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:42:07 UTC</createdTime>
+<generatorID>6B6B8065-B457-2A48-4D79-3E446BAB12A2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>AD0E14F3-82D4-084A-55CF-AC30192B8EEB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="LC012_IF_TYPE_PK_ID" id="12C05E43-378E-D848-7CBB-D40FF9593CB8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:44:27 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="IF_FIELD_CODE" id="9B48AAA9-1820-6998-474F-6CE68B85FAEE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:45:28 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NUM_VALUE" id="29FB389E-7D4B-6E4B-3AB3-C3E7477ED26A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:46:00 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="STR_VALUE" id="DAAB204B-2094-DF4E-0780-2D910CF0AB57">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:46:11 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9779FEF3-EE0C-2DFE-351A-ABA75072148E" name="PK_LC012">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:40:54 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>6B6B8065-B457-2A48-4D79-3E446BAB12A2</newElementsIDs>
+<usedAttributes>
+<attributeRef>BA7BBD64-43CB-2250-A1AA-A1145B7C65DD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EB9C55B2-6351-CA15-8FF8-282E6383AB81" name="LC013_INPUT_FIELDS_DEFINITION">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:36:03 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="LC012_LC011_ID" id="F6A41BAE-9E32-EBCA-B9EA-63E4EA4E5ECE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:47:33 UTC</createdTime>
+<generatorID>BF96E912-31A8-9F8D-998C-84AD25C735FE</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<referedAttribute>BA7BBD64-43CB-2250-A1AA-A1145B7C65DD</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DESCRIPCION_CAMPO" id="F324A0AB-E70E-7D12-E61B-77E54FD50244">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:48:45 UTC</createdTime>
+<comment>Ejemplo de descripción de campo:&lt;br/&gt;&lt;br/&gt;Tipo 1: COUNTRY&lt;br/&gt;Tipo 2: numero telefono&lt;br/&gt;Tipo 3: DIRECCION</comment>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="26B9A9B5-5F32-CDBB-0F73-503A9F1238F3" name="PK_LC013">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:47:56 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>BF96E912-31A8-9F8D-998C-84AD25C735FE</newElementsIDs>
+<usedAttributes>
+<attributeRef>F6A41BAE-9E32-EBCA-B9EA-63E4EA4E5ECE</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9EC55363-5A5B-B6D7-1A5D-E190A133DC5A" name="PROCEDURE TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:00:06 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>PROC_TYPES</shortName>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="PROC TYPE PK ID" id="DAD1C360-8C59-3E72-BF16-ABD9B847569E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:00:17 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C579236F-1BBE-48FD-835A-16C6F4A02124" name="PROCEDURE_TYPES_PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:01:25 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>DAD1C360-8C59-3E72-BF16-ABD9B847569E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="664494F4-9332-5574-30A9-F1B020768460" name="USERS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:49:00 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="USER_ID" id="573C949D-9B2F-3CB9-F15B-0982AA34B771">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:49:16 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+<Attribute name="USER_CODE" id="0EDEE501-AAB4-4B89-0770-A8640F56DC8C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:49:25 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="23F1F8D0-B8C6-9033-CEB4-CE4D78EC88E2" name="USERS PK">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:49:17 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+<usedAttributes>
+<attributeRef>573C949D-9B2F-3CB9-F15B-0982AA34B771</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
+</Entities>
+<Relationships>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="COURTS LC002 FK" directorySegmentName="seg_0" id="313B6EC4-E79D-E256-9F12-5299CB807037">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:57:57 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>92B8C144-658B-5099-3E68-3385F6D3F20E</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>COURT_ID</nameOnSource>
+<nameOnTarget>COURT_ID</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C4D4CCD2-34C6-93DC-C802-9A01F888FAA8</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>CDECFB1C-6C30-1537-3EAA-6EA27C4CDA6D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_CSP_LC002" directorySegmentName="seg_0" id="6767CC96-2E53-3335-41BB-386A3F09D07D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:47:39 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>EA2C045D-CD2E-3CB2-B667-7425A407EB27</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>CSP_PK_ID</nameOnSource>
+<nameOnTarget>CSP_ID</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>868CA873-582C-0AEA-7EB5-51D851CA9C03</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>CDECFB1C-6C30-1537-3EAA-6EA27C4CDA6D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_CSP_LC010" directorySegmentName="seg_0" id="81DD80BB-894F-94FA-B599-EE5C77273DA0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:10:06 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>EA2C045D-CD2E-3CB2-B667-7425A407EB27</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>868CA873-582C-0AEA-7EB5-51D851CA9C03</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>40FCA6C0-F529-E783-8853-A2E986223293</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_CTYPE_COURTS" directorySegmentName="seg_0" id="EE8BD09F-DAAD-BE36-5059-551928ED344D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:56:08 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>FBA38CFD-330D-9D33-0F8F-954ECD5AE386</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>COURT_TYPE_PK_ID</nameOnSource>
+<nameOnTarget>COURT_TYPE_ID</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5B1178E9-727D-CCF2-F725-E74C09F811A0</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>C4D4CCD2-34C6-93DC-C802-9A01F888FAA8</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_FLOW_LC003" directorySegmentName="seg_0" id="ED6007E2-791D-DF9E-4386-D3F4239BAE0E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:08:24 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>7D369273-E737-3877-8926-D0D73402A045</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F2D7B744-5AA2-A87C-E7AA-33B6F7E748C8</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_IFTYPES_LC019" directorySegmentName="seg_0" id="EB698281-7087-9E58-2DDC-D9821BE64538">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:03:18 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>3D3750F4-17CE-B471-9785-898A9E93E291</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3C55A650-87B7-EEFC-F5D8-617165AE0398</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>6D971761-B8B5-9E90-A723-607C5C945D72</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC001_LC002" directorySegmentName="seg_0" id="6047528F-FFFE-8D13-3DAE-7638C86826B8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 07:59:55 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>2D6F67C2-9286-F24C-73C0-999B159E3387</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>DILIG_PREV_PK_ID</nameOnSource>
+<nameOnTarget>DIL_PREV_ID</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B4E2BB9A-545A-BE38-C3DD-0228407497F4</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>CDECFB1C-6C30-1537-3EAA-6EA27C4CDA6D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC002_LC003" directorySegmentName="seg_0" id="294D1D3D-8A3D-B86C-90CE-9DEE2ACB2967">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:18:35 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>0DF00034-4E14-6D95-F55A-560B285752D9</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>CDECFB1C-6C30-1537-3EAA-6EA27C4CDA6D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC003_LC004" directorySegmentName="seg_0" id="815DB2CD-6341-C4C5-FBE4-3883599CA102">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 08:13:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>D9B10397-F596-1FA8-8D71-BFEE042323D3</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>F0C5F7E8-E1D8-2BB0-D607-16AEB994B9BC</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC003_LC006" directorySegmentName="seg_0" id="6BDE10D2-9112-DC29-6796-A90C2FD2AD02">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:50:06 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>D9B10397-F596-1FA8-8D71-BFEE042323D3</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>F5CAF3C4-C073-36FA-F07C-6BEBBDCC6320</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC003_LC007" directorySegmentName="seg_0" id="0013B2D8-4EF1-0B7B-EEB4-FE5FF007481E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 08:14:56 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>D9B10397-F596-1FA8-8D71-BFEE042323D3</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>4CBE4500-6F83-AD9B-D006-4F4E345D959E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC003_LC019" directorySegmentName="seg_0" id="A10119B7-AFC9-3DA2-BE45-2A80F0FF427B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 08:37:41 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>D9B10397-F596-1FA8-8D71-BFEE042323D3</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>6D971761-B8B5-9E90-A723-607C5C945D72</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC005_LC003" directorySegmentName="seg_0" id="B9DFC8E6-CAA0-256E-E13E-35C5EE2D3DBB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-26 09:28:26 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>318EC226-70E4-80FE-6BC3-0AC2C4A918AA</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>7101FB62-0DF6-C3C3-ED59-29FDB9A74AA5</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC008_LC007" directorySegmentName="seg_0" id="6DF44DE1-32EE-1B02-D5DF-CAF270A6639D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-03 08:16:48 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>BE18F013-BBD5-C112-A30C-F94AD642FF47</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>EF27081B-4EBA-23AF-28E4-40DF717B8664</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>4CBE4500-6F83-AD9B-D006-4F4E345D959E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC009_LC003" directorySegmentName="seg_0" id="F99DA6F3-0476-73E6-1EB4-2AC316CE452D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:08:51 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>58D730A7-4E04-DA71-76DF-7880685A3BD5</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>58F9974C-F333-B763-DB1A-8FE297CDA4A1</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC009_LC010" directorySegmentName="seg_0" id="DFACD00E-0B91-51D5-76A9-451F5577365C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:10:29 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>58D730A7-4E04-DA71-76DF-7880685A3BD5</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>58F9974C-F333-B763-DB1A-8FE297CDA4A1</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>40FCA6C0-F529-E783-8853-A2E986223293</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC011_LC012" directorySegmentName="seg_0" id="6B6B8065-B457-2A48-4D79-3E446BAB12A2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:42:07 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>08ABA4F8-EB73-5898-CE2A-4E3676702747</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6D971761-B8B5-9E90-A723-607C5C945D72</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>41EC952F-E89D-F38D-4335-A191A344197E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_LC012_LC013" directorySegmentName="seg_0" id="BF96E912-31A8-9F8D-998C-84AD25C735FE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-22 07:47:33 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>9779FEF3-EE0C-2DFE-351A-ABA75072148E</sourcePk>
+<dominantRole>41EC952F-E89D-F38D-4335-A191A344197E</dominantRole>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>41EC952F-E89D-F38D-4335-A191A344197E</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>EB9C55B2-6351-CA15-8FF8-282E6383AB81</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_PTYPES_LC002" directorySegmentName="seg_0" id="8E9ABD68-DB3A-760F-108E-586F60A659D6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:01:37 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>C579236F-1BBE-48FD-835A-16C6F4A02124</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>PROC_TYPE_ID</nameOnSource>
+<nameOnTarget>PROC_TYPE_ID</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9EC55363-5A5B-B6D7-1A5D-E190A133DC5A</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>CDECFB1C-6C30-1537-3EAA-6EA27C4CDA6D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_STATES_LC003" directorySegmentName="seg_0" id="70B01467-506D-1D42-DA84-B91123A0BF54">
+<createdBy>DARS</createdBy>
+<createdTime>2018-04-27 08:07:40 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>7B725DB9-5198-654D-9875-43C8ABB836E4</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>56D50FC9-8658-156B-E250-A005B2E71248</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+<Relationship class="oracle.dbtools.crest.model.design.logical.Relation" name="USER_PERM_FK" directorySegmentName="seg_0" id="A224BC78-1F0E-3F93-7090-8CB9367E42CA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-05-08 08:49:46 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v3</ownerDesignName>
+<engineerTo>
+<item key="E9EBCB91-723A-9EA2-626E-58E8E804A30D" value="true"/>
+</engineerTo>
+<sourcePk>23F1F8D0-B8C6-9033-CEB4-CE4D78EC88E2</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>664494F4-9332-5574-30A9-F1B020768460</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>F5CAF3C4-C073-36FA-F07C-6BEBBDCC6320</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<propertyMap>
+<property name="engineerTo" value=""/>
+</propertyMap>
+</Relationship>
+</Relationships>
+<mainView class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="7862C103-7054-3B10-CC1B-9627E1433CE3">
+<createdBy>DARS</createdBy>
+<modifiedBy>DARS</modifiedBy>
+<createdTime>2018-04-26 08:24:10 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>0</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="147A638E-5A60-6B44-71D5-FF7F7C17DCAA" otype="Entity" vid="EA6F1985-1A1E-6FE4-2CC4-14C1A5A41549">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2175" y="239" width="241" height="132"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="3C55A650-87B7-EEFC-F5D8-617165AE0398" otype="Entity" vid="9012E82D-12D5-36CE-E952-3863210BEB8E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1694" y="829" width="275" height="134"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="40FCA6C0-F529-E783-8853-A2E986223293" otype="Entity" vid="364992CC-FF8D-9A6B-09D5-E3C990AA8D33">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="65" y="662" width="297" height="165"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="41EC952F-E89D-F38D-4335-A191A344197E" otype="Entity" vid="FAF1E4EF-1BC8-53E3-532D-ACAF32ADD324">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2284" y="1105" width="297" height="150"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="4CBE4500-6F83-AD9B-D006-4F4E345D959E" otype="Entity" vid="0D75C919-5DEC-1EC2-E6C4-8A58951F3CFB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1020" y="803" width="364" height="147"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="56D50FC9-8658-156B-E250-A005B2E71248" otype="Entity" vid="52889E70-742B-28BB-BA9C-913587D9544E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="963" y="98" width="213" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="58F9974C-F333-B763-DB1A-8FE297CDA4A1" otype="Entity" vid="715EB7D7-E051-C4C7-9AAB-3794D4CA6AB2">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="551" y="777" width="317" height="236"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="5B1178E9-727D-CCF2-F725-E74C09F811A0" otype="Entity" vid="A7457202-BCAF-176B-B3CC-4B6F8B435FCB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="512" y="592" width="268" height="122"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="664494F4-9332-5574-30A9-F1B020768460" otype="Entity" vid="86727ADD-FA3B-CD54-B577-BB0D5662EE4F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2454" y="451" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="6D971761-B8B5-9E90-A723-607C5C945D72" otype="Entity" vid="F09B66B4-0882-D803-8AE1-4BBB590EDD92">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2232" y="829" width="270" height="160"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="7101FB62-0DF6-C3C3-ED59-29FDB9A74AA5" otype="Entity" vid="F354B49C-E8E7-8AB1-96B1-19D929A46777">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1735" y="261" width="252" height="158"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="80229C9D-68ED-00AB-67F8-8F6B9EE6E796" otype="Entity" vid="65BADA7F-7B37-0918-EF73-2506CD261B7C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="90" y="982" width="328" height="129"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="868CA873-582C-0AEA-7EB5-51D851CA9C03" otype="Entity" vid="9DA10100-FB88-81F5-EAD1-DD38020D6251">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="231" y="454" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="9EC55363-5A5B-B6D7-1A5D-E190A133DC5A" otype="Entity" vid="AA945593-518A-594B-5B93-3637FEB01B59">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="119" y="278" width="262" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="B4E2BB9A-545A-BE38-C3DD-0228407497F4" otype="Entity" vid="BD8833EC-9702-8EE8-DE44-C2053086603A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="91" y="81" width="268" height="152"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="C4D4CCD2-34C6-93DC-C802-9A01F888FAA8" otype="Entity" vid="DCCFE60C-291D-FBBC-0329-25286C6927E0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="513" y="386" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="CDECFB1C-6C30-1537-3EAA-6EA27C4CDA6D" otype="Entity" vid="A2FD15F3-72D5-B43B-A132-6356DE8FDDBA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="537" y="49" width="299" height="264"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="D0FD2CC9-3F39-A39A-5DD2-88977344EB5C" otype="Entity" vid="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1042" y="328" width="472" height="365"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="E8C0AAA6-DA84-1431-DFC6-1888C0EC217A" otype="Entity" vid="3C1B0820-2F4B-77A4-F0F4-0F3F95006CAC">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="97" y="1149" width="330" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="EB9C55B2-6351-CA15-8FF8-282E6383AB81" otype="Entity" vid="F7E1C00A-868F-E088-D61F-618EC6E2764D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1830" y="1113" width="260" height="138"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="EF27081B-4EBA-23AF-28E4-40DF717B8664" otype="Entity" vid="F851513B-2481-CA94-1142-AC927410A842">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1084" y="1020" width="237" height="134"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="F0C5F7E8-E1D8-2BB0-D607-16AEB994B9BC" otype="Entity" vid="3460813B-14A9-AD17-29EF-05E070D9F7B9">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1771" y="74" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="F2D7B744-5AA2-A87C-E7AA-33B6F7E748C8" otype="Entity" vid="8467A8E0-FC81-19A4-7378-A0F84C08FD38">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1242" y="98" width="220" height="112"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="F5CAF3C4-C073-36FA-F07C-6BEBBDCC6320" otype="Entity" vid="30561A64-3339-D824-21A9-0585505A10E7">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2009" y="434" width="304" height="176"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="0013B2D8-4EF1-0B7B-EEB4-FE5FF007481E" otype="Relation" vid_source="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043" vid_target="0D75C919-5DEC-1EC2-E6C4-8A58951F3CFB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1213" y="693"/>
+<point x="1213" y="803"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="294D1D3D-8A3D-B86C-90CE-9DEE2ACB2967" otype="Relation" vid_source="A2FD15F3-72D5-B43B-A132-6356DE8FDDBA" vid_target="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="836" y="264"/>
+<point x="1042" y="379"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="313B6EC4-E79D-E256-9F12-5299CB807037" otype="Relation" vid_source="DCCFE60C-291D-FBBC-0329-25286C6927E0" vid_target="A2FD15F3-72D5-B43B-A132-6356DE8FDDBA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="610" y="386"/>
+<point x="610" y="313"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="6047528F-FFFE-8D13-3DAE-7638C86826B8" otype="Relation" vid_source="BD8833EC-9702-8EE8-DE44-C2053086603A" vid_target="A2FD15F3-72D5-B43B-A132-6356DE8FDDBA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="359" y="157"/>
+<point x="537" y="157"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="6767CC96-2E53-3335-41BB-386A3F09D07D" otype="Relation" vid_source="9DA10100-FB88-81F5-EAD1-DD38020D6251" vid_target="A2FD15F3-72D5-B43B-A132-6356DE8FDDBA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="378" y="454"/>
+<point x="537" y="313"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="6B6B8065-B457-2A48-4D79-3E446BAB12A2" otype="Relation" vid_source="F09B66B4-0882-D803-8AE1-4BBB590EDD92" vid_target="FAF1E4EF-1BC8-53E3-532D-ACAF32ADD324">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2393" y="989"/>
+<point x="2393" y="1105"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="6BDE10D2-9112-DC29-6796-A90C2FD2AD02" otype="Relation" vid_source="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043" vid_target="30561A64-3339-D824-21A9-0585505A10E7">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1514" y="522"/>
+<point x="2009" y="522"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="6DF44DE1-32EE-1B02-D5DF-CAF270A6639D" otype="Relation" vid_source="F851513B-2481-CA94-1142-AC927410A842" vid_target="0D75C919-5DEC-1EC2-E6C4-8A58951F3CFB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1202" y="1020"/>
+<point x="1202" y="950"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="70B01467-506D-1D42-DA84-B91123A0BF54" otype="Relation" vid_source="52889E70-742B-28BB-BA9C-913587D9544E" vid_target="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1109" y="209"/>
+<point x="1109" y="328"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="815DB2CD-6341-C4C5-FBE4-3883599CA102" otype="Relation" vid_source="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043" vid_target="3460813B-14A9-AD17-29EF-05E070D9F7B9">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1514" y="354"/>
+<point x="1802" y="184"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="81DD80BB-894F-94FA-B599-EE5C77273DA0" otype="Relation" vid_source="9DA10100-FB88-81F5-EAD1-DD38020D6251" vid_target="364992CC-FF8D-9A6B-09D5-E3C990AA8D33">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="296" y="564"/>
+<point x="296" y="662"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="8E9ABD68-DB3A-760F-108E-586F60A659D6" otype="Relation" vid_source="AA945593-518A-594B-5B93-3637FEB01B59" vid_target="A2FD15F3-72D5-B43B-A132-6356DE8FDDBA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="381" y="295"/>
+<point x="537" y="295"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="A10119B7-AFC9-3DA2-BE45-2A80F0FF427B" otype="Relation" vid_source="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043" vid_target="F09B66B4-0882-D803-8AE1-4BBB590EDD92">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1514" y="596"/>
+<point x="2232" y="874"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="A224BC78-1F0E-3F93-7090-8CB9367E42CA" otype="Relation" vid_source="86727ADD-FA3B-CD54-B577-BB0D5662EE4F" vid_target="30561A64-3339-D824-21A9-0585505A10E7">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2454" y="506"/>
+<point x="2313" y="506"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="B9DFC8E6-CAA0-256E-E13E-35C5EE2D3DBB" otype="Relation" vid_source="F354B49C-E8E7-8AB1-96B1-19D929A46777" vid_target="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1735" y="388"/>
+<point x="1514" y="388"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="BF96E912-31A8-9F8D-998C-84AD25C735FE" otype="Relation" vid_source="FAF1E4EF-1BC8-53E3-532D-ACAF32ADD324" vid_target="F7E1C00A-868F-E088-D61F-618EC6E2764D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2284" y="1197"/>
+<point x="2090" y="1197"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="DFACD00E-0B91-51D5-76A9-451F5577365C" otype="Relation" vid_source="715EB7D7-E051-C4C7-9AAB-3794D4CA6AB2" vid_target="364992CC-FF8D-9A6B-09D5-E3C990AA8D33">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="551" y="802"/>
+<point x="362" y="802"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="EB698281-7087-9E58-2DDC-D9821BE64538" otype="Relation" vid_source="9012E82D-12D5-36CE-E952-3863210BEB8E" vid_target="F09B66B4-0882-D803-8AE1-4BBB590EDD92">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1969" y="896"/>
+<point x="2232" y="896"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="ED6007E2-791D-DF9E-4386-D3F4239BAE0E" otype="Relation" vid_source="8467A8E0-FC81-19A4-7378-A0F84C08FD38" vid_target="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1352" y="210"/>
+<point x="1352" y="328"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="EE8BD09F-DAAD-BE36-5059-551928ED344D" otype="Relation" vid_source="A7457202-BCAF-176B-B3CC-4B6F8B435FCB" vid_target="DCCFE60C-291D-FBBC-0329-25286C6927E0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="598" y="592"/>
+<point x="598" y="496"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="F99DA6F3-0476-73E6-1EB4-2AC316CE452D" otype="Relation" vid_source="715EB7D7-E051-C4C7-9AAB-3794D4CA6AB2" vid_target="CE25ED73-BB68-CC02-9ABD-0F6AA4E5F043">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="868" y="787"/>
+<point x="1042" y="670"/>
+</points>
+</Connector>
+</connectors>
+</mainView>
+</LogicalDesign>

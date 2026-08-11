@@ -1,0 +1,3872 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="ESQUEMA_LECRIM" id="E3835D7E-D70A-4744-1BD5-1E70BCC8FD52" mainViewID="646783F4-8C34-6922-A452-F9446D1D80F5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 08:11:45 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>3FD120B5-9F4E-6278-D5E2-746D192C8319</selectedRDBMSSite>
+<Tables>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3F0DFB89-DE33-9207-ACAA-3D8184917B5C" name="AD_HIERARCHY_RELS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>147A638E-5A60-6B44-71D5-FF7F7C17DCAA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>AD_H_RELS</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="AD_H_NODE_ID" id="541EAC09-CB67-A661-659B-FADC818D65DA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>5DA137D7-5F89-8C1E-2401-43B684CFECD6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USER_ID" id="444B9C6D-0951-827B-03BA-D490FF329323">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>C9EE6A07-411C-C73B-DA47-2959C7CD577E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="90CD0855-E9BD-CCDC-60A9-E6C1CE938FB3" name="PK_AD_H_RELS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>1A285AB7-722C-5496-7BE7-0F18D00F4921</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="444B9C6D-0951-827B-03BA-D490FF329323"/>
+<colUsage columnID="541EAC09-CB67-A661-659B-FADC818D65DA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="939C20B8-4C6E-4649-C603-8E98BC8E1FFB" name="AD_USERS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>664494F4-9332-5574-30A9-F1B020768460</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>users</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="AD_USER_PK_ID" id="70FEBE40-3D60-FAFE-8C80-91041912E69C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>573C949D-9B2F-3CB9-F15B-0982AA34B771</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USER_CODE" id="942553A2-3739-EDE0-B4EF-5BDA44D8072D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0EDEE501-AAB4-4B89-0770-A8640F56DC8C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A928A16A-D934-02F2-FC42-F19A799A631C" name="PK_USERS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>23F1F8D0-B8C6-9033-CEB4-CE4D78EC88E2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="70FEBE40-3D60-FAFE-8C80-91041912E69C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="029697AE-509D-4927-347E-F260A8C8E04E" name="AUDIT_LEC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>80229C9D-68ED-00AB-67F8-8F6B9EE6E796</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>AU_LEC</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID" id="05002780-28B2-3913-FF27-6C8D4C9CC0E9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>267880C7-18DC-95EE-01C5-D83A8CA456CD</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATE" id="9318B623-8AEC-2E3B-4B12-1B0A841A00E1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>E0987116-FAD5-42B1-B9DB-96852DBD2C96</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AUDIT_ACTION_ID" id="E7067929-8221-57FC-AAA5-405CE6B891F3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>AC7A1A7D-F160-1534-FFDA-9598FCCDBE6E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USER_NAME" id="CE6021BE-2E26-67C7-B0FF-081DDD70B1E7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>BBA625C4-7016-0315-4E73-4C605878C9D0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LEC_REQUEST_NUMBER" id="BB788CE8-5096-EB67-F97D-1FCFC01582C8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>4551BC2B-D722-974D-77F1-5805D313CB50</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COD_GRUPO" id="6D9C6EB1-0C64-796C-57F7-0F36EBDACBD5">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>5441A215-FD87-0342-547A-85C0FA721623</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ORIGINAL_LEC_REQ_ID" id="FBCA339A-09B5-6C03-9585-6FC10A39DF9B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>983D16BE-E70F-1F4C-8FE4-FE40EE35FBE1</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="13F325AB-B5D5-77D6-FD82-E59304D3D7DC" name="AUDIT_ORDENANZA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>E8C0AAA6-DA84-1431-DFC6-1888C0EC217A</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>AU_ORD</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID" id="8E38AFEE-7812-7A9D-0F17-93FE2CB9D247">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B47C8ADD-C26F-39E3-219F-294FF0283E82</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATE" id="97C446A8-F6CE-6D30-190F-D6018951B828">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>4F56FEE4-5794-674E-239F-6554237059FE</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D0090F07-6257-86A6-311B-D49E7571228F" name="PK_AU_ORD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D257655F-C585-80EE-5ED8-D53079C7E2F4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8E38AFEE-7812-7A9D-0F17-93FE2CB9D247"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FC63A893-AE56-A5A7-C77F-5F22768E1C94" name="COURT_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>5B1178E9-727D-CCF2-F725-E74C09F811A0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>court_type</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="COURT_TYPE_PK_ID" id="B1D712DF-0E18-7262-CB10-F9E0F6BAB668">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>3D89DA31-CC39-99D2-7B17-7FB64DA4F271</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B2AE8E80-4C8D-4FCD-95E3-99A9BA7ADA0D" name="PK_COURT_TYPE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>FBA38CFD-330D-9D33-0F8F-954ECD5AE386</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B1D712DF-0E18-7262-CB10-F9E0F6BAB668"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B7F10558-C76D-B1FF-423F-531B128BD5D2" name="COURTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>C4D4CCD2-34C6-93DC-C802-9A01F888FAA8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="COURT_ID" id="6D6E20D5-2E56-9948-8ED9-92F5463143E7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6C90BBAD-AD51-BDD8-E319-09938E84AA87</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COURT_TYPE_ID" id="A897913E-6FE8-67A2-66BD-3AF37DA949AF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>41511018-F901-B4CB-F12C-8AF0A92B2F7D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1D852EE0-985D-342D-832A-565BF74E80EF" referredColumn="B1D712DF-0E18-7262-CB10-F9E0F6BAB668"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0070B04C-83DE-1B33-AF74-35BB8B79D1F7" name="PK_COURTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>92B8C144-658B-5099-3E68-3385F6D3F20E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6D6E20D5-2E56-9948-8ED9-92F5463143E7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9A2DA4A5-83D9-89E4-11D8-09643BAC833E" name="IDX_COURTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>EE8BD09F-DAAD-BE36-5059-551928ED344D</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="A897913E-6FE8-67A2-66BD-3AF37DA949AF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EFE81970-D251-A724-8377-1D4F6BB43789" name="FK_COURTS_COURT_TYPE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EE8BD09F-DAAD-BE36-5059-551928ED344D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A897913E-6FE8-67A2-66BD-3AF37DA949AF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1F41C7A5-40F7-769D-CB9E-9B16938CE467" name="CSPS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>868CA873-582C-0AEA-7EB5-51D851CA9C03</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CSP_ID" id="C3BD8539-78BE-55B6-3D8C-A5B7FCF68D42">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6A48010C-3C7E-5675-5605-4E7C7BD7EEA6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8B666AB4-7E76-92F3-6C49-D6B4E57216E2" name="PK_CSPS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EA2C045D-CD2E-3CB2-B667-7425A407EB27</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C3BD8539-78BE-55B6-3D8C-A5B7FCF68D42"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="246A4806-766C-7B7C-4AEC-5A8A55E41922" name="FLOW_STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>F2D7B744-5AA2-A87C-E7AA-33B6F7E748C8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="FLOW_STATE_ID" id="EBDF3863-E128-5CC4-8CD4-5CE776E8F157">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D08EE3D4-EF9F-B827-7DE5-1AE8FE31ADD9</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F11EDE5D-FFA1-5CD1-DA73-93A2013F7E69" name="PK_FLOW_STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>7D369273-E737-3877-8926-D0D73402A045</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EBDF3863-E128-5CC4-8CD4-5CE776E8F157"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="957B4139-A0F4-72F8-4094-882EA284CBC0" name="HI_STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>56D50FC9-8658-156B-E250-A005B2E71248</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="HI_STATE_ID" id="4660275C-3D8F-27F1-A45B-261E635A6D99">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>C796238A-513F-ADB3-17DF-FC5CDCA816D4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F676425A-F4C4-9836-B34B-44115CD6FE87" name="PK_HI_STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>7B725DB9-5198-654D-9875-43C8ABB836E4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4660275C-3D8F-27F1-A45B-261E635A6D99"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="76A47200-FDBA-3A94-795C-4D221F7F2A78" name="INPUT_FIELD_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>3C55A650-87B7-EEFC-F5D8-617165AE0398</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>in_field_types</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="IN_FIELD_TYPE_ID" id="23C3C09A-CD2A-EBD0-0C63-6897C3F32EBE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B6236A81-793F-EB6B-198B-64B1B38784DA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8DD319C9-5FA1-2037-5CED-F1580981EB9C" name="PK_IN_FIELD_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>3D3750F4-17CE-B471-9785-898A9E93E291</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23C3C09A-CD2A-EBD0-0C63-6897C3F32EBE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AD2D575C-0742-34CA-3C74-A118A3571457" name="LC001_DILIGENCIAS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B4E2BB9A-545A-BE38-C3DD-0228407497F4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC001</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC001_ID" id="9B62E20F-AC64-0E27-03FA-FB99151DCF43">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>5C090934-C9A9-04CD-3A4C-68956615981D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementMaxValue>9999999999999999999</autoIncrementMaxValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_LC001_ID</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC001_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC001_DIL_PREV_CODE" id="73128A59-D2D3-B422-249E-05CC4D9E9063">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>3DBF1AD2-FE0D-3B61-1BD6-7B97C5159704</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC001_YEAR" id="7376F374-2451-85E9-D7CF-EF8428F2A24F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>5C3469C1-4930-C1B0-3989-4D70C8317DB1</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC001_AD_H_NODE_ID" id="249B2D44-ECAE-A9C5-118C-9EFD5AE4B1F0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0AD01C0C-EFAD-567E-1637-D74FA55DEB1E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC001_CREATION_DATE" id="482D8914-1CBB-ABAA-955D-1B7DC6DD046C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-02 07:45:27 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="041717BC-81E4-9782-71C9-DD5A6520F4BE" name="PK_LC001">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>2D6F67C2-9286-F24C-73C0-999B159E3387</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9B62E20F-AC64-0E27-03FA-FB99151DCF43"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="67A4BBB7-FF8B-6137-C7AA-7E7BFCF807BF" name="LC002_OFICIOS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>CDECFB1C-6C30-1537-3EAA-6EA27C4CDA6D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc002_oficios_judiciales</ordsAlias>
+<abbreviation>LC002</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC002_ID" id="E1743942-A0D4-F656-0534-43CB819E8152">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0AF793B2-C7FC-D232-6F88-2F3274444245</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementMinValue>1</autoIncrementMinValue>
+<autoIncrementMaxValue>9999999999999999999</autoIncrementMaxValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_LC002_ID</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC002_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC002_OFICIO_XML_ID" id="4368348B-D7E3-8CD1-8770-7FC2DF787B0B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D418E5CD-B619-A779-A87B-C50A7AA021D3</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_CREATION_DATE" id="E069E252-387F-212E-31EB-7B9BC37F02C7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>477C5064-631B-CE76-DF6C-9D9988F6CA8F</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_DOCUMENT_DATE" id="EB18B05A-4D90-CBBD-F9F4-9049A03B95E3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>7D20ADEE-2CA2-3A2B-1946-A4BBC01A569D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_CSP_ID" id="59DF8C26-9C02-7026-70BD-EF90B187F8C2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EB23D1BB-742C-DC77-2046-3786A228FADA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="13C3ECB9-3DEB-6401-6D2D-1D3065E521D7" referredColumn="C3BD8539-78BE-55B6-3D8C-A5B7FCF68D42"/>
+</associations>
+</Column>
+<Column name="LC002_LC001_ID" id="DA41A0D2-32EF-9766-DA4B-292192421A86">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B1D338A6-AB92-3FF5-7050-15D5E9529FC0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="42115E46-CCF9-8D35-FCDA-C4706FC1EFF2" referredColumn="9B62E20F-AC64-0E27-03FA-FB99151DCF43"/>
+</associations>
+</Column>
+<Column name="LC002_COURT_ID" id="BE8E89A1-0ECF-5439-F642-0A6DF4751518">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D16700B9-9729-6E02-D6A7-860EB7D52778</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B737BB1B-195D-6C38-D2C2-A9F189C35DD7" referredColumn="6D6E20D5-2E56-9948-8ED9-92F5463143E7"/>
+</associations>
+</Column>
+<Column name="LC002_PROC_NUMBER" id="55BD82BD-FF3A-96D5-EADD-E111A9E69C1E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>FA00C7D3-8A32-035F-B6E2-8427D0014550</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_PROC_TYPE_PK_ID" id="28BCE804-B807-46F1-6120-2FED38C9E634">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D15C8794-AC6E-1568-D97F-5EC4876F800B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CE66F1B1-4E5A-8B44-6E05-85F966C3A180" referredColumn="8C9AE4DA-E655-530C-C85E-0C2782DCDFCA"/>
+</associations>
+</Column>
+<Column name="LC002_EDITING_USER" id="B540A1DB-90C6-9932-B25C-4BEBD5C19938">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>1FC3E975-63C4-A925-1866-7DD8BE327FE7</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_IS_DELETED" id="035A713C-D1F5-9D1E-CF7C-F69240276AC9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B990A253-515E-6970-8D5C-E6F188F592C4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC002_DATE" id="B71C65F3-D616-B4C6-50FC-A3C12521DC5A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 10:11:09 UTC</createdTime>
+<generatorID>477C5064-631B-CE76-DF6C-9D9988F6CA8F</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="25261941-B5B2-E206-F0F8-E82CC1204497" name="PK_LC002">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0DF00034-4E14-6D95-F55A-560B285752D9</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E1743942-A0D4-F656-0534-43CB819E8152"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8EC6A3DC-F608-6250-360A-A21D91CE0461" name="IDX_LC002">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>313B6EC4-E79D-E256-9F12-5299CB807037</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="BE8E89A1-0ECF-5439-F642-0A6DF4751518"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="223A0EC0-BAB4-0240-AADA-95F91E555D65" name="IDX_LC002v1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>6767CC96-2E53-3335-41BB-386A3F09D07D</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="59DF8C26-9C02-7026-70BD-EF90B187F8C2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FE29C6CE-C610-FCA2-B56C-0A5053604756" name="IDX_LC002v2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>6047528F-FFFE-8D13-3DAE-7638C86826B8</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="DA41A0D2-32EF-9766-DA4B-292192421A86"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="51C38B61-264F-95C5-8BEA-0EF5CB59E8B6" name="IDX_LC002v3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>8E9ABD68-DB3A-760F-108E-586F60A659D6</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="28BCE804-B807-46F1-6120-2FED38C9E634"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F7D483B0-B632-B68A-3071-C890119A3424" name="FK_LC002_COURTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>313B6EC4-E79D-E256-9F12-5299CB807037</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BE8E89A1-0ECF-5439-F642-0A6DF4751518"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="83946A50-CBFB-415A-7B6B-0209CE8DE43F" name="FK_LC002_CSPS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6767CC96-2E53-3335-41BB-386A3F09D07D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="59DF8C26-9C02-7026-70BD-EF90B187F8C2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FACDC369-F049-CFC8-30E5-E1BA27438F86" name="FK_LC002_LC001">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6047528F-FFFE-8D13-3DAE-7638C86826B8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DA41A0D2-32EF-9766-DA4B-292192421A86"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="747B42D8-8DBE-0168-DDA8-649F95C70015" name="FK_LC002_PROC_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>8E9ABD68-DB3A-760F-108E-586F60A659D6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="28BCE804-B807-46F1-6120-2FED38C9E634"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9EA0595C-2085-7DB5-06D5-9569EB244F6D" name="LC003_REQUESTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D0FD2CC9-3F39-A39A-5DD2-88977344EB5C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC003</abbreviation>
+<adequatelyNormalized>YES</adequatelyNormalized>
+<expectedVolumes>99999999</expectedVolumes>
+<growthPercent>100</growthPercent>
+<normalForm>Fourth</normalForm>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC003_ID" id="A9F7A700-3C70-7FF1-13A4-8942EF113B79">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>FF97AF4F-80C2-9C66-64C6-97ABD2881AB4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementMinValue>1</autoIncrementMinValue>
+<autoIncrementMaxValue>9999999999999999999</autoIncrementMaxValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_LC003_ID</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC003_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC003_LEC_NUMBER" id="56A9BFE3-5C94-9928-5B5F-DAEC25A82B96">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>1B72D44D-F55D-E403-4A75-3BE2DB10209C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC003_LC002_ID" id="0A9878E0-56E1-A11D-3C20-D3CF201F9B45">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>9B2770C0-E90C-412E-600A-212817C51DC0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="66AB3203-82C8-1A02-2D2F-AA1CB3187746" referredColumn="E1743942-A0D4-F656-0534-43CB819E8152"/>
+</associations>
+</Column>
+<Column name="LC003_LC005_ID" id="CCAD7E7C-4315-4AA9-F470-F32D569127D6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>302D0DB5-3288-481A-1F22-DE8CAE4108B1</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6B2DD73A-8B1C-AC85-1BAE-5468F131C0A5" referredColumn="55D36061-E117-EEB3-7B29-185245F091FC"/>
+</associations>
+</Column>
+<Column name="LC003_CREATION_DATE" id="87550C8D-62F0-0CD7-FDDE-D9CBFD39C9AC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B7966D99-1C03-E691-E6F1-DCD508125405</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC003_MODIFICATION_DATE" id="0231457C-AE1E-5059-A04D-E18A0C36BF79">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>4A60F7C3-78EE-F8A3-7A8C-5B13B34BCE8F</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC003_START_DATE" id="3C5B2DBB-A926-ABB6-361F-F49FF78D145B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>8DFE2F79-0EC7-4D64-13AF-31901EC1D1C9</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC003_END_DATE" id="DD36D925-D964-E11B-6C0E-6B49517C067B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>AC7112E0-D882-B96D-185B-8510FC09F5E5</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC003_HI_STATE_ID" id="28304D92-0FF0-F034-3950-AC161F8E141C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>23536299-FA25-2226-CB6B-94A3271789F5</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3DF872CF-417B-5209-6A2B-6659D16E865F" referredColumn="4660275C-3D8F-27F1-A45B-261E635A6D99"/>
+</associations>
+</Column>
+<Column name="LC003_FLOW_STATE_ID" id="258F8259-944B-6759-FAF4-A988656BC137">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EF715ADC-3794-D9BE-F99C-4CDFBA6DE8C2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D7B2A49D-7FE6-2F21-FEEF-4C2CB1BE9F30" referredColumn="EBDF3863-E128-5CC4-8CD4-5CE776E8F157"/>
+</associations>
+</Column>
+<Column name="LC003_LC009_ID" id="C72A66DE-19D8-B4A1-4321-01335945D9B7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>E26CC63C-4998-C98D-38F7-5CAEF23B7C67</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E6CAEB60-6B07-6B58-F0ED-DD5A437D9A9F" referredColumn="9A8E5D05-8E7D-01F7-7602-4D0FA1D637CD"/>
+</associations>
+</Column>
+<Column name="LC003_AD_H_NODE_ID" id="FCA152F4-F749-1CA9-A049-ACD8FA7C6430">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>DC433F3C-AA03-9E30-4B4E-0C6CA7524F39</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC003_EDITING_USER" id="1D29354E-64C2-915A-DD30-BCE7C64B5855">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>1482F872-063A-2A19-35D4-909A24F8250F</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC003_IS_DELETED" id="223FCBB2-9757-6D71-3D46-F390EDF4EC56">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D8E9C497-F545-2FC5-EBC9-B8AB3A54EEEA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC003_LC002_DATE" id="E5727F81-8023-1CFE-6E18-971D3C76BBDB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-03 07:29:33 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3EE6311B-B02E-62A7-0F8F-8552CDBED07A" name="PK_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D9B10397-F596-1FA8-8D71-BFEE042323D3</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A9F7A700-3C70-7FF1-13A4-8942EF113B79"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DB052629-3329-9955-22E1-FED766ACA7C5" name="IDX_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>ED6007E2-791D-DF9E-4386-D3F4239BAE0E</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="258F8259-944B-6759-FAF4-A988656BC137"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E2DACCAD-57E4-5DA3-FEBF-9BB06112CB9C" name="IDX_LC003v1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>B9DFC8E6-CAA0-256E-E13E-35C5EE2D3DBB</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="CCAD7E7C-4315-4AA9-F470-F32D569127D6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FB3B1DC9-2E1A-1217-1971-ACAFE07BCB7B" name="IDX_LC003v2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>F99DA6F3-0476-73E6-1EB4-2AC316CE452D</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="C72A66DE-19D8-B4A1-4321-01335945D9B7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5D6EECDC-20B0-24E6-15B8-A90D253AB270" name="IDX_LC003v3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>70B01467-506D-1D42-DA84-B91123A0BF54</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="28304D92-0FF0-F034-3950-AC161F8E141C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="217F99DD-FD02-E64A-9695-C057D883DDB6" name="FK_LC003_FLOW_STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>ED6007E2-791D-DF9E-4386-D3F4239BAE0E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="258F8259-944B-6759-FAF4-A988656BC137"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="57C61B0E-799E-1AAE-8E8E-CB4C96362449" name="FK_LC003_LC002">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>294D1D3D-8A3D-B86C-90CE-9DEE2ACB2967</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0A9878E0-56E1-A11D-3C20-D3CF201F9B45"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3A364185-3E3F-B2DD-8587-ABD40D76DDE9" name="FK_LC003_LC005">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B9DFC8E6-CAA0-256E-E13E-35C5EE2D3DBB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CCAD7E7C-4315-4AA9-F470-F32D569127D6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="066DCF67-998E-5EEC-EFCE-CCF07A580255" name="FK_LC003_LC009">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>F99DA6F3-0476-73E6-1EB4-2AC316CE452D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C72A66DE-19D8-B4A1-4321-01335945D9B7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="96BF27D0-A403-A0D9-9692-11F42953A76F" name="FK_LC003_HI_STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>70B01467-506D-1D42-DA84-B91123A0BF54</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="28304D92-0FF0-F034-3950-AC161F8E141C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="016BFA5E-1428-7A1B-BEAE-D3AAAA196963" name="LC004_REQ_FILES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>F0C5F7E8-E1D8-2BB0-D607-16AEB994B9BC</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC004</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC004_LC003_ID" id="B8844248-9DFE-EED1-1F80-A7A1C0141457">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B318499F-8C86-E3AF-9452-B5454AA3426C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2903A564-C1BD-41F2-9705-6F51F89A6226" referredColumn="A9F7A700-3C70-7FF1-13A4-8942EF113B79"/>
+</associations>
+</Column>
+<Column name="LC004_FILENAME" id="BB091750-B866-F4EB-0DFC-2736500AF598">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>C5D6CF07-CD51-E29B-870C-9D6E490AC6A2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC004_FILEPATH" id="DF420CAC-4C06-2106-598A-76323C1E06F1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>C82B69B0-1CF6-FB21-716C-2E95CC3ED9E6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC004_LC002_ID" id="B7A356FB-6D86-04BA-DB6A-C70E2A7813E0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 11:25:51 UTC</createdTime>
+<generatorID>9B2770C0-E90C-412E-600A-212817C51DC0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2 - opcion particionado JUAN</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC004_LC002_DATE" id="8249A337-2552-87FC-C9D9-09A5F2CCE7D8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 11:25:51 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2 - opcion particionado JUAN</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BA5A7870-27E5-1EEB-DC02-D516C67A3FE7" name="PK_LC004">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>07C59E8D-0879-6606-E16D-F92053CC1920</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B8844248-9DFE-EED1-1F80-A7A1C0141457"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3579E9AE-8761-FF70-7BC0-2FF8D3BE3F24" name="FK_LC004_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>815DB2CD-6341-C4C5-FBE4-3883599CA102</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B8844248-9DFE-EED1-1F80-A7A1C0141457"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="01A52520-45BB-58CB-9C86-7F86CFAF15A1" name="LC005_REQ_ATTACHMENTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>7101FB62-0DF6-C3C3-ED59-29FDB9A74AA5</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc005__req_attachments</ordsAlias>
+<abbreviation>LC005</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC005_ID" id="55D36061-E117-EEB3-7B29-185245F091FC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>5B152471-D3D2-D512-9C45-AD6370084316</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementMinValue>1</autoIncrementMinValue>
+<autoIncrementMaxValue>9999999999999999999</autoIncrementMaxValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_LC005_ID</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC005_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC005_ATT_FILENAME" id="275131F0-9A08-121E-7D67-FCF6E566CBCB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>89925195-628E-25D9-FBFD-A0B3EFEB7CFD</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC005_ATT_FILEPATH" id="1E8EA3C1-3FA1-2A16-AB6A-BB5DDF5FAE8F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>3A2802F5-E1BB-90C6-A914-E031E1D1858C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B156CEF5-87E3-C081-15D2-27CF80DB7FF4" name="PK_LC005">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>318EC226-70E4-80FE-6BC3-0AC2C4A918AA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="55D36061-E117-EEB3-7B29-185245F091FC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AE0BFC71-CA9F-D285-0E2C-C05FAE016589" name="LC006_PERMISSIONS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>F5CAF3C4-C073-36FA-F07C-6BEBBDCC6320</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC006</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC006_USER_ID" id="3A5DC132-54BE-BA1C-115F-D93C336D840D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>8C6DA097-7059-9F42-CC15-4EEB4A8556C9</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8BD828C3-7413-CDB3-2FC1-AE7028E2089F" referredColumn="70FEBE40-3D60-FAFE-8C80-91041912E69C"/>
+</associations>
+</Column>
+<Column name="LC006_LC003_ID" id="6D2BA6C1-7E22-DFB6-2ECD-AE21313D2348">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>ADC919DC-6316-40B0-73B3-EC769DFC39FB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1528329A-450A-A925-3723-FE38FEA35ABC" referredColumn="A9F7A700-3C70-7FF1-13A4-8942EF113B79"/>
+</associations>
+</Column>
+<Column name="LC006_VISIBILITY" id="9AB8FC50-F97F-8968-1FE2-1BF52926A965">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>7C3158C0-DA97-5E49-75C1-417FE0193366</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E2A478BD-D05A-F3C3-5797-32D57C087EB0" name="PK_LC006">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>40F3BE28-88BB-2737-DA65-442EC13F932B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3A5DC132-54BE-BA1C-115F-D93C336D840D"/>
+<colUsage columnID="6D2BA6C1-7E22-DFB6-2ECD-AE21313D2348"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BF162E6D-DC4A-6CF0-E6DC-B060616CD511" name="IDX_LC006">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>6BDE10D2-9112-DC29-6796-A90C2FD2AD02</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="6D2BA6C1-7E22-DFB6-2ECD-AE21313D2348"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="49259B12-0E37-FDA6-DF69-363CC200C5C6" name="IDX_LC006v1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>A224BC78-1F0E-3F93-7090-8CB9367E42CA</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="3A5DC132-54BE-BA1C-115F-D93C336D840D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="08F2E444-E0E0-8C7D-A88D-ABE78CBCF9A9" name="FK_LC006_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6BDE10D2-9112-DC29-6796-A90C2FD2AD02</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6D2BA6C1-7E22-DFB6-2ECD-AE21313D2348"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2802E6CF-133D-F1B0-FC05-4A47E23D56BE" name="FK_LC006_USERS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>A224BC78-1F0E-3F93-7090-8CB9367E42CA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3A5DC132-54BE-BA1C-115F-D93C336D840D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BA4A143B-F775-50C6-AD93-B43571E4178B" name="LC007_HISTORICAL">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>4CBE4500-6F83-AD9B-D006-4F4E345D959E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC007</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC007_ID" id="B9C86182-F8AC-F631-E3CB-726217BF187F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>59496B86-EA54-3B72-46EA-A57A5BF2881B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementMinValue>1</autoIncrementMinValue>
+<autoIncrementMaxValue>9999999999999999999</autoIncrementMaxValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_LC007_ID</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC007_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC007_LC003_ID" id="541300C5-DD41-AD27-A6BB-BAC8B8509E27">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>F3E632EC-881A-BA76-C636-BEC98094FE72</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,,4</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="41918293-6FD0-649B-BE81-B2A8306C02A5" referredColumn="A9F7A700-3C70-7FF1-13A4-8942EF113B79"/>
+</associations>
+</Column>
+<Column name="LC007_USER_ID" id="8BD9A8A1-836E-0433-974B-854CFE3A1B23">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0F462407-8C09-1C80-CEDE-943BEF8B176A</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC007_ACTION_DATE" id="76385789-AABD-E2DD-FA10-6FC801EB5450">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>63B6E702-7515-B045-AEB8-37A0DEBCADBB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC007_ADDITIONAL_INFO" id="816A9224-04FF-6338-6DE9-4E82CDB9123F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>DE2F2EDB-E85B-D20B-7931-A38FE6A9966C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC007_LC008_ID" id="03962BEF-3090-5FF9-7AF0-004FB5A70ACA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0B7C8F06-8856-8F20-B990-84A7FBAFF9FA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,,4</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EF184F63-5F69-DAC2-4089-BBD38327C603" referredColumn="54F7DCBB-B397-593A-A8FE-4882CB405FAD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="200B8045-2FDB-3AED-FE5F-02A181A0C918" name="PK_LC007">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>2EC779D7-6123-4324-FF39-3AAFCB6B14B9</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B9C86182-F8AC-F631-E3CB-726217BF187F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="62C98E64-535E-4C2F-156F-D69169A258CD" name="IDX_LC007">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>6DF44DE1-32EE-1B02-D5DF-CAF270A6639D</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="03962BEF-3090-5FF9-7AF0-004FB5A70ACA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BCE166B4-2019-1DBF-7695-CB59BF24447A" name="FK_LC007_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0013B2D8-4EF1-0B7B-EEB4-FE5FF007481E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="541300C5-DD41-AD27-A6BB-BAC8B8509E27"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A34C0007-D126-9AE1-6A5A-B1B17C274E9D" name="FK_LC007_LC008">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6DF44DE1-32EE-1B02-D5DF-CAF270A6639D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="03962BEF-3090-5FF9-7AF0-004FB5A70ACA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C0384573-BC3E-3AA4-AAE2-857F4A3BFBFF" name="LC008_HIST_ACTION_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EF27081B-4EBA-23AF-28E4-40DF717B8664</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC008</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC008_ID" id="54F7DCBB-B397-593A-A8FE-4882CB405FAD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0FC5D205-07C1-DAC0-F266-9A05A2DFC03F</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementMinValue>1</autoIncrementMinValue>
+<autoIncrementMaxValue>9999999999999999999</autoIncrementMaxValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_LC008_ID</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC008_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC008_ACTION_DESC" id="D34FB1CF-D50B-02A2-052C-B25643646C51">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>37AA1882-78F5-1277-24B1-E183CD4EDB9B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="50641BBC-2291-D818-B3CC-F19B90702F5E" name="PK_LC008">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>BE18F013-BBD5-C112-A30C-F94AD642FF47</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="54F7DCBB-B397-593A-A8FE-4882CB405FAD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2E052B6D-7335-E6EC-8D06-14222A6BC1D2" name="LC009_CATALOGUE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>58F9974C-F333-B763-DB1A-8FE297CDA4A1</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC009</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC009_ID" id="9A8E5D05-8E7D-01F7-7602-4D0FA1D637CD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>BFCDC82B-A1D1-F4B8-5A10-0C7DB7D1C3F6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementMinValue>1</autoIncrementMinValue>
+<autoIncrementMaxValue>9999999999999999999</autoIncrementMaxValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_LC009_ID</autoIncrementSequenceName>
+<autoIncrementTriggerName>TG_LC009_ID</autoIncrementTriggerName>
+</Column>
+<Column name="LC009_CATALOG_TYPE_ID" id="C1905036-AF0F-F203-B7B2-DD1473DA3F04">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D9BFF68C-9B42-5D20-1D0B-93BCCB3FCF13</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_CATALOG_VALUE" id="F3F2C927-6EAD-08E8-E118-74F0BECAD506">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D7086F0C-EF4C-086D-1FA1-4AE83691A9D2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_CATALOG_SHOW" id="E391DBB3-3BB0-CEFC-A59D-E059FEE8D470">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>1A88ED4C-67A6-9A3F-B631-628642BADEC5</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_CATALOG_DESC" id="2034CA6B-2089-C1EA-803B-29A7DC48F532">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>46C3FF9B-B419-CB0A-6711-E59C7011CD19</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_IN_FIELD_TYP_ID" id="334D6C64-1507-BC84-04D1-471B86723CA1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>CDDB0AB1-DBC0-D446-0125-4A7E03BBD442</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_SERVICE_ID" id="A86138FA-0206-D3C0-815A-A052E3B9AA11">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>50149D1E-DF3C-A5DE-874F-D38D4D7B7515</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_SERVICE_BLOCK_ID" id="452F33E1-7CE8-9A71-8161-7484982E0DAB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>89572F47-22BF-6539-F4CB-2BA2304A3CF8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_DATA_CATEGORY_ID" id="A42B0D19-6270-9E5F-DF9F-FE939A380904">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>1D3BEB5D-BABB-70B2-EA43-03BF331B2468</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_QUERY_TYPE_ID" id="D50C4894-EA08-A0E3-6787-DC276BFC429D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>484BE799-3B44-811A-85E1-CD432C96A8EB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_REQ_FIELD_TYPE_ID" id="5672FB42-CEE1-E9B9-9000-D9F3691BDEED">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>87565CF5-DB19-22C0-2492-486A74E54500</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC009_REQ_RSP_DATA_TYPE_ID" id="F7DEC9CB-9333-4F73-9494-427870450111">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>C5C2AF8B-80D8-1ACF-012E-0DE0BC5D099C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2B794364-6BC9-54D4-906A-6552082603CB" name="PK_LC009">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>58D730A7-4E04-DA71-76DF-7880685A3BD5</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9A8E5D05-8E7D-01F7-7602-4D0FA1D637CD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AFDBBC1D-FAB3-79C4-610F-F9D5DE4D1FF4" name="LC010_CSPS_IMP_CR">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>40FCA6C0-F529-E783-8853-A2E986223293</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC010</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC010_CSP_PK_ID" id="C0B411E0-F8B0-F347-B91E-142525DFAED7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>A0C6C406-2D33-16FF-826C-1D3C3F4D3864</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C0C542A8-CE65-4C96-0D3A-FADD1D8428E7" referredColumn="C3BD8539-78BE-55B6-3D8C-A5B7FCF68D42"/>
+</associations>
+</Column>
+<Column name="LC010_LC009_ID" id="C323D836-AFDD-F88B-3E00-22EBF50DF5D2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>DB115E4D-F2F0-916D-41C2-2FDE1725DBC5</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7EC04088-9286-D832-61B3-5AC1DE368E86" referredColumn="9A8E5D05-8E7D-01F7-7602-4D0FA1D637CD"/>
+</associations>
+</Column>
+<Column name="LC010_IMPLEMENTS" id="8394616F-A3B2-AC20-27FD-60B40EE84096">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-29 07:55:06 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0B517347-E2F6-7233-687C-40710094FDF7" name="PK_LC010">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>4307103B-1995-B0F2-EB55-3D5DA440C0C8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C0B411E0-F8B0-F347-B91E-142525DFAED7"/>
+<colUsage columnID="C323D836-AFDD-F88B-3E00-22EBF50DF5D2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B6E84A48-4138-92C0-0BAA-7245DB293CAF" name="FK_LC010_CSPS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>81DD80BB-894F-94FA-B599-EE5C77273DA0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C0B411E0-F8B0-F347-B91E-142525DFAED7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F39F588A-08A0-2D9E-0C1F-697200E677D7" name="FK_LC010_LC009">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>DFACD00E-0B91-51D5-76A9-451F5577365C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C323D836-AFDD-F88B-3E00-22EBF50DF5D2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5887F046-85C6-F688-4197-04916A93B2D3" name="LC011_IN_FIELD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>4ACC3C5B-204E-8A2A-C051-9521D2694630</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc011_infields</ordsAlias>
+<abbreviation>LC011</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC014_LC019_ID" id="4882D0D2-890B-4355-0D1F-2099BA668F93">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>A5DDC131-D883-5DC4-9A3B-56E492DA1A21</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7652AB7A-E828-CE99-9C23-84D4EC21EB94" referredColumn="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</associations>
+</Column>
+<Column name="LC014_VALUE" id="7A6C282D-BB8C-733B-4FC9-5115B64BA18A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>41D6CFED-5AD7-C825-22C4-CC3D4C2D02C5</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2B62065C-403F-8F4C-67C8-AA2BD82152E1" name="PK_LC011">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>93B666F1-9939-7BFE-C552-9FE3362FF437</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4882D0D2-890B-4355-0D1F-2099BA668F93"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9BA76368-BF3F-69AD-31E7-DCD4DCC8AEFD" name="FK_LC011_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>EE2A5B89-5B22-A9EA-686B-C025C5E19172</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4882D0D2-890B-4355-0D1F-2099BA668F93"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="264F4A9E-08AA-9E4C-04E0-59EAC3416511" name="LC012_IN_FIELD_PHONE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D3FBB581-0B82-82F1-B792-CFBE40A4AFDB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc012_infield_phone</ordsAlias>
+<abbreviation>LC012</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC012_LC019_ID" id="3E9CA7F4-99E1-4E4B-B037-AE1AFB28E323">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>8AE71EC1-CBDF-6434-C71E-623852458EF3</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0E9F3213-5925-7443-D335-77AFCB145BB8" referredColumn="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</associations>
+</Column>
+<Column name="LC012_COUNTRY_ID" id="293E6FE6-DFA7-F97F-4FF1-DFD0AA50560B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>7823B140-C146-F601-5E5A-3ED27A820E92</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC012_PHONE_NUMBER" id="35DD7071-D268-3895-6FCF-303915C186B6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>FC4923F3-EE0B-DF39-A15C-15E181D79B0C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EE0F3A60-5E1A-C652-EAAB-228300C27052" name="PK_LC012">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>DD7BC950-40E1-9A8A-B2C6-55E03907A89E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3E9CA7F4-99E1-4E4B-B037-AE1AFB28E323"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="89665885-62CF-B8E4-291F-FDEF9F990E72" name="FK_LC012_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>54F4357F-61E0-42F7-4E98-36E31D7D32E6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3E9CA7F4-99E1-4E4B-B037-AE1AFB28E323"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B9FCF333-5021-791C-C6E2-65C86384EDC3" name="LC013_IN_FIELD_PAYMENTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>F156163F-0AA9-FD55-5E2B-940BA740491E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc013_infield_payments</ordsAlias>
+<abbreviation>LC013</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC013_LC019_ID" id="9B4B54DD-D819-E7D0-6DCB-6589E69261A3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>CB98FB41-26C5-7E98-23CB-F5C4589C110E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="20974EAA-10CB-8572-3F43-F67554CCB0FD" referredColumn="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</associations>
+</Column>
+<Column name="LC013_PAYMENT_METHOD_NUM" id="C51FD700-5AF4-1750-FE75-3311FE53434F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B35F5A58-871C-A78C-52C1-34BEC8D5E660</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC013_PAYMENT_AMOUNT" id="6160542D-24C9-DDA2-CE71-6EB27C51EC5E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>4A674D70-7FE5-B7A4-F21D-B4AC276F94EA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC013_PAYMENT_DATE" id="1062ED9C-21D7-A8DC-0DE1-D4B26DA90F90">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>CF2B5A3F-CA16-AE37-21F4-042DC7438AD7</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="93E082D4-2191-784A-684D-B0A92A450C72" name="PK_LC013">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>2B5122EC-5F80-715B-E906-D4EA9477D36C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9B4B54DD-D819-E7D0-6DCB-6589E69261A3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4D3AA54B-E27C-006F-C163-FD0ED8307717" name="FK_LC013_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>299CE348-9B63-4BC9-1A91-AF0239786EEF</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9B4B54DD-D819-E7D0-6DCB-6589E69261A3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B168AF7F-8875-10D9-B8DE-2E178BE3E1E6" name="LC014_IN_FIELD_IP_PORT">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>13AFD917-12BD-38DB-22E5-CBD508594B5B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc014_infield_ip_port</ordsAlias>
+<abbreviation>LC014</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC014_LC019_ID" id="E9C1828D-A6FB-A065-061E-44800A8CDAB0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>853DBCF0-9307-14D4-FA15-6033AE602F5A</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="41C0F826-8B24-B79C-7025-0FE150DCD313" referredColumn="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</associations>
+</Column>
+<Column name="LC014_IP_V4_BINARY_ADD" id="4CC535BA-2ECF-6DB8-7609-F738DF93D93C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>2FD353F8-F755-4509-CDA1-DCFBF19E47DD</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC014_IP_V6_BINARY_ADD" id="D28B73FB-77EA-E7D0-9C45-D1604CD5A714">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B85466EB-5716-6858-6C38-3C5C18CCAAAC</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC014_IP_TEXT_ADD" id="BDE126F8-B156-2D0D-3680-A5A8E9D4765D">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>65A04640-0C90-2DAD-28D8-376E7B495563</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>45 CHAR</dataTypeSize>
+<ownDataTypeParameters>45 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC014_PORT_NUMBER" id="639DED0D-9CEC-ECEA-0ADD-D95A230CB23E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>229E8C83-7039-D6A9-7CF1-518FB58147F6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC014_LC020_ID" id="660BA52F-A8E1-72C9-106B-CB56609879F8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-02 12:35:14 UTC</createdTime>
+<generatorID>BEBF62FA-C408-B21C-9CA7-2279525BFB68</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A2D498FB-57F7-3B6E-E855-478E25117F4F" referredColumn="057D60B1-B41D-CE26-71BB-B4C11032DDAF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8031A6A3-AD67-A1D9-992E-3051699439D8" name="PK_LC014">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>E460B54B-060E-27C6-2595-27E19182EC0E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E9C1828D-A6FB-A065-061E-44800A8CDAB0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="695CE916-39A4-31F0-132D-6CB4DC9FDE2A" name="FK_LC014_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>2DCB29B1-D76A-3247-26C1-221B7329998B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E9C1828D-A6FB-A065-061E-44800A8CDAB0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DB3296D0-8BCE-A615-25A1-8A441AE48C8D" name="FK_LC014_LC020">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-02 12:35:14 UTC</createdTime>
+<generatorID>D67DCEF3-5A36-38B6-F8D1-FF7109144828</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="660BA52F-A8E1-72C9-106B-CB56609879F8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1C6D747F-328F-5228-F867-F761B7BDEB87" name="LC015_IN_FIELD_AUTH_INF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>FA67A445-9327-548C-ABCF-FDA1624712BF</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>l015_infield_auth_inf</ordsAlias>
+<abbreviation>LC015</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC015_LC019_ID" id="90A2937C-82B4-7CD0-1C0D-940D963EC3F2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>5D69F5B8-1796-A53A-A63B-693673044B0D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6DFD5529-7ED6-42B2-7A19-0EA95A08C319" referredColumn="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</associations>
+</Column>
+<Column name="LC015_AUTH_INF_DOCUMENT" id="16016CD2-0811-A9F8-E979-C2F53C85C06E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>A89C6A4C-E82C-1520-F902-AA157E4D1648</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC015_AUTH_INF_TYPE" id="2FED9A91-8BE7-B830-E87E-B19137F0B99E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>C429AFCF-406F-F8A8-2C52-D8F2CF3CF3BD</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B499A64C-ACA9-4A39-6B64-30B8B88DD669" name="PK_L015">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>FCD3183C-2904-57DE-9726-26DA499FF68C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="90A2937C-82B4-7CD0-1C0D-940D963EC3F2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CC994D66-7618-33D6-0315-D4E45704D3DF" name="FK_L015_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>BDF46969-D5AF-6E88-CC2C-6AA8D838B9E8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="90A2937C-82B4-7CD0-1C0D-940D963EC3F2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1F422861-9F8F-02A9-77E0-7F9012B3B574" name="LC016_IN_FIELD_NUM_SERIE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6F76E3D0-28B2-166C-43DE-5C6FFA28E6B1</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc016_infield_num_serie</ordsAlias>
+<abbreviation>LC016</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC016_LC019_ID" id="0A8CFFBF-ABBA-5DAF-060D-B3962B40FABD">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EA8B6127-E70F-FAC9-11D5-D597450D9FEE</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1DD519D7-770F-A4DA-E4A3-5E2A082BA00C" referredColumn="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</associations>
+</Column>
+<Column name="LC016_DEVICE_ID_TYPE" id="215768CD-5CEF-399C-F366-0B67B972565F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>9EC7071E-B0DF-BAB7-6A88-6F9751501FC2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC016_PHONE_DEVICE_ID" id="0F4F9418-8A90-C19C-6C66-AC1B274D0561">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>D43D63E4-C844-C10E-405B-A313F12D15F8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC016_SUBSCRIBER_ID" id="ECE192D1-93F7-AA11-30AB-6E0E4ADDA9F6">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B53808E1-01AE-771F-D65F-A64A3E1E55B2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC016_NATIONAL_PHONE_DEVICE" id="5511BB63-BE14-70E7-F26B-D53D0DDAED17">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>8297F462-DDB0-65B0-52A6-43E54E001FB2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2 CHAR</dataTypeSize>
+<ownDataTypeParameters>2 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3F5459A4-66C2-9442-0FB9-2086074913A9" name="PK_LC016">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>3152C4DD-FED7-31AC-D257-98F1641793E2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0A8CFFBF-ABBA-5DAF-060D-B3962B40FABD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F7434051-9C6B-D7E5-063F-033749D70E05" name="FK_LC016_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>24FD67C1-49C7-08F9-0624-C76651082CDD</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0A8CFFBF-ABBA-5DAF-060D-B3962B40FABD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BDAD78B7-B84D-9B09-5039-2EDFED5DB399" name="LC017_IN_FIELD_COORDINATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>4CBC7210-8E23-13CB-1F50-04F0C047D065</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc017_infield_coordinates</ordsAlias>
+<abbreviation>LC017</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC017_LC019_ID" id="A575F239-A919-5B08-E04F-5C9DCBD4A892">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>7C8EFD42-9B8D-DCA6-636E-2C3AA64819E9</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7AFC581F-A8B3-8866-D405-F253CAF87A3C" referredColumn="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</associations>
+</Column>
+<Column name="LC017_LATITUDE" id="0BCF3767-3B03-8F93-A8C6-6AFC1A94AFF3">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>81422EAE-BFD9-56AC-5223-B2342124BDD0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC017_LONGITUDE" id="844A3AB7-ABA4-791F-3D5B-183E88B07809">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>2E3B5FB6-11C7-BF2E-530C-34D6373B7888</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>11 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC017_MAP_DATUM" id="41F84143-DF4D-F176-42E1-1E89022B7CEF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>F80DEE23-6DBE-1BB2-41C8-512A18E0FEFD</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC017_AZIMUTH" id="2B2A45B6-4C19-98EF-89CD-6AAA663124A9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>837EED04-0406-9591-5488-F7D0AACDE942</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>3 CHAR</dataTypeSize>
+<ownDataTypeParameters>3 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5B3CF254-E9F2-F043-77DE-C53D484BCAF3" name="PK_LC017">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>F38479E0-7DF5-4C3C-873A-210F7153FDBE</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A575F239-A919-5B08-E04F-5C9DCBD4A892"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="75B222EB-7A43-7C2A-F90F-65246B95C849" name="FK_LC017_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>C5D67DC2-8070-A09F-9833-9E7579BBC1BF</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A575F239-A919-5B08-E04F-5C9DCBD4A892"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C619B7D7-DDB1-7A30-B14E-F820BE7C9E55" name="LC018_IN_FIELD_NAMES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>767B2FCC-6D4C-CF62-DCAB-BA47E56133AF</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc018_infield_names</ordsAlias>
+<abbreviation>LC018</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC019_LC003_ID" id="BA1B6FEE-803E-A1F4-0D8F-EB721C3A83EC">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>CA75A279-C304-BAEC-B7F3-8B2769286BE8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F4D2C645-50BB-0259-2B97-D48383692C1B" referredColumn="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</associations>
+</Column>
+<Column name="LC018_SALUTATION" id="FBB6DED8-775F-6F0B-F90D-773AD87CB7C8">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>5EDA462D-7288-EE3D-E43E-B0F596CE7A41</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC018_FIRSTNAME" id="A04393E8-A42D-DB60-A539-4DD743D596E2">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>AC62CCBA-E434-1B0B-3B94-9DDA0179C2B4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC018_MIDDLE_NAMES" id="F4773D4E-8FC6-B1E3-1CD0-4BE69C83D709">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>A92AFEB8-53A6-58A2-9799-198A18610441</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC018_SURNAME" id="3F68DAE9-448F-6E5E-C841-73DCC2BB0FBB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0BDF7AF0-4A79-BE77-168F-132A0791F770</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC018_SURNAME_PREFIX" id="5F03A5F4-6B39-3DA8-86A3-B18859B50540">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>9CFEBC24-EF51-64A4-5C66-2C2D620B8D1D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC018_SURNAME_SUFIX" id="4B7E8301-30CC-AB29-F609-5CB58C481227">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>71F72944-84E3-FE52-C76B-07C261860AE8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC018_SECOND_SURNAME" id="8664E4F0-F08B-6999-62A2-99D62823EDAB">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>E99F9A3D-1166-5F48-D7F9-9EB50424E4BE</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC018_SECOND_SURNAME_PREFIX" id="D3A02924-A16E-28FA-4CE5-F6FE1CB07E65">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>24E44350-71D4-F1E5-5FE4-3D4B71992FCE</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC018_SECOND_SURNAME_SUFFIX" id="94D5BBF5-97FB-480A-E910-E1C3DD5306C0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>BE2E184A-2BFB-FA9B-A9FF-7635E987993A</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E2028F9B-E0A9-179D-F01B-4594B361DA8F" name="PK_LC018">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>94FA7C28-B521-6EE3-9D2D-3A3D509523C5</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BA1B6FEE-803E-A1F4-0D8F-EB721C3A83EC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="24C807AF-F065-3FD8-5914-2204CB09474A" name="FK_LC018_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>8A4B6AB5-7D76-9F10-CA8D-6A353051BBCB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BA1B6FEE-803E-A1F4-0D8F-EB721C3A83EC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A4461D27-109F-24DB-0D02-9086E5A902C3" name="LC019_IN_FIELD_CORE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6D971761-B8B5-9E90-A723-607C5C945D72</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<ordsAlias>lc019_input_field_core</ordsAlias>
+<abbreviation>LC019</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC019_LC003_ID" id="15294F05-FB47-ECF3-E9DB-79108DDB6FE0">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>AD0E14F3-82D4-084A-55CF-AC30192B8EEB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="42B5AA62-277A-B6A4-2652-CE0566203EBF" referredColumn="A9F7A700-3C70-7FF1-13A4-8942EF113B79"/>
+</associations>
+</Column>
+<Column name="LC019_IN_FIELD_VALUE" id="4C6BCBAA-AB3C-7724-C928-9543225C4E6B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>03051F1E-FF05-A72D-B828-A37589BCA0D4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC019_IN_FIELD_SHOW" id="1775C1DF-3B0E-D20C-DF64-B6D2A04F13CA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>DC2C764E-3CFA-3179-8F61-E7713F50AC73</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC019_IF_TYPE_PK_ID" id="EC9E21CA-7056-966C-7D33-81A45BA4378E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>9DD43B63-C0C1-597B-F6A3-E71EA561F261</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8EF99597-A836-A153-E44B-387E3F0C4DF2" referredColumn="23C3C09A-CD2A-EBD0-0C63-6897C3F32EBE"/>
+</associations>
+</Column>
+<Column name="LC019_LC002_ID" id="1ABEB809-7FF2-F49E-7299-9EBCA81A9123">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 11:26:31 UTC</createdTime>
+<generatorID>9B2770C0-E90C-412E-600A-212817C51DC0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2 - opcion particionado JUAN</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,19,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC019_LC002_DATE" id="64B52B2C-74DC-9741-1EF6-C316E42651E1">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-05 11:26:31 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2 - opcion particionado JUAN</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3B9B0990-4BD0-B61C-F104-679CE1874195" name="PK_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>08ABA4F8-EB73-5898-CE2A-4E3676702747</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="355501F2-A82F-91F8-67E3-6E6FDDC5115D" name="IDX_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>EB698281-7087-9E58-2DDC-D9821BE64538</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="EC9E21CA-7056-966C-7D33-81A45BA4378E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C6FF73F7-B249-6F6E-5618-364C360A6BB3" name="FK_LC019_IN_FIELD_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EB698281-7087-9E58-2DDC-D9821BE64538</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EC9E21CA-7056-966C-7D33-81A45BA4378E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FD5037A2-3CB6-DA42-61F9-E6079C254608" name="FK_LC019_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>A10119B7-AFC9-3DA2-BE45-2A80F0FF427B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15294F05-FB47-ECF3-E9DB-79108DDB6FE0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D93A09D0-CA42-2A06-59C9-6478FF6E28EE" name="LC020_IP_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-02 12:35:14 UTC</createdTime>
+<generatorID>A136B166-AA21-B2DF-D919-A514423428F4</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>LC020</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC020_ID" id="057D60B1-B41D-CE26-71BB-B4C11032DDAF">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-02 12:35:14 UTC</createdTime>
+<generatorID>D1E9A730-79C2-6CED-D485-8D1BDC476866</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC020_TYPE_DESC" id="57F32A1F-D7D4-365B-8B6B-27EC0DEB2AC7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-02 12:35:14 UTC</createdTime>
+<generatorID>BDBC852F-269C-8B07-67FC-4AEAAA0F9BB2</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="936370FE-53D2-F7E3-09D4-278BDF89B742" name="PK_LC020">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-02 12:35:14 UTC</createdTime>
+<generatorID>DB9FC17C-F4F9-C889-EB65-37CEE87D125F</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="057D60B1-B41D-CE26-71BB-B4C11032DDAF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EDB7683E-A078-C4BA-CD65-6A77C20CBF62" name="PROCEDURE_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>9EC55363-5A5B-B6D7-1A5D-E190A133DC5A</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<abbreviation>PROC_TYPES</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PROCEDURE_TYPE_ID" id="8C9AE4DA-E655-530C-C85E-0C2782DCDFCA">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>DAD1C360-8C59-3E72-BF16-ABD9B847569E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="75ECD76C-7A00-BCEC-7882-9EB2EBABEE39" name="PK_PROC_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>C579236F-1BBE-48FD-835A-16C6F4A02124</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8C9AE4DA-E655-530C-C85E-0C2782DCDFCA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
+</Tables>
+<ForeignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1D852EE0-985D-342D-832A-565BF74E80EF" containerWithKeyObject="B7F10558-C76D-B1FF-423F-531B128BD5D2" localFKIndex="EFE81970-D251-A724-8377-1D4F6BB43789" name="FK_COURTS_COURT_TYPE">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EE8BD09F-DAAD-BE36-5059-551928ED344D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>COURT_TYPES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>FC63A893-AE56-A5A7-C77F-5F22768E1C94</referredTableID>
+<keyObject>B2AE8E80-4C8D-4FCD-95E3-99A9BA7ADA0D</keyObject>
+<referredKeyID>B2AE8E80-4C8D-4FCD-95E3-99A9BA7ADA0D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>COURT_TYPE_PK_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="6DFD5529-7ED6-42B2-7A19-0EA95A08C319" containerWithKeyObject="1C6D747F-328F-5228-F867-F761B7BDEB87" localFKIndex="CC994D66-7618-33D6-0315-D4E45704D3DF" name="FK_L015_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>BDF46969-D5AF-6E88-CC2C-6AA8D838B9E8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC019_IN_FIELD_CORE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4461D27-109F-24DB-0D02-9086E5A902C3</referredTableID>
+<keyObject>3B9B0990-4BD0-B61C-F104-679CE1874195</keyObject>
+<referredKeyID>3B9B0990-4BD0-B61C-F104-679CE1874195</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC019_LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B737BB1B-195D-6C38-D2C2-A9F189C35DD7" containerWithKeyObject="67A4BBB7-FF8B-6137-C7AA-7E7BFCF807BF" localFKIndex="F7D483B0-B632-B68A-3071-C890119A3424" name="FK_LC002_COURTS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>313B6EC4-E79D-E256-9F12-5299CB807037</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>COURTS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B7F10558-C76D-B1FF-423F-531B128BD5D2</referredTableID>
+<keyObject>0070B04C-83DE-1B33-AF74-35BB8B79D1F7</keyObject>
+<referredKeyID>0070B04C-83DE-1B33-AF74-35BB8B79D1F7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>COURT_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="13C3ECB9-3DEB-6401-6D2D-1D3065E521D7" containerWithKeyObject="67A4BBB7-FF8B-6137-C7AA-7E7BFCF807BF" localFKIndex="83946A50-CBFB-415A-7B6B-0209CE8DE43F" name="FK_LC002_CSPS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6767CC96-2E53-3335-41BB-386A3F09D07D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>CSPS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1F41C7A5-40F7-769D-CB9E-9B16938CE467</referredTableID>
+<keyObject>8B666AB4-7E76-92F3-6C49-D6B4E57216E2</keyObject>
+<referredKeyID>8B666AB4-7E76-92F3-6C49-D6B4E57216E2</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CSP_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="42115E46-CCF9-8D35-FCDA-C4706FC1EFF2" containerWithKeyObject="67A4BBB7-FF8B-6137-C7AA-7E7BFCF807BF" localFKIndex="FACDC369-F049-CFC8-30E5-E1BA27438F86" name="FK_LC002_LC001">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6047528F-FFFE-8D13-3DAE-7638C86826B8</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC001_DILIGENCIAS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AD2D575C-0742-34CA-3C74-A118A3571457</referredTableID>
+<keyObject>041717BC-81E4-9782-71C9-DD5A6520F4BE</keyObject>
+<referredKeyID>041717BC-81E4-9782-71C9-DD5A6520F4BE</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC001_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CE66F1B1-4E5A-8B44-6E05-85F966C3A180" containerWithKeyObject="67A4BBB7-FF8B-6137-C7AA-7E7BFCF807BF" localFKIndex="747B42D8-8DBE-0168-DDA8-649F95C70015" name="FK_LC002_PROC_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>8E9ABD68-DB3A-760F-108E-586F60A659D6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>PROCEDURE_TYPES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>EDB7683E-A078-C4BA-CD65-6A77C20CBF62</referredTableID>
+<keyObject>75ECD76C-7A00-BCEC-7882-9EB2EBABEE39</keyObject>
+<referredKeyID>75ECD76C-7A00-BCEC-7882-9EB2EBABEE39</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>PROCEDURE_TYPE_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D7B2A49D-7FE6-2F21-FEEF-4C2CB1BE9F30" containerWithKeyObject="9EA0595C-2085-7DB5-06D5-9569EB244F6D" localFKIndex="217F99DD-FD02-E64A-9695-C057D883DDB6" name="FK_LC003_FLOW_STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>ED6007E2-791D-DF9E-4386-D3F4239BAE0E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>FLOW_STATES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>246A4806-766C-7B7C-4AEC-5A8A55E41922</referredTableID>
+<keyObject>F11EDE5D-FFA1-5CD1-DA73-93A2013F7E69</keyObject>
+<referredKeyID>F11EDE5D-FFA1-5CD1-DA73-93A2013F7E69</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>FLOW_STATE_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="3DF872CF-417B-5209-6A2B-6659D16E865F" containerWithKeyObject="9EA0595C-2085-7DB5-06D5-9569EB244F6D" localFKIndex="96BF27D0-A403-A0D9-9692-11F42953A76F" name="FK_LC003_HI_STATES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>70B01467-506D-1D42-DA84-B91123A0BF54</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>HI_STATES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>957B4139-A0F4-72F8-4094-882EA284CBC0</referredTableID>
+<keyObject>F676425A-F4C4-9836-B34B-44115CD6FE87</keyObject>
+<referredKeyID>F676425A-F4C4-9836-B34B-44115CD6FE87</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>HI_STATE_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="66AB3203-82C8-1A02-2D2F-AA1CB3187746" containerWithKeyObject="9EA0595C-2085-7DB5-06D5-9569EB244F6D" localFKIndex="57C61B0E-799E-1AAE-8E8E-CB4C96362449" name="FK_LC003_LC002">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>294D1D3D-8A3D-B86C-90CE-9DEE2ACB2967</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC002_OFICIOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>67A4BBB7-FF8B-6137-C7AA-7E7BFCF807BF</referredTableID>
+<keyObject>25261941-B5B2-E206-F0F8-E82CC1204497</keyObject>
+<referredKeyID>25261941-B5B2-E206-F0F8-E82CC1204497</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC002_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="6B2DD73A-8B1C-AC85-1BAE-5468F131C0A5" containerWithKeyObject="9EA0595C-2085-7DB5-06D5-9569EB244F6D" localFKIndex="3A364185-3E3F-B2DD-8587-ABD40D76DDE9" name="FK_LC003_LC005">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>B9DFC8E6-CAA0-256E-E13E-35C5EE2D3DBB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC005_REQ_ATTACHMENTS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>01A52520-45BB-58CB-9C86-7F86CFAF15A1</referredTableID>
+<keyObject>B156CEF5-87E3-C081-15D2-27CF80DB7FF4</keyObject>
+<referredKeyID>B156CEF5-87E3-C081-15D2-27CF80DB7FF4</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC005_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E6CAEB60-6B07-6B58-F0ED-DD5A437D9A9F" containerWithKeyObject="9EA0595C-2085-7DB5-06D5-9569EB244F6D" localFKIndex="066DCF67-998E-5EEC-EFCE-CCF07A580255" name="FK_LC003_LC009">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>F99DA6F3-0476-73E6-1EB4-2AC316CE452D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC009_CATALOGUE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2E052B6D-7335-E6EC-8D06-14222A6BC1D2</referredTableID>
+<keyObject>2B794364-6BC9-54D4-906A-6552082603CB</keyObject>
+<referredKeyID>2B794364-6BC9-54D4-906A-6552082603CB</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC009_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2903A564-C1BD-41F2-9705-6F51F89A6226" containerWithKeyObject="016BFA5E-1428-7A1B-BEAE-D3AAAA196963" localFKIndex="3579E9AE-8761-FF70-7BC0-2FF8D3BE3F24" name="FK_LC004_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>815DB2CD-6341-C4C5-FBE4-3883599CA102</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC003_REQUESTS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9EA0595C-2085-7DB5-06D5-9569EB244F6D</referredTableID>
+<keyObject>3EE6311B-B02E-62A7-0F8F-8552CDBED07A</keyObject>
+<referredKeyID>3EE6311B-B02E-62A7-0F8F-8552CDBED07A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1528329A-450A-A925-3723-FE38FEA35ABC" containerWithKeyObject="AE0BFC71-CA9F-D285-0E2C-C05FAE016589" localFKIndex="08F2E444-E0E0-8C7D-A88D-ABE78CBCF9A9" name="FK_LC006_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6BDE10D2-9112-DC29-6796-A90C2FD2AD02</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC003_REQUESTS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9EA0595C-2085-7DB5-06D5-9569EB244F6D</referredTableID>
+<keyObject>3EE6311B-B02E-62A7-0F8F-8552CDBED07A</keyObject>
+<referredKeyID>3EE6311B-B02E-62A7-0F8F-8552CDBED07A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8BD828C3-7413-CDB3-2FC1-AE7028E2089F" containerWithKeyObject="AE0BFC71-CA9F-D285-0E2C-C05FAE016589" localFKIndex="2802E6CF-133D-F1B0-FC05-4A47E23D56BE" name="FK_LC006_USERS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>A224BC78-1F0E-3F93-7090-8CB9367E42CA</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>AD_USERS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>939C20B8-4C6E-4649-C603-8E98BC8E1FFB</referredTableID>
+<keyObject>A928A16A-D934-02F2-FC42-F19A799A631C</keyObject>
+<referredKeyID>A928A16A-D934-02F2-FC42-F19A799A631C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>AD_USER_PK_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="41918293-6FD0-649B-BE81-B2A8306C02A5" containerWithKeyObject="BA4A143B-F775-50C6-AD93-B43571E4178B" localFKIndex="BCE166B4-2019-1DBF-7695-CB59BF24447A" name="FK_LC007_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>0013B2D8-4EF1-0B7B-EEB4-FE5FF007481E</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC003_REQUESTS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9EA0595C-2085-7DB5-06D5-9569EB244F6D</referredTableID>
+<keyObject>3EE6311B-B02E-62A7-0F8F-8552CDBED07A</keyObject>
+<referredKeyID>3EE6311B-B02E-62A7-0F8F-8552CDBED07A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EF184F63-5F69-DAC2-4089-BBD38327C603" containerWithKeyObject="BA4A143B-F775-50C6-AD93-B43571E4178B" localFKIndex="A34C0007-D126-9AE1-6A5A-B1B17C274E9D" name="FK_LC007_LC008">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>6DF44DE1-32EE-1B02-D5DF-CAF270A6639D</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC008_HIST_ACTION_TYPES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C0384573-BC3E-3AA4-AAE2-857F4A3BFBFF</referredTableID>
+<keyObject>50641BBC-2291-D818-B3CC-F19B90702F5E</keyObject>
+<referredKeyID>50641BBC-2291-D818-B3CC-F19B90702F5E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC008_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C0C542A8-CE65-4C96-0D3A-FADD1D8428E7" containerWithKeyObject="AFDBBC1D-FAB3-79C4-610F-F9D5DE4D1FF4" localFKIndex="B6E84A48-4138-92C0-0BAA-7245DB293CAF" name="FK_LC010_CSPS">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>81DD80BB-894F-94FA-B599-EE5C77273DA0</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>CSPS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1F41C7A5-40F7-769D-CB9E-9B16938CE467</referredTableID>
+<keyObject>8B666AB4-7E76-92F3-6C49-D6B4E57216E2</keyObject>
+<referredKeyID>8B666AB4-7E76-92F3-6C49-D6B4E57216E2</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CSP_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7EC04088-9286-D832-61B3-5AC1DE368E86" containerWithKeyObject="AFDBBC1D-FAB3-79C4-610F-F9D5DE4D1FF4" localFKIndex="F39F588A-08A0-2D9E-0C1F-697200E677D7" name="FK_LC010_LC009">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>DFACD00E-0B91-51D5-76A9-451F5577365C</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC009_CATALOGUE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2E052B6D-7335-E6EC-8D06-14222A6BC1D2</referredTableID>
+<keyObject>2B794364-6BC9-54D4-906A-6552082603CB</keyObject>
+<referredKeyID>2B794364-6BC9-54D4-906A-6552082603CB</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC009_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7652AB7A-E828-CE99-9C23-84D4EC21EB94" containerWithKeyObject="5887F046-85C6-F688-4197-04916A93B2D3" localFKIndex="9BA76368-BF3F-69AD-31E7-DCD4DCC8AEFD" name="FK_LC011_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>EE2A5B89-5B22-A9EA-686B-C025C5E19172</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC019_IN_FIELD_CORE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4461D27-109F-24DB-0D02-9086E5A902C3</referredTableID>
+<keyObject>3B9B0990-4BD0-B61C-F104-679CE1874195</keyObject>
+<referredKeyID>3B9B0990-4BD0-B61C-F104-679CE1874195</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC019_LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="0E9F3213-5925-7443-D335-77AFCB145BB8" containerWithKeyObject="264F4A9E-08AA-9E4C-04E0-59EAC3416511" localFKIndex="89665885-62CF-B8E4-291F-FDEF9F990E72" name="FK_LC012_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>54F4357F-61E0-42F7-4E98-36E31D7D32E6</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC019_IN_FIELD_CORE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4461D27-109F-24DB-0D02-9086E5A902C3</referredTableID>
+<keyObject>3B9B0990-4BD0-B61C-F104-679CE1874195</keyObject>
+<referredKeyID>3B9B0990-4BD0-B61C-F104-679CE1874195</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC019_LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="20974EAA-10CB-8572-3F43-F67554CCB0FD" containerWithKeyObject="B9FCF333-5021-791C-C6E2-65C86384EDC3" localFKIndex="4D3AA54B-E27C-006F-C163-FD0ED8307717" name="FK_LC013_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>299CE348-9B63-4BC9-1A91-AF0239786EEF</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC019_IN_FIELD_CORE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4461D27-109F-24DB-0D02-9086E5A902C3</referredTableID>
+<keyObject>3B9B0990-4BD0-B61C-F104-679CE1874195</keyObject>
+<referredKeyID>3B9B0990-4BD0-B61C-F104-679CE1874195</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC019_LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="41C0F826-8B24-B79C-7025-0FE150DCD313" containerWithKeyObject="B168AF7F-8875-10D9-B8DE-2E178BE3E1E6" localFKIndex="695CE916-39A4-31F0-132D-6CB4DC9FDE2A" name="FK_LC014_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>2DCB29B1-D76A-3247-26C1-221B7329998B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC019_IN_FIELD_CORE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4461D27-109F-24DB-0D02-9086E5A902C3</referredTableID>
+<keyObject>3B9B0990-4BD0-B61C-F104-679CE1874195</keyObject>
+<referredKeyID>3B9B0990-4BD0-B61C-F104-679CE1874195</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC019_LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A2D498FB-57F7-3B6E-E855-478E25117F4F" containerWithKeyObject="B168AF7F-8875-10D9-B8DE-2E178BE3E1E6" localFKIndex="DB3296D0-8BCE-A615-25A1-8A441AE48C8D" name="FK_LC014_LC020">
+<createdBy>DARS</createdBy>
+<createdTime>2018-07-02 12:35:14 UTC</createdTime>
+<generatorID>D67DCEF3-5A36-38B6-F8D1-FF7109144828</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC020_IP_TYPES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D93A09D0-CA42-2A06-59C9-6478FF6E28EE</referredTableID>
+<keyObject>936370FE-53D2-F7E3-09D4-278BDF89B742</keyObject>
+<referredKeyID>936370FE-53D2-F7E3-09D4-278BDF89B742</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC020_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1DD519D7-770F-A4DA-E4A3-5E2A082BA00C" containerWithKeyObject="1F422861-9F8F-02A9-77E0-7F9012B3B574" localFKIndex="F7434051-9C6B-D7E5-063F-033749D70E05" name="FK_LC016_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>24FD67C1-49C7-08F9-0624-C76651082CDD</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC019_IN_FIELD_CORE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4461D27-109F-24DB-0D02-9086E5A902C3</referredTableID>
+<keyObject>3B9B0990-4BD0-B61C-F104-679CE1874195</keyObject>
+<referredKeyID>3B9B0990-4BD0-B61C-F104-679CE1874195</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC019_LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7AFC581F-A8B3-8866-D405-F253CAF87A3C" containerWithKeyObject="BDAD78B7-B84D-9B09-5039-2EDFED5DB399" localFKIndex="75B222EB-7A43-7C2A-F90F-65246B95C849" name="FK_LC017_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>C5D67DC2-8070-A09F-9833-9E7579BBC1BF</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC019_IN_FIELD_CORE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4461D27-109F-24DB-0D02-9086E5A902C3</referredTableID>
+<keyObject>3B9B0990-4BD0-B61C-F104-679CE1874195</keyObject>
+<referredKeyID>3B9B0990-4BD0-B61C-F104-679CE1874195</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC019_LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F4D2C645-50BB-0259-2B97-D48383692C1B" containerWithKeyObject="C619B7D7-DDB1-7A30-B14E-F820BE7C9E55" localFKIndex="24C807AF-F065-3FD8-5914-2204CB09474A" name="FK_LC018_LC019">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:20 UTC</createdTime>
+<generatorID>8A4B6AB5-7D76-9F10-CA8D-6A353051BBCB</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC019_IN_FIELD_CORE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4461D27-109F-24DB-0D02-9086E5A902C3</referredTableID>
+<keyObject>3B9B0990-4BD0-B61C-F104-679CE1874195</keyObject>
+<referredKeyID>3B9B0990-4BD0-B61C-F104-679CE1874195</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC019_LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8EF99597-A836-A153-E44B-387E3F0C4DF2" containerWithKeyObject="A4461D27-109F-24DB-0D02-9086E5A902C3" localFKIndex="C6FF73F7-B249-6F6E-5618-364C360A6BB3" name="FK_LC019_IN_FIELD_TYPES">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>EB698281-7087-9E58-2DDC-D9821BE64538</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>INPUT_FIELD_TYPES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>76A47200-FDBA-3A94-795C-4D221F7F2A78</referredTableID>
+<keyObject>8DD319C9-5FA1-2037-5CED-F1580981EB9C</keyObject>
+<referredKeyID>8DD319C9-5FA1-2037-5CED-F1580981EB9C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>IN_FIELD_TYPE_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="42B5AA62-277A-B6A4-2652-CE0566203EBF" containerWithKeyObject="A4461D27-109F-24DB-0D02-9086E5A902C3" localFKIndex="FD5037A2-3CB6-DA42-61F9-E6079C254608" name="FK_LC019_LC003">
+<createdBy>DARS</createdBy>
+<createdTime>2018-06-21 09:55:19 UTC</createdTime>
+<generatorID>A10119B7-AFC9-3DA2-BE45-2A80F0FF427B</generatorID>
+<ownerDesignName>Diseño LEC datamodeler_v2</ownerDesignName>
+<referredTableLongName>LC003_REQUESTS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9EA0595C-2085-7DB5-06D5-9569EB244F6D</referredTableID>
+<keyObject>3EE6311B-B02E-62A7-0F8F-8552CDBED07A</keyObject>
+<referredKeyID>3EE6311B-B02E-62A7-0F8F-8552CDBED07A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>LC003_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</ForeignKey>
+</ForeignKeys>
+<mainView class="oracle.dbtools.crest.swingui.relational.DPVRelational" name="ESQUEMA_LECRIM" id="646783F4-8C34-6922-A452-F9446D1D80F5">
+<createdBy>DARS</createdBy>
+<modifiedBy>DARS</modifiedBy>
+<createdTime>2018-06-21 08:17:59 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>0</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="016BFA5E-1428-7A1B-BEAE-D3AAAA196963" otype="Table" vid="D6610D83-65E4-25C2-E399-E5A9A4B329E0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1608" y="57" width="331" height="193"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="01A52520-45BB-58CB-9C86-7F86CFAF15A1" otype="Table" vid="429FB6F2-33C0-5143-4C40-95833919AC7F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1696" y="317" width="252" height="158"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="029697AE-509D-4927-347E-F260A8C8E04E" otype="Table" vid="4B9C3020-B802-567C-5B85-7AFA1C582544">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="147" y="1057" width="328" height="129"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="13F325AB-B5D5-77D6-FD82-E59304D3D7DC" otype="Table" vid="75DFF657-D972-6F48-A939-E057200F3D5F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="161" y="1211" width="330" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="1C6D747F-328F-5228-F867-F761B7BDEB87" otype="Table" vid="01DDD740-F9FC-27EB-9EE6-EA8E74B52468">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="3331" y="1182" width="359" height="142"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="1F41C7A5-40F7-769D-CB9E-9B16938CE467" otype="Table" vid="8D1FAB9F-C133-1A7D-F5F4-0D2942329E4E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="231" y="454" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="1F422861-9F8F-02A9-77E0-7F9012B3B574" otype="Table" vid="FF329471-2A4F-04BF-3AF9-2A100AAFE5A0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1823" y="1408" width="331" height="184"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="246A4806-766C-7B7C-4AEC-5A8A55E41922" otype="Table" vid="FC000AA0-0723-EE1E-257F-61575676BF2A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1242" y="98" width="220" height="112"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="264F4A9E-08AA-9E4C-04E0-59EAC3416511" otype="Table" vid="F87C40D8-02FB-24D8-EE95-6C75C249A6F0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2068" y="1186" width="288" height="156"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="2E052B6D-7335-E6EC-8D06-14222A6BC1D2" otype="Table" vid="F0CDA3EC-A0A4-AEE2-596D-4CAE350D547B">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="551" y="777" width="317" height="236"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="3F0DFB89-DE33-9207-ACAA-3D8184917B5C" otype="Table" vid="BE09D6EC-531A-2132-ADCD-A93C64C75907">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2418" y="251" width="241" height="132"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="5887F046-85C6-F688-4197-04916A93B2D3" otype="Table" vid="91289D0C-DB01-E98A-5E88-0D7D74B9E260">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1676" y="1181" width="288" height="156"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="67A4BBB7-FF8B-6137-C7AA-7E7BFCF807BF" otype="Table" vid="ACDBA2D9-B581-6E24-CA2D-BBC9C1F9174A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="537" y="49" width="353" height="348"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="76A47200-FDBA-3A94-795C-4D221F7F2A78" otype="Table" vid="648EAE68-AC58-23A8-6B5B-5229CD155C65">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1694" y="829" width="275" height="134"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="939C20B8-4C6E-4649-C603-8E98BC8E1FFB" otype="Table" vid="F1618D8D-4C2D-1BD4-13D6-633431C6B30A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2454" y="451" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="957B4139-A0F4-72F8-4094-882EA284CBC0" otype="Table" vid="F464C65B-7F79-BF19-405D-B74B49A7113B">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="963" y="98" width="213" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="9EA0595C-2085-7DB5-06D5-9569EB244F6D" otype="Table" vid="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1079" y="331" width="472" height="365"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="A4461D27-109F-24DB-0D02-9086E5A902C3" otype="Table" vid="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2232" y="829" width="270" height="160"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="AD2D575C-0742-34CA-3C74-A118A3571457" otype="Table" vid="16880E67-3186-B70D-8428-17D56D7E6A27">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="91" y="81" width="268" height="152"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="AE0BFC71-CA9F-D285-0E2C-C05FAE016589" otype="Table" vid="6BFD92A7-31ED-DD7B-23E7-425FE6D60244">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2009" y="434" width="304" height="176"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="AFDBBC1D-FAB3-79C4-610F-F9D5DE4D1FF4" otype="Table" vid="AC328B00-3CE7-85D7-F589-FD270AAEE7D4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="65" y="662" width="297" height="165"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="B168AF7F-8875-10D9-B8DE-2E178BE3E1E6" otype="Table" vid="DD2E8E35-0CB5-3093-609D-B1B5F5D9FD9F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2940" y="1173" width="288" height="184"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="B7F10558-C76D-B1FF-423F-531B128BD5D2" otype="Table" vid="344A89A6-F0B9-FD9E-2ABE-E9777D3DE738">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="538" y="448" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="B9FCF333-5021-791C-C6E2-65C86384EDC3" otype="Table" vid="A991F24E-BD29-75EE-E9C6-814B8E5B4B9C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2451" y="1180" width="375" height="170"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="BA4A143B-F775-50C6-AD93-B43571E4178B" otype="Table" vid="827219F9-761E-5D7A-7D1F-7923C8FB5AD9">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1020" y="803" width="364" height="147"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="BDAD78B7-B84D-9B09-5039-2EDFED5DB399" otype="Table" vid="24F084D1-98D2-9633-77C0-FFB59A07029E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2334" y="1414" width="282" height="184"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="C0384573-BC3E-3AA4-AAE2-857F4A3BFBFF" otype="Table" vid="9A145CAE-796D-0593-D16E-A09195F82FA1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1084" y="1020" width="237" height="134"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="C619B7D7-DDB1-7A30-B14E-F820BE7C9E55" otype="Table" vid="FADF1C7B-9F23-E3A7-18AA-C650898FD8FF">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2755" y="1418" width="315" height="254"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="D93A09D0-CA42-2A06-59C9-6478FF6E28EE" otype="Table" vid="4AEE6BD7-6847-A7D9-C803-544851B3BCD9">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="3288" y="1443" width="281" height="156"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="EDB7683E-A078-C4BA-CD65-6A77C20CBF62" otype="Table" vid="226845F6-60E9-9DD0-A363-AD762494A1CD">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="119" y="278" width="262" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="FC63A893-AE56-A5A7-C77F-5F22768E1C94" otype="Table" vid="D4859F57-A9E8-0A75-33E6-2A31ABBF7AC8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="512" y="592" width="268" height="122"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="0E9F3213-5925-7443-D335-77AFCB145BB8" otype="FKIndexAssociation" vid_source="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B" vid_target="F87C40D8-02FB-24D8-EE95-6C75C249A6F0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2294" y="989"/>
+<point x="2294" y="1186"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="13C3ECB9-3DEB-6401-6D2D-1D3065E521D7" otype="FKIndexAssociation" vid_source="8D1FAB9F-C133-1A7D-F5F4-0D2942329E4E" vid_target="ACDBA2D9-B581-6E24-CA2D-BBC9C1F9174A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="392" y="454"/>
+<point x="537" y="349"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="1528329A-450A-A925-3723-FE38FEA35ABC" otype="FKIndexAssociation" vid_source="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA" vid_target="6BFD92A7-31ED-DD7B-23E7-425FE6D60244">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1551" y="522"/>
+<point x="2009" y="522"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="1D852EE0-985D-342D-832A-565BF74E80EF" otype="FKIndexAssociation" vid_source="D4859F57-A9E8-0A75-33E6-2A31ABBF7AC8" vid_target="344A89A6-F0B9-FD9E-2ABE-E9777D3DE738">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="623" y="592"/>
+<point x="623" y="558"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="1DD519D7-770F-A4DA-E4A3-5E2A082BA00C" otype="FKIndexAssociation" vid_source="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B" vid_target="FF329471-2A4F-04BF-3AF9-2A100AAFE5A0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2315" y="989"/>
+<point x="2047" y="1408"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="20974EAA-10CB-8572-3F43-F67554CCB0FD" otype="FKIndexAssociation" vid_source="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B" vid_target="A991F24E-BD29-75EE-E9C6-814B8E5B4B9C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2476" y="989"/>
+<point x="2476" y="1180"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="2903A564-C1BD-41F2-9705-6F51F89A6226" otype="FKIndexAssociation" vid_source="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA" vid_target="D6610D83-65E4-25C2-E399-E5A9A4B329E0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1547" y="331"/>
+<point x="1650" y="250"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="3DF872CF-417B-5209-6A2B-6659D16E865F" otype="FKIndexAssociation" vid_source="F464C65B-7F79-BF19-405D-B74B49A7113B" vid_target="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1127" y="209"/>
+<point x="1127" y="331"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="41918293-6FD0-649B-BE81-B2A8306C02A5" otype="FKIndexAssociation" vid_source="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA" vid_target="827219F9-761E-5D7A-7D1F-7923C8FB5AD9">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1231" y="696"/>
+<point x="1231" y="803"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="41C0F826-8B24-B79C-7025-0FE150DCD313" otype="FKIndexAssociation" vid_source="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B" vid_target="DD2E8E35-0CB5-3093-609D-B1B5F5D9FD9F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2502" y="976"/>
+<point x="2940" y="1193"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="42115E46-CCF9-8D35-FCDA-C4706FC1EFF2" otype="FKIndexAssociation" vid_source="16880E67-3186-B70D-8428-17D56D7E6A27" vid_target="ACDBA2D9-B581-6E24-CA2D-BBC9C1F9174A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="359" y="157"/>
+<point x="537" y="157"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="42B5AA62-277A-B6A4-2652-CE0566203EBF" otype="FKIndexAssociation" vid_source="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA" vid_target="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1551" y="602"/>
+<point x="2232" y="858"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="66AB3203-82C8-1A02-2D2F-AA1CB3187746" otype="FKIndexAssociation" vid_source="ACDBA2D9-B581-6E24-CA2D-BBC9C1F9174A" vid_target="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="890" y="364"/>
+<point x="1079" y="364"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="6B2DD73A-8B1C-AC85-1BAE-5468F131C0A5" otype="FKIndexAssociation" vid_source="429FB6F2-33C0-5143-4C40-95833919AC7F" vid_target="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1696" y="403"/>
+<point x="1551" y="403"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="6DFD5529-7ED6-42B2-7A19-0EA95A08C319" otype="FKIndexAssociation" vid_source="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B" vid_target="01DDD740-F9FC-27EB-9EE6-EA8E74B52468">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2502" y="949"/>
+<point x="3331" y="1199"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="7652AB7A-E828-CE99-9C23-84D4EC21EB94" otype="FKIndexAssociation" vid_source="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B" vid_target="91289D0C-DB01-E98A-5E88-0D7D74B9E260">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2241" y="989"/>
+<point x="1911" y="1181"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="7AFC581F-A8B3-8866-D405-F253CAF87A3C" otype="FKIndexAssociation" vid_source="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B" vid_target="24F084D1-98D2-9633-77C0-FFB59A07029E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2418" y="989"/>
+<point x="2418" y="1414"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="7EC04088-9286-D832-61B3-5AC1DE368E86" otype="FKIndexAssociation" vid_source="F0CDA3EC-A0A4-AEE2-596D-4CAE350D547B" vid_target="AC328B00-3CE7-85D7-F589-FD270AAEE7D4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="551" y="802"/>
+<point x="362" y="802"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="8BD828C3-7413-CDB3-2FC1-AE7028E2089F" otype="FKIndexAssociation" vid_source="F1618D8D-4C2D-1BD4-13D6-633431C6B30A" vid_target="6BFD92A7-31ED-DD7B-23E7-425FE6D60244">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2454" y="506"/>
+<point x="2313" y="506"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="8EF99597-A836-A153-E44B-387E3F0C4DF2" otype="FKIndexAssociation" vid_source="648EAE68-AC58-23A8-6B5B-5229CD155C65" vid_target="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1969" y="896"/>
+<point x="2232" y="896"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="A2D498FB-57F7-3B6E-E855-478E25117F4F" otype="FKIndexAssociation" vid_source="4AEE6BD7-6847-A7D9-C803-544851B3BCD9" vid_target="DD2E8E35-0CB5-3093-609D-B1B5F5D9FD9F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="3323" y="1443"/>
+<point x="3192" y="1357"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="B737BB1B-195D-6C38-D2C2-A9F189C35DD7" otype="FKIndexAssociation" vid_source="344A89A6-F0B9-FD9E-2ABE-E9777D3DE738" vid_target="ACDBA2D9-B581-6E24-CA2D-BBC9C1F9174A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="623" y="448"/>
+<point x="623" y="397"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="C0C542A8-CE65-4C96-0D3A-FADD1D8428E7" otype="FKIndexAssociation" vid_source="8D1FAB9F-C133-1A7D-F5F4-0D2942329E4E" vid_target="AC328B00-3CE7-85D7-F589-FD270AAEE7D4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="296" y="564"/>
+<point x="296" y="662"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="CE66F1B1-4E5A-8B44-6E05-85F966C3A180" otype="FKIndexAssociation" vid_source="226845F6-60E9-9DD0-A363-AD762494A1CD" vid_target="ACDBA2D9-B581-6E24-CA2D-BBC9C1F9174A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="381" y="333"/>
+<point x="537" y="333"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="D7B2A49D-7FE6-2F21-FEEF-4C2CB1BE9F30" otype="FKIndexAssociation" vid_source="FC000AA0-0723-EE1E-257F-61575676BF2A" vid_target="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1352" y="210"/>
+<point x="1352" y="331"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="E6CAEB60-6B07-6B58-F0ED-DD5A437D9A9F" otype="FKIndexAssociation" vid_source="F0CDA3EC-A0A4-AEE2-596D-4CAE350D547B" vid_target="0B4A5D8F-074C-292F-F0C5-F69F8D0C0EAA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="868" y="795"/>
+<point x="1079" y="662"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="EF184F63-5F69-DAC2-4089-BBD38327C603" otype="FKIndexAssociation" vid_source="9A145CAE-796D-0593-D16E-A09195F82FA1" vid_target="827219F9-761E-5D7A-7D1F-7923C8FB5AD9">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1202" y="1020"/>
+<point x="1202" y="950"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="F4D2C645-50BB-0259-2B97-D48383692C1B" otype="FKIndexAssociation" vid_source="EBFF1640-DA1E-A73F-EB71-23D1DFD5581B" vid_target="FADF1C7B-9F23-E3A7-18AA-C650898FD8FF">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2435" y="989"/>
+<point x="2803" y="1418"/>
+</points>
+</Connector>
+</connectors>
+</mainView>
+</relationalModel>

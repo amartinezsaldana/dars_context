@@ -1,0 +1,92 @@
+<nz-card [nzBordered]="false" >
+  <legend nz-typography *ngIf="showTitle">{{title}}</legend>
+
+  <div *ngIf="data">
+    
+    <!-- Provincia -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Provincia</nz-form-label>
+      <nz-form-control>
+        <!-- <span>{{ data?.provincia }}</span> -->Provincia
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Localidad -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Localidad</nz-form-label>
+      <nz-form-control>
+        <!-- <span>{{ data?.localidad }}</span> -->Localidad
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Juzgado -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Juzgado</nz-form-label>
+      <nz-form-control>
+        <!-- <span>{{ data?.juzgado }}</span> -->Juzgado
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Tipo de procedimiento -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Tipo de procedimiento</nz-form-label>
+      <nz-form-control>
+        <!-- <span>{{ data.PROCEDURE_NUMBER }}</span> -->Tipo de procedimiento
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Número de procedimiento -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Número de procedimiento</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.PROCEDURE_NUMBER }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Operadora -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Operadora</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.CSP_SHOW }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Monitorización -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Monitorización</nz-form-label>
+      <nz-form-control>
+        <!-- <span>{{ data.CATALOGUE_REQUEST_SHOW }}</span> -->Monitorización
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Fecha del Mandamiento -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Fecha del Mandamiento</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.WARRANT_CREATION_DATE | customDate:'short' }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Número de referencia interna -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Número de referencia interna</nz-form-label>
+      <nz-form-control>
+        <span>{{ data.NUM_REF_INTERNA }}</span>
+      </nz-form-control>
+    </nz-form-item>
+
+    <!-- Adjuntar archivo -->
+    <nz-form-item class="report-item">
+      <nz-form-label class="report-label">Archivo adjunto</nz-form-label>
+      <nz-form-control>
+        <ng-container *ngIf="fileList && fileList.length > 0; else noFile">
+          <a [href]="fileList[0].url" target="_blank">{{ fileList[0].name }}</a>
+        </ng-container>
+        <ng-template #noFile>
+          <span>No adjunto</span>
+        </ng-template>
+      </nz-form-control>
+    </nz-form-item>
+
+  </div>
+</nz-card>

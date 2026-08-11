@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts">
+  <xs:complexType name="AckBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="dataHeaderBean" nillable="true" type="tns:DataHeaderBean"/>
+      <xs:element minOccurs="0" name="suggestedCompletionTime" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="ackDeliveryDate" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="other" nillable="true" type="xs:base64Binary"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AckBean" nillable="true" type="tns:AckBean"/>
+  <xs:complexType name="DataHeaderBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="leaId" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="idNum" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="CSP" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="catalogueRequestId" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="creationDate" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DataHeaderBean" nillable="true" type="tns:DataHeaderBean"/>
+  <xs:complexType name="Response">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="status" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Response" nillable="true" type="tns:Response"/>
+  <xs:complexType name="ResponseBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="dataHeaderBean" nillable="true" type="tns:DataHeaderBean"/>
+      <xs:element minOccurs="0" name="statusBean" nillable="true" type="tns:StatusBean"/>
+      <xs:element minOccurs="0" name="responseContent" nillable="true" type="tns:ResponseRecordBean"/>
+      <xs:element minOccurs="0" name="resDeliveryDate" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="other" nillable="true" type="xs:base64Binary"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ResponseBean" nillable="true" type="tns:ResponseBean"/>
+  <xs:complexType name="StatusBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="status" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="infoMsgBean" nillable="true" type="tns:InfoMsgBean"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="StatusBean" nillable="true" type="tns:StatusBean"/>
+  <xs:complexType name="InfoMsgBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="information" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="contactInfo" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="InfoMsgBean" nillable="true" type="tns:InfoMsgBean"/>
+  <xs:complexType name="ResponseRecordBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="recordNumber" type="xs:int"/>
+      <xs:element minOccurs="0" name="aditionalInfo" nillable="true" type="tns:InfoMsgBean"/>
+      <xs:element minOccurs="0" name="additionalAttachmentList" nillable="true" type="tns:ArrayOfAdditionalAttachmentBean"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ResponseRecordBean" nillable="true" type="tns:ResponseRecordBean"/>
+  <xs:complexType name="ArrayOfAdditionalAttachmentBean">
+    <xs:sequence>
+      <xs:element maxOccurs="unbounded" minOccurs="0" name="AdditionalAttachmentBean" nillable="true" type="tns:AdditionalAttachmentBean"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfAdditionalAttachmentBean" nillable="true" type="tns:ArrayOfAdditionalAttachmentBean"/>
+  <xs:complexType name="AdditionalAttachmentBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="attachedFile" nillable="true" type="xs:base64Binary"/>
+      <xs:element minOccurs="0" name="attachedFileName" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="comments" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="extension" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AdditionalAttachmentBean" nillable="true" type="tns:AdditionalAttachmentBean"/>
+  <xs:complexType name="ErrorMsgBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="dataHeaderBean" nillable="true" type="tns:DataHeaderBean"/>
+      <xs:element minOccurs="0" name="errorMsgBean" nillable="true" type="tns:InfoMsgBean"/>
+      <xs:element minOccurs="0" name="other" nillable="true" type="xs:base64Binary"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ErrorMsgBean" nillable="true" type="tns:ErrorMsgBean"/>
+  <xs:complexType name="ResponseStatusBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="dataHeaderBean" nillable="true" type="tns:DataHeaderBean"/>
+      <xs:element minOccurs="0" name="statusBean" nillable="true" type="tns:StatusBean"/>
+      <xs:element minOccurs="0" name="other" nillable="true" type="xs:base64Binary"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ResponseStatusBean" nillable="true" type="tns:ResponseStatusBean"/>
+  <xs:complexType name="PetitionBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="idNum" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PetitionBean" nillable="true" type="tns:PetitionBean"/>
+  <xs:complexType name="ResponseDataHeader">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="dataType" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="data" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="catalogueRequestId" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="CSP" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="AP" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="status" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ResponseDataHeader" nillable="true" type="tns:ResponseDataHeader"/>
+  <xs:complexType name="FileNameBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="fileName" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="FileNameBean" nillable="true" type="tns:FileNameBean"/>
+  <xs:complexType name="ResponseFileName">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="status" nillable="true" type="xs:string"/>
+      <xs:element minOccurs="0" name="dateCreationFile" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ResponseFileName" nillable="true" type="tns:ResponseFileName"/>
+  <xs:complexType name="CatalogueIdBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="catalogueId" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CatalogueIdBean" nillable="true" type="tns:CatalogueIdBean"/>
+  <xs:complexType name="ResponseCatalogueBean">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="status" type="xs:boolean"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ResponseCatalogueBean" nillable="true" type="tns:ResponseCatalogueBean"/>
+</xs:schema>

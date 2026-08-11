@@ -1,0 +1,1 @@
+UPDATE db_version SET db_version = '2.0.8', date_version = (SELECT TO_CHAR(SYSDATE,'DD/MM/YYYY') FROM dual);

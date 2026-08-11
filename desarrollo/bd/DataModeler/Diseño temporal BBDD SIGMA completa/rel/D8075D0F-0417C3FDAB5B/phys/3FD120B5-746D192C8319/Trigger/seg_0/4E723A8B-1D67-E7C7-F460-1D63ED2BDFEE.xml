@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="AUDIT_REGISTER_TRG_AI" directorySegmentName="seg_0" id="4E723A8B-1D67-E7C7-F460-1D63ED2BDFEE">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:51 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.AUDIT_ID is null or :NEW.AUDIT_ID = &apos;0&apos;) then &lt;br&gt;    :new.AUDIT_ID := AUDIT_REGISTER_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>C1F49659-7E13-6754-3573-F121C59FCB4F</table>
+</TriggerOraclev10g>

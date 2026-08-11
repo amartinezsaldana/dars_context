@@ -1,0 +1,141 @@
+<project>
+	<property name="CONFIG_PATH" value="resources/config/" />
+	<property name="TEMPLATES_PATH" value="resources/customTemplates/" />
+
+	<!-- DWMS Reveng Xml -->
+	<property name="DWMS_HIBERNATE_REVENG_XML" value="${CONFIG_PATH}/dwms/dwms.hibernate.reveng.xml" />
+	
+	<!-- AUDIT Reveng Xml -->
+	<property name="AUDIT_HIBERNATE_REVENG_XML" value="${CONFIG_PATH}/audit/audit.hibernate.reveng.xml" />
+		
+	<!-- RSP Reveng Xml -->
+	<property name="RSP_HIBERNATE_REVENG_XML" value="${CONFIG_PATH}/rsp/rsp.hibernate.reveng.xml" />
+	
+	<!-- SGI Reveng Xml -->
+	<property name="SGI_HIBERNATE_REVENG_XML" value="${CONFIG_PATH}/sgi/sgi.hibernate.reveng.xml" />
+
+	<!-- Hibernate Properties -->
+	<property name="HIBERNATE_PROPERTIES" value="${CONFIG_PATH}/hibernate.properties" />
+	
+	<!-- DWMS properties -->
+	<property name="DWMS_HIBERNATE_CFG_XML" value="${CONFIG_PATH}/dwms/hibernate_dwms.cfg.xml" />
+	<property name="DWMS_OUTPUT_PATH" value="D:\darsgit\PRODUCTOS\SIGMA\dosonce\desarrollo\src\sigma-db\Hibernate\DWMS\" />
+	
+	<!-- AUDIT properties -->
+	<property name="AUDIT_HIBERNATE_CFG_XML" value="${CONFIG_PATH}/audit/hibernateAudit_dwms.cfg.xml" />
+	<property name="AUDIT_OUTPUT_PATH" value="D:\darsgit\PRODUCTOS\SIGMA\dosonce\desarrollo\src\sigma-db\Hibernate\AUDIT\" />
+		
+	<!-- RSP properties -->
+	<property name="RSP_HIBERNATE_CFG_XML" value="${CONFIG_PATH}/rsp/hibernateRsp_dwms.cfg.xml" />
+	<property name="RSP_OUTPUT_PATH" value="D:\darsgit\PRODUCTOS\SIGMA\dosonce\desarrollo\src\sigma-db\Hibernate\RSP\" />
+		
+	<!-- SGI properties -->
+	<property name="SGI_HIBERNATE_CFG_XML" value="${CONFIG_PATH}/sgi/hibernateSGI_dwms.cfg.xml" />
+	<property name="SGI_OUTPUT_PATH" value="D:\darsgit\PRODUCTOS\SIGMA\dosonce\desarrollo\src\sigma-db\Hibernate\SGI\" />
+
+
+	<taskdef name="hibernatetool" classname="org.hibernate.tool.ant.HibernateToolTask" classpath="${compile_classpath}" />
+
+	<target name="reverse" depends="reverse-DWMS" />
+
+	<target name="reverse-DWMS">
+		<!-- DWMS Beans -->
+		<hibernatetool destdir="${DWMS_OUTPUT_PATH}/beans">
+			<jdbcconfiguration configurationFile="${DWMS_HIBERNATE_CFG_XML}" propertyFile="${HIBERNATE_PROPERTIES}" revEngFile="${DWMS_HIBERNATE_REVENG_XML}" reverseStrategy="customStrategies.DarsBeanNamingStrategy" preferBasicCompositeIds="true" detectOptimisticLock="true" detectManyToMany="false" detectOneToOne="true" />
+
+			<hbmtemplate filepattern="{package-name}/{class-name}.java" templatepath="${TEMPLATES_PATH}\beans" template="Pojo.ftl">
+				<property key="jdk5" value="true" />
+				<property key="ejb3" value="false" />
+			</hbmtemplate>
+
+		</hibernatetool>
+
+		<!-- DWMS DAOs -->
+		<hibernatetool destdir="${DWMS_OUTPUT_PATH}/daos">
+			<jdbcconfiguration configurationFile="${DWMS_HIBERNATE_CFG_XML}" propertyFile="${HIBERNATE_PROPERTIES}" revEngFile="${DWMS_HIBERNATE_REVENG_XML}" reverseStrategy="customStrategies.DarsDaoNamingStrategy" preferBasicCompositeIds="true" detectOptimisticLock="true" detectManyToMany="false" detectOneToOne="true" />
+
+			<hbmtemplate filepattern="{package-name}/{class-name}.java" templatepath="${TEMPLATES_PATH}\daos" template="Dao.ftl">
+				<property key="jdk5" value="true" />
+				<property key="ejb3" value="false" />
+			</hbmtemplate>
+
+		</hibernatetool>
+		
+		
+		<!-- AUDIT Beans -->
+		<hibernatetool destdir="${AUDIT_OUTPUT_PATH}/beans">
+			<jdbcconfiguration configurationFile="${AUDIT_HIBERNATE_CFG_XML}" propertyFile="${HIBERNATE_PROPERTIES}" revEngFile="${AUDIT_HIBERNATE_REVENG_XML}" reverseStrategy="customStrategies.DarsBeanNamingStrategy" preferBasicCompositeIds="true" detectOptimisticLock="true" detectManyToMany="false" detectOneToOne="true" />
+
+			<hbmtemplate filepattern="{package-name}/{class-name}.java" templatepath="${TEMPLATES_PATH}\auditBeans" template="Pojo.ftl">
+				<property key="jdk5" value="true" />
+				<property key="ejb3" value="false" />
+			</hbmtemplate>
+
+		</hibernatetool>
+
+		<!-- AUDIT DAOs -->
+		<hibernatetool destdir="${AUDIT_OUTPUT_PATH}/daos">
+			<jdbcconfiguration configurationFile="${AUDIT_HIBERNATE_CFG_XML}" propertyFile="${HIBERNATE_PROPERTIES}" revEngFile="${AUDIT_HIBERNATE_REVENG_XML}" reverseStrategy="customStrategies.DarsDaoNamingStrategy" preferBasicCompositeIds="true" detectOptimisticLock="true" detectManyToMany="false" detectOneToOne="true" />
+
+			<hbmtemplate filepattern="{package-name}/{class-name}.java" templatepath="${TEMPLATES_PATH}\auditDaos" template="Dao.ftl">
+				<property key="jdk5" value="true" />
+				<property key="ejb3" value="false" />
+			</hbmtemplate>
+
+		</hibernatetool>
+		
+		
+		<!-- RSP Beans -->
+		<hibernatetool destdir="${RSP_OUTPUT_PATH}/beans">
+			<jdbcconfiguration configurationFile="${RSP_HIBERNATE_CFG_XML}" propertyFile="${HIBERNATE_PROPERTIES}" revEngFile="${AUDIT_HIBERNATE_REVENG_XML}" reverseStrategy="customStrategies.DarsBeanNamingStrategy" preferBasicCompositeIds="true" detectOptimisticLock="true" detectManyToMany="false" detectOneToOne="true" />
+
+			<hbmtemplate filepattern="{package-name}/{class-name}.java" templatepath="${TEMPLATES_PATH}\rspBeans" template="Pojo.ftl">
+				<property key="jdk5" value="true" />
+				<property key="ejb3" value="false" />
+			</hbmtemplate>
+
+		</hibernatetool>
+
+		<!-- RSP DAOs -->
+		<hibernatetool destdir="${RSP_OUTPUT_PATH}/daos">
+			<jdbcconfiguration configurationFile="${RSP_HIBERNATE_CFG_XML}" propertyFile="${HIBERNATE_PROPERTIES}" revEngFile="${AUDIT_HIBERNATE_REVENG_XML}" reverseStrategy="customStrategies.DarsDaoNamingStrategy" preferBasicCompositeIds="true" detectOptimisticLock="true" detectManyToMany="false" detectOneToOne="true" />
+
+			<hbmtemplate filepattern="{package-name}/{class-name}.java" templatepath="${TEMPLATES_PATH}\rspDaos" template="Dao.ftl">
+				<property key="jdk5" value="true" />
+				<property key="ejb3" value="false" />
+			</hbmtemplate>
+
+		</hibernatetool>
+		
+		
+		<!-- SGI Beans -->
+		<hibernatetool destdir="${SGI_OUTPUT_PATH}/beans">
+			<jdbcconfiguration configurationFile="${SGI_HIBERNATE_CFG_XML}" propertyFile="${HIBERNATE_PROPERTIES}" revEngFile="${SGI_HIBERNATE_REVENG_XML}" reverseStrategy="customStrategies.DarsBeanNamingStrategy" preferBasicCompositeIds="true" detectOptimisticLock="true" detectManyToMany="false" detectOneToOne="true" />
+
+			<hbmtemplate filepattern="{package-name}/{class-name}.java" templatepath="${TEMPLATES_PATH}\sgiBeans" template="Pojo.ftl">
+				<property key="jdk5" value="true" />
+				<property key="ejb3" value="false" />
+			</hbmtemplate>
+
+		</hibernatetool>
+
+		<!-- SGI DAOs -->
+		<hibernatetool destdir="${SGI_OUTPUT_PATH}/daos">
+			<jdbcconfiguration configurationFile="${SGI_HIBERNATE_CFG_XML}" propertyFile="${HIBERNATE_PROPERTIES}" revEngFile="${SGI_HIBERNATE_REVENG_XML}" reverseStrategy="customStrategies.DarsDaoNamingStrategy" preferBasicCompositeIds="true" detectOptimisticLock="true" detectManyToMany="false" detectOneToOne="true" />
+
+			<hbmtemplate filepattern="{package-name}/{class-name}.java" templatepath="${TEMPLATES_PATH}\sgiDaos" template="Dao.ftl">
+				<property key="jdk5" value="true" />
+				<property key="ejb3" value="false" />
+			</hbmtemplate>
+
+		</hibernatetool>
+	</target>
+
+	<target name="test">
+		<echo message="compile classpath: ${compile_classpath}" />
+		<echo message="runtime classpath: ${runtime_classpath}" />
+		<echo message="test classpath:    ${test_classpath}" />
+		<echo message="plugin classpath:  ${plugin_classpath}" />
+	</target>
+
+</project>

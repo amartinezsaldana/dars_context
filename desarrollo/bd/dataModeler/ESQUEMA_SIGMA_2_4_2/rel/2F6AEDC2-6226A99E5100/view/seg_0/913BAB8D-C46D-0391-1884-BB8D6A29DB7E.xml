@@ -1,0 +1,561 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="913BAB8D-C46D-0391-1884-BB8D6A29DB7E" schemaObject="C0CEDBB4-D4A9-A1B9-1504-3E2802109784" name="REQUEST_DATA_VIEW">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>REQUEST_DATA_VIEW</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<userDefined>true</userDefined>
+<userDefinedSQL>CREATE OR REPLACE VIEW REQUEST_DATA_VIEW&lt;br/&gt;AS &lt;br/&gt;SELECT dataHeader.REQUEST_NUMBER as REQUEST_NUMBER,&lt;br/&gt;    dataHeader.WARRANT_ID,&lt;br/&gt;    warrant.COURT_ID as COURT_ID,&lt;br/&gt;    warrant.PROCEDURE_TYPE_ID as PROCEDURE_TYPE_ID,&lt;br/&gt;    warrant.PROCEDURE_NUMBER,&lt;br/&gt;    warrant.CSP_ID,&lt;br/&gt;    sentReq.RDHI_STATE as STATUS,&lt;br/&gt;    sentReq.SENT_REQUEST_PK_ID as REQUEST_PK_ID,&lt;br/&gt;    --sentReq.INPUT_FIELD_ID,&lt;br/&gt;    sentReq.CREATION_DATE,&lt;br/&gt;    sentReq.CR_ID as CATALOGUE_REQUEST_ID,&lt;br/&gt;    sentReq.IS_DELETED as DELETED,&lt;br/&gt;    CATALOGUE_REQUESTS.IN_FIELD_TYPE_ID as INPUT_FIELD_TYPE,&lt;br/&gt;    (CASE&lt;br/&gt;    --SI ES UN INPUT FIELD GENERICO Y ES DISTINTO DE 99&lt;br/&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELDS.INPUT_FIELD_ID THEN INPUT_FIELDS.INPUT_FIELD_VALUE&lt;br/&gt;    --SI EL INPUT ES DE TELEFONO&lt;br/&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_TELEPHONY.INPUT_FIELD_TELEPHONY_ID THEN INPUT_FIELD_TELEPHONY.INPUT_FIELD_NUMBER&lt;br/&gt;    --SI EL INPUT ES DE IP+PUERTO&lt;br/&gt;    WHEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER&lt;br/&gt;    WHEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_V6_BINARY_ADD  || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER&lt;br/&gt;    WHEN INPUT_FIELD_IP_PORT.IP_TEXT_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_TEXT_ADD   || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER&lt;br/&gt;    --SI EL INPUT FIELD ES DE NOMBRES&lt;br/&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_NAMES.INPUT_FIELD_NAME_ID THEN INPUT_FIELD_NAMES.FIRSTNAME  || &apos; &apos;|| INPUT_FIELD_NAMES.SURNAME&lt;br/&gt;    --SI EL INPUT FIELD ES DE DIRECCION&lt;br/&gt;    WHEN sentReq.INPUT_FIELD_ID = inputAddress.INPUT_FIELD_ADD_INF_ID THEN inputAddress.STREET_NAME  || &apos;, &apos;  || townAddress.TOWN_NAME&lt;br/&gt;    --SI EL INPUT FIELD ES DE COORDENADAS&lt;br/&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_COORDINATES.INPUT_FIELD_COORD_ID THEN INPUT_FIELD_COORDINATES.LONGITUDE || &apos;-&apos; || INPUT_FIELD_COORDINATES.LATITUDE || &apos;/&apos; || INPUT_FIELD_COORDINATES.MAP_DATUM || &apos;/&apos; || INPUT_FIELD_COORDINATES.AZIMUTH&lt;br/&gt;    --SI EL INPUT ES DE NUM_SERIE &lt;br/&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_NUM_SERIE.INPUT_FIELD_NUM_SERIE_ID THEN INPUT_FIELD_NUM_SERIE.DEVICE_ID_TYPE || &apos;:&apos; || INPUT_FIELD_NUM_SERIE.TELEPHONY_DEVICE_ID&lt;br/&gt;    --SI EL INPUT FIELD ES DE PAGOS&lt;br/&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_ID THEN INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_METHOD_NUM  || &apos;-&apos;|| INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_AMOUNT || &apos;-&apos; || INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_DATE&lt;br/&gt;    --SI EL INPUT FIELD ES DE IDENTIFICACIONES&lt;br/&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_ID  THEN (INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_TYPE || &apos;-&apos;|| INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_DOCUMENT)&lt;br/&gt;    END &lt;br/&gt;    ) as DATO_APORTADO&lt;br/&gt;  FROM SENT_REQUESTS sentReq&lt;br/&gt;  LEFT OUTER JOIN DATA_HEADERS dataHeader&lt;br/&gt;  ON sentReq.DATA_HEADER_ID = dataHeader.DATA_HEADER_ID&lt;br/&gt;  LEFT OUTER JOIN CSPS&lt;br/&gt;  ON dataHeader.CSP_ID = CSPS.CSP_ID&lt;br/&gt;  LEFT OUTER JOIN WARRANTS warrant&lt;br/&gt;  ON dataHeader.WARRANT_ID = warrant.WARRANT_PK_ID&lt;br/&gt;  LEFT OUTER JOIN COURTS &lt;br/&gt;  ON warrant.COURT_ID = COURTS.COURT_ID&lt;br/&gt;  /* LEFT OUTER JOIN PROVINCES &lt;br/&gt;  ON COURTS.PROVINCE_ID = PROVINCES.PROVINCE_ID&lt;br/&gt;  LEFT OUTER JOIN TOWNS &lt;br/&gt;  ON COURTS.TOWN_ID = TOWNS.TOWN_ID */&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELDS&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELDS.INPUT_FIELD_ID&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELD_ADDR_INF inputAddress&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = inputAddress.INPUT_FIELD_ADD_INF_ID&lt;br/&gt;  LEFT OUTER JOIN TOWNS townAddress&lt;br/&gt;  ON inputAddress.TOWN_CODE = townAddress.TOWN_CODE_XML&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELD_COORDINATES&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_COORDINATES.INPUT_FIELD_COORD_ID&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELD_NUM_SERIE&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_NUM_SERIE.INPUT_FIELD_NUM_SERIE_ID&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELD_IP_PORT&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_IP_PORT.INPUT_FIELD_IP_PORT_ID&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELD_NAMES&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_NAMES.INPUT_FIELD_NAME_ID&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELD_AUTH_INF&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_ID&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELD_PAYMENTS&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_ID&lt;br/&gt;  LEFT OUTER JOIN INPUT_FIELD_TELEPHONY&lt;br/&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_TELEPHONY.INPUT_FIELD_TELEPHONY_ID&lt;br/&gt;  LEFT OUTER JOIN CATALOGUE_REQUESTS&lt;br/&gt;  ON sentReq.CR_ID = CATALOGUE_REQUESTS.CR_ID&lt;br/&gt;  INNER JOIN INPUT_FIELD_TYPES &lt;br/&gt;  ON CATALOGUE_REQUESTS.IN_FIELD_TYPE_ID = INPUT_FIELD_TYPES.IN_FIELD_TYPE_ID</userDefinedSQL>
+<parsed>true</parsed>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="REQUEST_NUMBER" id="2E648F9E-A10D-64C5-07B0-F725BAE6D53A">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>REQUEST_NUMBER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>REQUEST_NUMBER</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>REQUEST_NUMBER</headerAlias>
+<reference>false</reference>
+<referencedColumn>F3E01A34-0C4B-BE98-351E-28C21E322002</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ID" id="53D905EF-11B3-4230-6960-CD49A40C9883">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WARRANT_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>8B496EA3-3B48-7C0E-BD9F-BE61B9547CAA</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="COURT_ID" id="178CF2E7-FAEC-2815-AD59-B073B11884DD">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>COURT_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>COURT_ID</alias>
+<dataType>VARCHAR2 (16 CHAR)</dataType>
+<headerAlias>COURT_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>98261818-7723-C1E5-888E-5369EA319A8E</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROCEDURE_TYPE_ID" id="7D585C5A-E14D-60E3-23AC-6B1EE145D529">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>PROCEDURE_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROCEDURE_TYPE_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>PROCEDURE_TYPE_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>C21E0DCF-ADDF-B101-70F0-2C7402BA2F12</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROCEDURE_NUMBER" id="6DA08810-4237-4067-A8A8-B9F6ED30C937">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>PROCEDURE_NUMBER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROCEDURE_NUMBER</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>PROCEDURE_NUMBER</headerAlias>
+<reference>false</reference>
+<referencedColumn>AE69C3F5-1637-E469-2110-ABC38C635630</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_ID" id="21772421-FE83-816C-F295-B739C3CADAD8">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>CSP_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>CSP_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>6EDC5921-EF3C-8BA6-F407-87C09CFAE895</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="STATUS" id="9BFAFE40-2578-D14B-9486-6EA9279BF387">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>STATUS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>STATUS</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>STATUS</headerAlias>
+<reference>false</reference>
+<referencedColumn>92D5CCFE-37FF-4D2A-0BEF-6644581E9C21</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="REQUEST_PK_ID" id="D16431D1-45A7-1FB5-16C3-C33EEBFF9BDD">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>REQUEST_PK_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>REQUEST_PK_ID</alias>
+<dataType>NUMBER (1)</dataType>
+<headerAlias>REQUEST_PK_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>77FA5499-854A-24B5-E345-E1DFDFF44517</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CREATION_DATE" id="41F5D575-76BD-13AE-2D10-C38331FF234B">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>CREATION_DATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CREATION_DATE</alias>
+<dataType>VARCHAR2 (250 CHAR)</dataType>
+<headerAlias>CREATION_DATE</headerAlias>
+<reference>false</reference>
+<referencedColumn>1B6E998E-DF02-DB6E-D2E6-0B2BEDF8B100</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CATALOGUE_REQUEST_ID" id="2CF114B8-3128-AA2E-F06A-52BD92A46A8C">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>CATALOGUE_REQUEST_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CATALOGUE_REQUEST_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>CATALOGUE_REQUEST_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>1B368A5B-B268-3D6F-6BA1-A9A6E81BEBE0</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DELETED" id="7B3A934C-7F44-63EF-4137-48B5791BAFEA">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>DELETED</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DELETED</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>DELETED</headerAlias>
+<reference>false</reference>
+<referencedColumn>07062509-3E5C-F2C5-46E9-47FF62E92B0F</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INPUT_FIELD_TYPE" id="75117F77-8293-AD57-AE19-2520C462901F">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_TYPE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INPUT_FIELD_TYPE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>INPUT_FIELD_TYPE</headerAlias>
+<reference>false</reference>
+<referencedColumn>C7D9AE56-1886-370C-7DA8-C9745DDD0342</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DATO_APORTADO" id="F4CD051C-E2E9-50CC-E6DB-A2BCEB6175AE">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>REQUEST_DATA_VIEW</sourceObjSchema>
+<sourceObjName>DATO_APORTADO</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:07 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DATO_APORTADO</alias>
+<dataType>VARCHAR2 (45 CHAR)</dataType>
+<headerAlias>DATO_APORTADO</headerAlias>
+<reference>false</reference>
+<referencedColumn>09D2C1E1-D0C4-25D6-4F4E-11CC505B3F00</referencedColumn>
+</viewElement>
+</viewElements>
+<usedObjects>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="F3E01A34-0C4B-BE98-351E-28C21E322002">
+<columnName>REQUEST_NUMBER</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>DATA_HEADERS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="8B496EA3-3B48-7C0E-BD9F-BE61B9547CAA">
+<columnName>PROCEDURE_TYPE_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="98261818-7723-C1E5-888E-5369EA319A8E">
+<columnName>PROCEDURE_NUMBER</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C21E0DCF-ADDF-B101-70F0-2C7402BA2F12">
+<columnName>CSP_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="AE69C3F5-1637-E469-2110-ABC38C635630">
+<columnName>RDHI_STATE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>SENT_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="6EDC5921-EF3C-8BA6-F407-87C09CFAE895">
+<columnName>SENT_REQUEST_PK_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>SENT_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="92D5CCFE-37FF-4D2A-0BEF-6644581E9C21">
+<columnName>CREATION_DATE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>SENT_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="77FA5499-854A-24B5-E345-E1DFDFF44517">
+<columnName>IS_DELETED</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>SENT_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="1B6E998E-DF02-DB6E-D2E6-0B2BEDF8B100">
+<columnName>INPUT_FIELD_VALUE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELDS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="1B368A5B-B268-3D6F-6BA1-A9A6E81BEBE0">
+<columnName>INPUT_FIELD_NUMBER</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_TELEPHONY</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="07062509-3E5C-F2C5-46E9-47FF62E92B0F">
+<columnName>IP_V4_BINARY_ADD</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_IP_PORT</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C7D9AE56-1886-370C-7DA8-C9745DDD0342">
+<columnName>IP_V6_BINARY_ADD</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_IP_PORT</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="09D2C1E1-D0C4-25D6-4F4E-11CC505B3F00">
+<columnName>IP_TEXT_ADD</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_IP_PORT</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="7609857A-D172-BBCF-8D10-B8C990F3A746">
+<columnName>PORT_NUMBER</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_IP_PORT</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="5C115702-E7C9-0931-6ACB-B3E8C4DEA164">
+<columnName>FIRSTNAME</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_NAMES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="DAC6F6AA-A0E7-B0F8-4CAC-3500A0205E24">
+<columnName>SURNAME</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_NAMES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="88402825-51AE-2786-9851-7CDEE4882A51">
+<columnName>STREET_NAME</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_ADDR_INF</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="52C62EE1-3204-14B9-79A8-347423DDDFDE">
+<columnName>TOWN_NAME</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>TOWNS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="0EF2C0AB-C265-53A2-10C9-7B01087D27EA">
+<columnName>LONGITUDE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_COORDINATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="98B5B3DE-589D-FD09-2AF1-2F7A23F567D0">
+<columnName>LATITUDE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_COORDINATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="CB87229C-345F-A852-EAAB-6D3ED45613AB">
+<columnName>MAP_DATUM</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_COORDINATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C412C86A-3364-5F0D-026B-5F83A3C9B10D">
+<columnName>AZIMUTH</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_COORDINATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="52D219B6-AF2A-4B87-3A17-6FD7B9E816DB">
+<columnName>DEVICE_ID_TYPE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_NUM_SERIE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="67BE7203-85B0-DFC7-6DE6-F159B172C044">
+<columnName>TELEPHONY_DEVICE_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_NUM_SERIE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="22A05937-AB4A-9473-7105-0E6EECAAE9DF">
+<columnName>INPUT_FIELD_PAYMENT_METHOD_NUM</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_PAYMENTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="A48FDB84-63D4-94B4-AD1E-D06BA8142877">
+<columnName>INPUT_FIELD_PAYMENT_AMOUNT</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_PAYMENTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="263DB2D2-BF72-27A1-06D6-84EFEB92E04C">
+<columnName>INPUT_FIELD_PAYMENT_DATE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_PAYMENTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="E92024B1-140C-88A8-D54A-877C5B7D685B">
+<columnName>INPUT_FIELD_AUTH_INF_TYPE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_AUTH_INF</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="2880022E-E362-9D03-66E0-58DF3C82B9AF">
+<columnName>INPUT_FIELD_AUTH_INF_DOCUMENT</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_AUTH_INF</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="B1BB0C47-5EC5-9E2C-08DD-6A797C3DC5B6">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>SENT_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="0D51C54F-DE46-40E1-BB5F-9C312D42539E">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>DATA_HEADERS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="180C84E5-45AC-770F-6E83-9A6EAF6251D6">
+<columnName>DATA_HEADER_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>SENT_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="65F39FD8-595A-26B2-6EB2-19F9EBFDCC66">
+<columnName>DATA_HEADER_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>DATA_HEADERS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="1B409A8E-569A-711A-9301-10486F7F3287">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="8345BC09-A1DE-0C50-5723-B225CA26C956">
+<columnName>CSP_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>DATA_HEADERS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="87273B82-68CC-F906-F6F0-07091049868D">
+<columnName>CSP_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C21141F6-E4C9-3D85-C798-0911C7EB28EF">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D5AC152E-80BB-D6BE-2691-2E2CE9D371A3">
+<columnName>WARRANT_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>DATA_HEADERS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="0BB0D9BE-7B25-99E4-5079-FEFFEAFA90E0">
+<columnName>WARRANT_PK_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="68D526A5-C8A7-F1E9-7CD2-844E39A77DF2">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>COURTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D1E447C5-3387-020E-4F8C-4B2E718CB928">
+<columnName>COURT_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="E6D52764-92FD-96B1-5B57-44B6FC30F57D">
+<columnName>COURT_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>COURTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="0D13AFCF-6720-22B8-E0F4-BE9101791E72">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELDS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="09E7D9FC-C1B2-7770-0A7F-FE2CD721B8D1">
+<columnName>INPUT_FIELD_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELDS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="6CD32B9F-E4F9-D91B-D849-2B777D22BEF0">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_ADDR_INF</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="3CBF1207-0512-8C39-4385-79ED2B6DBC3A">
+<columnName>INPUT_FIELD_ADD_INF_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_ADDR_INF</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="476A2B8C-A214-9892-46F8-F178CA35E42C">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>TOWNS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="6BB08F09-2D98-EFEE-11EA-C5AD15C97EDF">
+<columnName>TOWN_CODE</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_ADDR_INF</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="B1F20C43-027E-F12A-74CF-F3333523844D">
+<columnName>TOWN_CODE_XML</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>TOWNS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="9983EB2A-0F44-ABF0-295E-7FF50EF4E246">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_COORDINATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="46E65233-E605-A5CC-056F-25A6EC052A94">
+<columnName>INPUT_FIELD_COORD_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_COORDINATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C00E84CA-069A-9E0A-69FD-17A9C6F4CC3A">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_NUM_SERIE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="087EC82F-45A5-42CD-A849-ABDF02BC183B">
+<columnName>INPUT_FIELD_NUM_SERIE_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_NUM_SERIE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="101859F2-E812-7440-7DC7-0725C280019E">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_IP_PORT</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="82FA9CBA-E1D5-A1C1-E9B6-44841088FD8F">
+<columnName>INPUT_FIELD_IP_PORT_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_IP_PORT</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="CED30257-3DC1-7263-3596-899AAADEDC7F">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_NAMES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="16B3C5F6-2A13-8137-6F84-671A08C87129">
+<columnName>INPUT_FIELD_NAME_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_NAMES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="373E6E7A-5B68-7BEA-C3E2-A5BDE76E4D09">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_AUTH_INF</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D9A1F069-DBE5-4176-242A-971A69757E9B">
+<columnName>INPUT_FIELD_AUTH_INF_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_AUTH_INF</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="9AACDB93-7C3E-0AEF-B567-3BA8D391090B">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_PAYMENTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="410558F2-0FC1-1FA6-0FD2-D87D7F74A2E6">
+<columnName>INPUT_FIELD_PAYMENT_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_PAYMENTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="5F914F91-423F-464A-056A-ABF8FFAFF4A3">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_TELEPHONY</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="CAAECFF4-9C33-B53B-D9C6-44F6E833E4D2">
+<columnName>INPUT_FIELD_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>SENT_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="93E956AC-1AB1-6024-AB41-7D7D3A3AE5D2">
+<columnName>INPUT_FIELD_TELEPHONY_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_TELEPHONY</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="CAF24766-D12E-AD7A-55E8-8153E22B9DD3">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>CATALOGUE_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D2498850-916A-EC09-B515-0FD5B2939839">
+<columnName>CR_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>SENT_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="8687C33C-F5D7-ADFB-BB10-906A0BA793F1">
+<columnName>CR_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>CATALOGUE_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="AE52B104-076C-5793-FC02-41E9CC88805D">
+<container>true</container>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="EAE9ECE3-695B-F032-4E4D-A4D2377271CD">
+<columnName>IN_FIELD_TYPE_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>CATALOGUE_REQUESTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="EF9D31DF-F9F0-84EA-63B1-2F5F685720AF">
+<columnName>IN_FIELD_TYPE_ID</columnName>
+<schema>DWMS_TESTING_USER</schema>
+<tableName>INPUT_FIELD_TYPES</tableName>
+</UsedObject>
+</usedObjects>
+</TableView>

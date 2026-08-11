@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="INPUT_FIELD_PAYMENT_ID" directorySegmentName="seg_0" id="78B1DB01-78F2-FFB3-22E7-3208A1EBEFB9">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_PAYMENT_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:36:53 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.INPUT_FIELD_PAYMENT_ID is null or :NEW.INPUT_FIELD_PAYMENT_ID = &apos;0&apos;) then &lt;br/&gt;    :new.INPUT_FIELD_PAYMENT_ID := INPUT_FIELDS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<table>9AACDB93-7C3E-0AEF-B567-3BA8D391090B</table>
+</TriggerOraclev10g>

@@ -1,0 +1,194 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="A3B83E48-835C-5E80-6721-A21B885A004C" name="REQUEST_DATA_VIEW">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>2641BC98-9DDC-96CC-3D82-097D93A35910</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL>SELECT dataHeader.REQUEST_NUMBER as REQUEST_NUMBER,&lt;br&gt;    dataHeader.WARRANT_ID,&lt;br&gt;    warrant.COURT_ID as COURT_ID,&lt;br&gt;    warrant.PROCEDURE_TYPE_ID as PROCEDURE_TYPE_ID,&lt;br&gt;    warrant.PROCEDURE_NUMBER,&lt;br&gt;    warrant.CSP_ID,&lt;br&gt;    sentReq.RDHI_STATE as STATUS,&lt;br&gt;    sentReq.SENT_REQUEST_PK_ID as REQUEST_PK_ID,&lt;br&gt;    --sentReq.INPUT_FIELD_ID,&lt;br&gt;    sentReq.CREATION_DATE,&lt;br&gt;    sentReq.CR_ID as CATALOGUE_REQUEST_ID,&lt;br&gt;    sentReq.IS_DELETED as DELETED,&lt;br&gt;    CATALOGUE_REQUESTS.IN_FIELD_TYPE_ID as INPUT_FIELD_TYPE,&lt;br&gt;    (CASE&lt;br&gt;    --SI ES UN INPUT FIELD GENERICO Y ES DISTINTO DE 99&lt;br&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELDS.INPUT_FIELD_ID THEN INPUT_FIELDS.INPUT_FIELD_VALUE&lt;br&gt;    --SI EL INPUT ES DE TELEFONO&lt;br&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_TELEPHONY.INPUT_FIELD_TELEPHONY_ID THEN INPUT_FIELD_TELEPHONY.INPUT_FIELD_NUMBER&lt;br&gt;    --SI EL INPUT ES DE IP+PUERTO&lt;br&gt;    WHEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER&lt;br&gt;    WHEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_V6_BINARY_ADD  || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER&lt;br&gt;    WHEN INPUT_FIELD_IP_PORT.IP_TEXT_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_TEXT_ADD   || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER&lt;br&gt;    --SI EL INPUT FIELD ES DE NOMBRES&lt;br&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_NAMES.INPUT_FIELD_NAME_ID THEN INPUT_FIELD_NAMES.FIRSTNAME  || &apos; &apos;|| INPUT_FIELD_NAMES.SURNAME&lt;br&gt;    --SI EL INPUT FIELD ES DE DIRECCION&lt;br&gt;    WHEN sentReq.INPUT_FIELD_ID = inputAddress.INPUT_FIELD_ADD_INF_ID THEN inputAddress.STREET_NAME  || &apos;, &apos;  || townAddress.TOWN_NAME&lt;br&gt;    --SI EL INPUT FIELD ES DE COORDENADAS&lt;br&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_COORDINATES.INPUT_FIELD_COORD_ID THEN INPUT_FIELD_COORDINATES.LONGITUDE || &apos;-&apos; || INPUT_FIELD_COORDINATES.LATITUDE || &apos;/&apos; || INPUT_FIELD_COORDINATES.MAP_DATUM || &apos;/&apos; || INPUT_FIELD_COORDINATES.AZIMUTH&lt;br&gt;    --SI EL INPUT ES DE NUM_SERIE &lt;br&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_NUM_SERIE.INPUT_FIELD_NUM_SERIE_ID THEN INPUT_FIELD_NUM_SERIE.DEVICE_ID_TYPE || &apos;:&apos; || INPUT_FIELD_NUM_SERIE.TELEPHONY_DEVICE_ID&lt;br&gt;    --SI EL INPUT FIELD ES DE PAGOS&lt;br&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_ID THEN INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_METHOD_NUM  || &apos;-&apos;|| INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_AMOUNT || &apos;-&apos; || INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_DATE&lt;br&gt;    --SI EL INPUT FIELD ES DE IDENTIFICACIONES&lt;br&gt;    WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_ID  THEN (INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_TYPE || &apos;-&apos;|| INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_DOCUMENT)&lt;br&gt;    END &lt;br&gt;    ) as DATO_APORTADO&lt;br&gt;  FROM SENT_REQUESTS sentReq&lt;br&gt;  LEFT OUTER JOIN DATA_HEADERS dataHeader&lt;br&gt;  ON sentReq.DATA_HEADER_ID = dataHeader.DATA_HEADER_ID&lt;br&gt;  LEFT OUTER JOIN CSPS&lt;br&gt;  ON dataHeader.CSP_ID = CSPS.CSP_ID&lt;br&gt;  LEFT OUTER JOIN WARRANTS warrant&lt;br&gt;  ON dataHeader.WARRANT_ID = warrant.WARRANT_PK_ID&lt;br&gt;  LEFT OUTER JOIN COURTS &lt;br&gt;  ON warrant.COURT_ID = COURTS.COURT_ID&lt;br&gt;  /* LEFT OUTER JOIN PROVINCES &lt;br&gt;  ON COURTS.PROVINCE_ID = PROVINCES.PROVINCE_ID&lt;br&gt;  LEFT OUTER JOIN TOWNS &lt;br&gt;  ON COURTS.TOWN_ID = TOWNS.TOWN_ID */&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELDS&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELDS.INPUT_FIELD_ID&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELD_ADDR_INF inputAddress&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = inputAddress.INPUT_FIELD_ADD_INF_ID&lt;br&gt;  LEFT OUTER JOIN TOWNS townAddress&lt;br&gt;  ON inputAddress.TOWN_CODE = townAddress.TOWN_CODE_XML&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELD_COORDINATES&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_COORDINATES.INPUT_FIELD_COORD_ID&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELD_NUM_SERIE&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_NUM_SERIE.INPUT_FIELD_NUM_SERIE_ID&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELD_IP_PORT&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_IP_PORT.INPUT_FIELD_IP_PORT_ID&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELD_NAMES&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_NAMES.INPUT_FIELD_NAME_ID&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELD_AUTH_INF&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_ID&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELD_PAYMENTS&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_ID&lt;br&gt;  LEFT OUTER JOIN INPUT_FIELD_TELEPHONY&lt;br&gt;  ON sentReq.INPUT_FIELD_ID = INPUT_FIELD_TELEPHONY.INPUT_FIELD_TELEPHONY_ID&lt;br&gt;  LEFT OUTER JOIN CATALOGUE_REQUESTS&lt;br&gt;  ON sentReq.CR_ID = CATALOGUE_REQUESTS.CR_ID&lt;br&gt;  INNER JOIN INPUT_FIELD_TYPES &lt;br&gt;  ON CATALOGUE_REQUESTS.IN_FIELD_TYPE_ID = INPUT_FIELD_TYPES.IN_FIELD_TYPE_ID</userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="REQUEST_NUMBER" id="D157B770-6205-862A-7A71-8E59DA4CCA3F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>REQUEST_NUMBER</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>REQUEST_NUMBER</headerAlias>
+<expression>REQUEST_NUMBER</expression>
+<reference>false</reference>
+<referencedColumn>A83666FC-CBC4-254F-B9B0-36401678E408</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ID" id="ADE55BAE-E0B8-CA38-1C83-0A0F06DE52A7">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WARRANT_ID</headerAlias>
+<expression>WARRANT_ID</expression>
+<reference>false</reference>
+<referencedColumn>57A64902-BCEE-3E57-0AD7-75CC3B22A642</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="COURT_ID" id="059B98E2-7067-8172-BAD8-0ABCFA0B132B">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>COURT_ID</alias>
+<dataType>VARCHAR2 (16 CHAR)</dataType>
+<headerAlias>COURT_ID</headerAlias>
+<expression>COURT_ID</expression>
+<reference>false</reference>
+<referencedColumn>D7D975D9-5532-030A-AD11-279628BA0F8B</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROCEDURE_TYPE_ID" id="D990E2D6-F80D-37F7-B04B-70E357BE1D5E">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROCEDURE_TYPE_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>PROCEDURE_TYPE_ID</headerAlias>
+<expression>PROCEDURE_TYPE_ID</expression>
+<reference>false</reference>
+<referencedColumn>61C41A07-CA40-7E04-6183-184917F7F82E</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROCEDURE_NUMBER" id="7AF2B301-9517-F72B-6778-E56423952B82">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROCEDURE_NUMBER</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>PROCEDURE_NUMBER</headerAlias>
+<expression>PROCEDURE_NUMBER</expression>
+<reference>false</reference>
+<referencedColumn>3840F421-7B3B-2F6C-4E28-236AD1E420DB</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_ID" id="BFBA8E13-D893-24B8-4773-5AC2E9368FF4">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>CSP_ID</headerAlias>
+<expression>CSP_ID</expression>
+<reference>false</reference>
+<referencedColumn>AD6541B0-93C1-42AA-0793-2400391409A3</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="STATUS" id="22D3A7BA-3022-7635-7ECE-3313DB1336A9">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>STATUS</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>STATUS</headerAlias>
+<expression>RDHI_STATE</expression>
+<reference>false</reference>
+<referencedColumn>A9B48C48-3FB5-34F5-2E66-3FB13AE02EC9</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="REQUEST_PK_ID" id="A9F74D7B-4937-2EC8-34B1-E6FB3B5CA655">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>REQUEST_PK_ID</alias>
+<dataType>NUMBER (1)</dataType>
+<headerAlias>REQUEST_PK_ID</headerAlias>
+<expression>SENT_REQUEST_PK_ID</expression>
+<reference>false</reference>
+<referencedColumn>2B6C5383-382A-520A-22B6-83FD0A7EC556</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CREATION_DATE" id="F7FF46C4-08E5-85A0-539D-01185AADD95F">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CREATION_DATE</alias>
+<dataType>VARCHAR2 (250 CHAR)</dataType>
+<headerAlias>CREATION_DATE</headerAlias>
+<expression>CREATION_DATE</expression>
+<reference>false</reference>
+<referencedColumn>02327618-84D6-4268-640C-AA13FECA4F53</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CATALOGUE_REQUEST_ID" id="AC7BACA5-62AB-95A3-11D5-DA118CC0257A">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CATALOGUE_REQUEST_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>CATALOGUE_REQUEST_ID</headerAlias>
+<expression>CR_ID</expression>
+<reference>false</reference>
+<referencedColumn>D69A01D6-A1AA-A44D-17D5-AF69383B8EED</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DELETED" id="9FF6BD75-D272-D50C-9BC7-0925928B1A5C">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DELETED</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>DELETED</headerAlias>
+<expression>IS_DELETED</expression>
+<reference>false</reference>
+<referencedColumn>BFD6E5E5-AEA6-2D95-CD9D-502264F480FF</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="INPUT_FIELD_TYPE" id="5CEAD5FF-FC53-F864-D254-DEC653977B28">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>INPUT_FIELD_TYPE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>INPUT_FIELD_TYPE</headerAlias>
+<expression>IN_FIELD_TYPE_ID</expression>
+<reference>false</reference>
+<referencedColumn>10A2F58B-CA25-B9A9-4B6D-BEC9B8E34A00</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DATO_APORTADO" id="FD4277BF-77F0-AA47-F6EB-64C1DCD7E577">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DATO_APORTADO</alias>
+<dataType>VARCHAR2 (45 CHAR)</dataType>
+<headerAlias>DATO_APORTADO</headerAlias>
+<expression>(CASE WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELDS.INPUT_FIELD_ID THEN INPUT_FIELDS.INPUT_FIELD_VALUE WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_TELEPHONY.INPUT_FIELD_TELEPHONY_ID THEN INPUT_FIELD_TELEPHONY.INPUT_FIELD_NUMBER WHEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER WHEN INPUT_FIELD_IP_PORT.IP_V4_BINARY_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_V6_BINARY_ADD || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER WHEN INPUT_FIELD_IP_PORT.IP_TEXT_ADD IS NOT NULL THEN INPUT_FIELD_IP_PORT.IP_TEXT_ADD || &apos;:&apos; || INPUT_FIELD_IP_PORT.PORT_NUMBER WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_NAMES.INPUT_FIELD_NAME_ID THEN INPUT_FIELD_NAMES.FIRSTNAME || &apos; &apos;|| INPUT_FIELD_NAMES.SURNAME WHEN sentReq.INPUT_FIELD_ID = inputAddress.INPUT_FIELD_ADD_INF_ID THEN inputAddress.STREET_NAME || &apos;,&apos; || townAddress.TOWN_NAME WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_COORDINATES.INPUT_FIELD_COORD_ID THEN INPUT_FIELD_COORDINATES.LONGITUDE || &apos;-&apos; || INPUT_FIELD_COORDINATES.LATITUDE || &apos;/&apos; || INPUT_FIELD_COORDINATES.MAP_DATUM || &apos;/&apos; || INPUT_FIELD_COORDINATES.AZIMUTH WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_NUM_SERIE.INPUT_FIELD_NUM_SERIE_ID THEN INPUT_FIELD_NUM_SERIE.DEVICE_ID_TYPE || &apos;:&apos; || INPUT_FIELD_NUM_SERIE.TELEPHONY_DEVICE_ID WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_ID THEN INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_METHOD_NUM || &apos;-&apos;|| INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_AMOUNT || &apos;-&apos; || INPUT_FIELD_PAYMENTS.INPUT_FIELD_PAYMENT_DATE WHEN sentReq.INPUT_FIELD_ID = INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_ID THEN (INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_TYPE || &apos;-&apos;|| INPUT_FIELD_AUTH_INF.INPUT_FIELD_AUTH_INF_DOCUMENT) END )</expression>
+<reference>false</reference>
+<referencedColumn>C73BAC18-08D7-FAEB-0B8C-3EC69DC5EAC4</referencedColumn>
+<viewID>A3B83E48-835C-5E80-6721-A21B885A004C</viewID>
+</viewElement>
+</viewElements>
+</TableView>

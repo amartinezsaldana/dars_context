@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StoredProcedureOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.StoredProcedureOraclev10g" name="RETURN_HIA_PK_ID_TO_SIGNATURE" directorySegmentName="seg_0" id="C3D27EF4-80F0-7601-18CE-7968B29DFE25">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>RETURN_HIA_PK_ID_TO_SIGNATURE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:37:06 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<source>CREATE OR REPLACE PROCEDURE DWMS_TESTING_USER.RETURN_HIA_PK_ID_TO_SIGNATURE (p1 IN NUMBER, P_SENT_REQUEST_PK_ID OUT INT)&lt;br/&gt;IS &lt;br/&gt;lock_id             number := 1001;&lt;br/&gt;l_Lock_Status       number;&lt;br/&gt;PRAGMA AUTONOMOUS_TRANSACTION;&lt;br/&gt;BEGIN&lt;br/&gt;      &lt;br/&gt;      l_Lock_Status:= dbms_lock.request&lt;br/&gt;     (id               =&gt;lock_id&lt;br/&gt;      ,lockmode         =&gt;dbms_lock.x_mode&lt;br/&gt;      ,release_on_commit=&gt; TRUE);&lt;br/&gt;      &lt;br/&gt;SELECT SENT_REQUEST_PK_ID INTO P_SENT_REQUEST_PK_ID FROM SENT_REQUESTS WHERE CO001_PROCESS_ID = 2 order by CREATION_DATE asc fetch FIRST ROW ONLY;&lt;br/&gt;&lt;br/&gt;UPDATE SENT_REQUESTS SET CO001_PROCESS_ID = 1 WHERE SENT_REQUEST_PK_ID = P_SENT_REQUEST_PK_ID;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;COMMIT;&lt;br/&gt;EXCEPTION&lt;br/&gt;  WHEN NO_DATA_FOUND THEN&lt;br/&gt;    P_SENT_REQUEST_PK_ID := 0;&lt;br/&gt;    rollback;&lt;br/&gt;  WHEN OTHERS THEN &lt;br/&gt;    P_SENT_REQUEST_PK_ID := 0;&lt;br/&gt;    rollback;&lt;br/&gt;END;</source>
+</StoredProcedureOraclev10g>

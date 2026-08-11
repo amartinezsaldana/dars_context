@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<wsdl:definitions xmlns:apachesoap="http://xml.apache.org/xml-soap" xmlns:impl="http://ws" xmlns:intf="http://ws" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:wsdlsoap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://ws">
+<!--WSDL created by Apache Axis version: 1.4
+Built on Apr 22, 2006 (06:55:48 PDT)-->
+ <wsdl:types>
+  <schema xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://ws">
+    <element name="verify">
+    <complexType>
+     <sequence>
+      <element name="inputFile" type="xsd:base64Binary"/>
+      <element name="type" type="xsd:string"/>
+     </sequence>
+    </complexType>
+   </element>
+   <element name="verifyResponse">
+    <complexType>
+     <sequence>
+      <element name="verifyReturn" type="impl:VerifyResponse"/>
+     </sequence>
+    </complexType>
+   </element>
+   <complexType name="VerifyResponse">
+    <sequence>
+     <element name="errorMessage" nillable="true" type="xsd:string"/>
+     <element name="result" type="xsd:boolean"/>
+    </sequence>
+   </complexType>
+   <element name="sign">
+    <complexType>
+     <sequence>
+      <element name="inputFile" type="xsd:base64Binary"/>
+      <element name="type" type="xsd:string"/>
+     </sequence>
+    </complexType>
+   </element>
+   <element name="signResponse">
+    <complexType>
+     <sequence>
+      <element name="signReturn" type="impl:SignatureResponse"/>
+     </sequence>
+    </complexType>
+   </element>
+   <complexType name="SignatureResponse">
+    <sequence>
+     <element name="base64Signature" nillable="true" type="xsd:base64Binary"/>
+     <element name="errorMessage" nillable="true" type="xsd:string"/>
+     <element name="result" type="xsd:boolean"/>
+    </sequence>
+   </complexType>
+  </schema>
+ </wsdl:types>
+
+   <wsdl:message name="signRequest">
+
+      <wsdl:part element="impl:sign" name="parameters">
+
+      </wsdl:part>
+
+   </wsdl:message>
+
+   <wsdl:message name="verifyResponse">
+
+      <wsdl:part element="impl:verifyResponse" name="parameters">
+
+      </wsdl:part>
+
+   </wsdl:message>
+
+   <wsdl:message name="signResponse">
+
+      <wsdl:part element="impl:signResponse" name="parameters">
+
+      </wsdl:part>
+
+   </wsdl:message>
+
+   <wsdl:message name="verifyRequest">
+
+      <wsdl:part element="impl:verify" name="parameters">
+
+      </wsdl:part>
+
+   </wsdl:message>
+
+   <wsdl:portType name="SignatureWebServiceTrustedXImpl">
+
+      <wsdl:operation name="verify">
+
+         <wsdl:input message="impl:verifyRequest" name="verifyRequest">
+
+       </wsdl:input>
+
+         <wsdl:output message="impl:verifyResponse" name="verifyResponse">
+
+       </wsdl:output>
+
+      </wsdl:operation>
+
+      <wsdl:operation name="sign">
+
+         <wsdl:input message="impl:signRequest" name="signRequest">
+
+       </wsdl:input>
+
+         <wsdl:output message="impl:signResponse" name="signResponse">
+
+       </wsdl:output>
+
+      </wsdl:operation>
+
+   </wsdl:portType>
+
+   <wsdl:binding name="SignatureWebServiceTrustedXImplSoapBinding" type="impl:SignatureWebServiceTrustedXImpl">
+
+      <wsdlsoap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+
+      <wsdl:operation name="verify">
+
+         <wsdlsoap:operation soapAction=""/>
+
+         <wsdl:input name="verifyRequest">
+
+            <wsdlsoap:body use="literal"/>
+
+         </wsdl:input>
+
+         <wsdl:output name="verifyResponse">
+
+            <wsdlsoap:body use="literal"/>
+
+         </wsdl:output>
+
+      </wsdl:operation>
+
+      <wsdl:operation name="sign">
+
+         <wsdlsoap:operation soapAction=""/>
+
+         <wsdl:input name="signRequest">
+
+            <wsdlsoap:body use="literal"/>
+
+         </wsdl:input>
+
+         <wsdl:output name="signResponse">
+
+            <wsdlsoap:body use="literal"/>
+
+         </wsdl:output>
+
+      </wsdl:operation>
+
+   </wsdl:binding>
+
+   <wsdl:service name="SignatureWebServiceTrustedXImplService">
+
+      <wsdl:port binding="impl:SignatureWebServiceTrustedXImplSoapBinding" name="SignatureWebServiceTrustedXImpl">
+
+         <wsdlsoap:address location="http://localhost:8080/SignatureWebServiceTrustedX/services/SignatureWebServiceTrustedXImpl"/>
+
+      </wsdl:port>
+
+   </wsdl:service>
+
+</wsdl:definitions>

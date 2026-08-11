@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="HI1_INTEGRATION_MESSAGES_AI" directorySegmentName="seg_0" id="B89DDD9A-2126-875C-74C0-E42B6CC907C5">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>HI1_INTEGRATION_MESSAGES_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  &lt;br/&gt;   if inserting then &lt;br/&gt;      if (:NEW.&quot;HI1_INTEGRATION_MESSAGES_PK_ID&quot; is null or :NEW.&quot;HI1_INTEGRATION_MESSAGES_PK_ID&quot; = &apos;0&apos;) then &lt;br/&gt;         select HI1_INTEGRATION_MESSAGES_SEQ.nextval into :NEW.&quot;HI1_INTEGRATION_MESSAGES_PK_ID&quot; from dual; &lt;br/&gt;      end if; &lt;br/&gt;   end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>2E524A22-3851-C1F2-D2EB-02A45537A043</table>
+</TriggerOraclev10g>

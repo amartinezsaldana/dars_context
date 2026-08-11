@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StoredProcedureOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.StoredProcedureOraclev10g" name="UPDATE_ROLE_ACTION_PERMISSIONS" directorySegmentName="seg_0" id="D3E0F570-CF83-FE98-6070-EE74D8E268EE">
+<sourceConnName>DWMS_TESTING_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_TESTING_USER</sourceObjSchema>
+<sourceObjName>UPDATE_ROLE_ACTION_PERMISSIONS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-02-20 09:37:06 UTC</createdTime>
+<ownerDesignName>ESQUEMA_SIGMA_2_4_2</ownerDesignName>
+<owner>87461A10-06D0-2406-0749-2F1C4D918751</owner>
+<source>CREATE OR REPLACE PROCEDURE DWMS_TESTING_USER.UPDATE_ROLE_ACTION_PERMISSIONS (action_list string_array, value_list number_array, p_role_name IN VARCHAR2) AS PRAGMA AUTONOMOUS_TRANSACTION;&lt;br/&gt;  val NUMBER;&lt;br/&gt;BEGIN&lt;br/&gt;	FOR i IN 1..action_list.count LOOP    &lt;br/&gt;    	val:=INSERT_OR_UPDATE_ACTION_VALUE(action_list(i), value_list(i), p_role_name);&lt;br/&gt;	END LOOP;	&lt;br/&gt;&lt;br/&gt;	COMMIT;&lt;br/&gt;&lt;br/&gt;	/* Hacemos rollback en caso de error */&lt;br/&gt;	EXCEPTION &lt;br/&gt;		WHEN OTHERS THEN&lt;br/&gt;			ROLLBACK;&lt;br/&gt;END;</source>
+</StoredProcedureOraclev10g>

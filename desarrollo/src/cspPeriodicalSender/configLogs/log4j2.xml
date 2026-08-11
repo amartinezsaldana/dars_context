@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xml>
+<Configuration status="WARN">
+  <Appenders>
+  	<Console name="Console" target="SYSTEM_OUT">
+      <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+    </Console>
+    <RollingFile name="fileInfo" fileName="E:/SIGMA/LOGS/CSP_SENDER/cspPeriodicalSenderInfoLog.log"  filePattern="E:/SIGMA/LOGS/CSP_SENDER/backupInfo/%d{yyyy}/%d{MM}/cspPeriodicalSenderInfoLog_%d{yyyy-MM-dd}-%i.log">
+      <PatternLayout>
+        <Pattern>>> %d{dd/MM/yyyy HH:mm:ss} %p [%X{USERID}--%X{USERNAME}] %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>  
+            <SizeBasedTriggeringPolicy size="2mb" />
+      </Policies>      
+    </RollingFile>
+    <RollingFile name="fileError" fileName="E:/SIGMA/LOGS/CSP_SENDER/cspPeriodicalSenderErrorLog.log"  filePattern="E:/SIGMA/LOGS/CSP_SENDER/backupError/%d{yyyy}/%d{MM}/cspPeriodicalSenderErrorLog_%d{yyyy-MM-dd}-%i.log">
+      <PatternLayout>
+        <Pattern> %d{dd/MM/yyyy HH:mm:ss} %p [%X{USERID}--%X{USERNAME}] >> Message : %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/> 
+            <SizeBasedTriggeringPolicy size="2mb" />  
+      </Policies>
+    </RollingFile>
+  </Appenders>
+  <Loggers>
+  	<Root level="INFO" additivity="false">
+    </Root>
+	<Logger name = "utilities.Log4jGenerator" additivity="false" level="DEBUG">
+		<AppenderRef ref="fileInfo"/>
+	</Logger>
+	<Logger name = "utilities.Log4jGeneratorError" additivity="false" level="ERROR">
+		<AppenderRef ref="fileError"/>
+	</Logger>
+  </Loggers>
+</Configuration>

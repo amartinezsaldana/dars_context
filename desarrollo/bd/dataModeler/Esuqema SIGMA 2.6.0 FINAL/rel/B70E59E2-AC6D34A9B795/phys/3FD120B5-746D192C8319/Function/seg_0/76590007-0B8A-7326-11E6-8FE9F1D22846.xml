@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FunctionOracle class="oracle.dbtools.crest.model.design.storage.oracle.FunctionOracle" name="INSERT_OR_UPDATE_ACTION_VALUE" directorySegmentName="seg_0" id="76590007-0B8A-7326-11E6-8FE9F1D22846">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>INSERT_OR_UPDATE_ACTION_VALUE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:59 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<owner>533BC01F-2E21-2954-FE27-F2B865915B9D</owner>
+<source>CREATE OR REPLACE FUNCTION DWMS_LECRIM.INSERT_OR_UPDATE_ACTION_VALUE (f_action_name IN VARCHAR2, f_action_value IN NUMBER, f_role_name IN VARCHAR2) &lt;br/&gt;  RETURN NUMBER &lt;br/&gt;IS&lt;br/&gt;  action_exists NUMBER;&lt;br/&gt;  BEGIN&lt;br/&gt;    SELECT case when exists (select ACTION_ATTR_NAME FROM ROLE_ACTION_PERMISSIONS WHERE ROLE_NAME = f_role_name AND ACTION_ATTR_NAME = f_action_name) then 1 else 0 end into action_exists from dual;&lt;br/&gt;&lt;br/&gt;    if action_exists = 1 then&lt;br/&gt;      UPDATE ROLE_ACTION_PERMISSIONS SET VALUE = f_action_value WHERE ROLE_NAME = f_role_name AND ACTION_ATTR_NAME = f_action_name;   &lt;br/&gt;    else&lt;br/&gt;      INSERT INTO ROLE_ACTION_PERMISSIONS (ACTION_ATTR_NAME, VALUE, ROLE_NAME) VALUES (f_action_name, f_action_value, f_role_name);&lt;br/&gt;    end if;&lt;br/&gt;&lt;br/&gt;    RETURN action_exists;    &lt;br/&gt;&lt;br/&gt;  END;</source>
+</FunctionOracle>

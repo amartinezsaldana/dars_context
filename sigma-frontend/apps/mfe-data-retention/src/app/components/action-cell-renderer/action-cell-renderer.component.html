@@ -1,0 +1,29 @@
+    <nz-space>
+      <ng-container *ngIf="data?.RDHI_STATE === 4; else viewMode">
+        <button *nzSpaceItem nz-button nzSize="small" (click)="edit()">
+          <i nz-icon nzType="edit"></i>
+        </button>
+      </ng-container>
+
+      <ng-template #viewMode>
+        <button *nzSpaceItem nz-button nzSize="small" (click)="view()">
+          <i nz-icon nzType="eye"></i>
+        </button>
+      </ng-template>
+
+      <button *nzSpaceItem nz-button nzSize="small" (click)="history()">
+        <i nz-icon nzType="history"></i>
+      </button>
+
+      <ng-container *ngIf="data?.RDHI_STATE === 7">
+        <button *nzSpaceItem nz-button nzSize="small" (click)="download()">
+          <i nz-icon nzType="download"></i>
+        </button>
+      </ng-container>
+
+      <ng-container *ngIf="[3,4,5,6].includes(data?.RDHI_STATE)">
+        <button *nzSpaceItem nz-button nzSize="small">
+          <i nz-icon nzType="delete"></i>
+        </button>
+      </ng-container>
+    </nz-space>

@@ -1,0 +1,666 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="1CFE55EA-F1A3-537F-A65C-647FE9E0BBBE" schemaObject="4720C69C-D35F-6E8A-0248-1F333711455D" name="WARRANTS_GRID_VIEW">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>WARRANTS_GRID_VIEW</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<userDefined>true</userDefined>
+<userDefinedSQL>CREATE OR REPLACE VIEW WARRANTS_GRID_VIEW&lt;br/&gt;AS &lt;br/&gt;SELECT &lt;br/&gt; WARRANTS.WARRANT_PK_ID,&lt;br/&gt;    WARRANTS.WARRANT_ID,&lt;br/&gt;    WARRANTS.WARRANT_ID_XML,&lt;br/&gt;    WARRANTS.WARRANT_CREATION_DATE,&lt;br/&gt;    WARRANTS.WARRANT_DOCUMENT_DATE,&lt;br/&gt;    WARRANTS.PROCEDURE_TYPE_ID,&lt;br/&gt;    WARRANTS.PROCEDURE_NUMBER,&lt;br/&gt;    WARRANTS.NUM_CONTAINED_REQUESTS,&lt;br/&gt;    WARRANTS.NUM_REF_INTERNA,&lt;br/&gt;    WARRANTS.DILIG_PREV_ID,&lt;br/&gt;    WARRANTS.COURT_ID,&lt;br/&gt;    WARRANTS.EDITING_USER_NAME,&lt;br/&gt;    WARRANTS.CSP_ID,&lt;br/&gt;    WARRANTS.WARRANT_ATTACHMENT_ID,&lt;br/&gt;    WARRANTS.ORIGINAL_WARRANT_DATE,&lt;br/&gt;    CSPS.CSP_ALIAS,&lt;br/&gt;    CSPS.CSP_SHOW,&lt;br/&gt;    WARRANT_ATTACHMENTS.WARRANT_FILENAME,&lt;br/&gt;    WARRANTS.WARRANT_STATE_ID,&lt;br/&gt;    WARRANT_STATES.WARRANT_STATE_NAME,&lt;br/&gt;    WARRANTS.WARRANT_REQUEST_TYPE_ID,&lt;br/&gt;    WARRANTS.IS_DELETED,&lt;br/&gt;    WARRANTS.WARRANT_ROOT_ID,&lt;br/&gt;    WARRANT_REQUEST_TYPES.WARRANT_REQUEST_TYPE_NAME,&lt;br/&gt;    DILIGENCIAS_PREVIAS.COD_GRUPO,&lt;br/&gt;    DILIGENCIAS_PREVIAS.AD_H_NODE_ID as AD_H_NODE_ID,&lt;br/&gt;    PROCEDURE_TYPES.PROCEDURE_TYPE_DESC,&lt;br/&gt;    COURTS.COURT_DESC,&lt;br/&gt;    REGEXP_SUBSTR( DILIGENCIAS_PREVIAS.COD_GRUPO ,&apos;OU=(.*?),&apos;,1,1, &apos;i&apos;, 1) as READABLE_COD_GRUPO&lt;br/&gt;  FROM WARRANTS&lt;br/&gt;  LEFT OUTER JOIN CSPS&lt;br/&gt;  ON WARRANTS.CSP_ID = CSPS.CSP_ID&lt;br/&gt;  LEFT OUTER JOIN WARRANT_ATTACHMENTS&lt;br/&gt;  ON WARRANTS.WARRANT_ATTACHMENT_ID = WARRANT_ATTACHMENTS.WARRANT_ATTACHMENT_ID&lt;br/&gt;  LEFT OUTER JOIN DILIGENCIAS_PREVIAS&lt;br/&gt;  ON DILIGENCIAS_PREVIAS.DILIG_PREV_ID = WARRANTS.DILIG_PREV_ID&lt;br/&gt;  LEFT OUTER JOIN PROCEDURE_TYPES&lt;br/&gt;  ON PROCEDURE_TYPES.PROCEDURE_TYPE_ID = WARRANTS.PROCEDURE_TYPE_ID&lt;br/&gt;  LEFT OUTER JOIN COURTS&lt;br/&gt;  ON COURTS.COURT_ID = WARRANTS.COURT_ID&lt;br/&gt;  LEFT OUTER JOIN WARRANT_STATES&lt;br/&gt;  ON WARRANTS.WARRANT_STATE_ID = WARRANT_STATES.WARRANT_STATE_ID&lt;br/&gt;  LEFT OUTER JOIN WARRANT_REQUEST_TYPES&lt;br/&gt;  ON WARRANTS.WARRANT_REQUEST_TYPE_ID = WARRANT_REQUEST_TYPES.WARRANT_REQUEST_TYPE_ID</userDefinedSQL>
+<parsed>true</parsed>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_PK_ID" id="BDCEA88E-1D7C-542B-F9AC-587D28886CD1">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_PK_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_PK_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WARRANT_PK_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>915C16F3-62B1-F0A5-3BA1-A2D03EC52D6A</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ID" id="94E776F3-02DA-E36D-57D2-461D1DFF8A72">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WARRANT_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>6F3A4175-D6CC-8053-E3F8-7C953F4B1E6C</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ID_XML" id="7A95F529-5C92-C3BA-6510-833824CA2755">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_ID_XML</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ID_XML</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_ID_XML</headerAlias>
+<reference>false</reference>
+<referencedColumn>004B24E6-C1D0-7AF6-4501-3126027EFFE7</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_CREATION_DATE" id="FD831FFD-4A0E-AA9F-605F-E8901FA711FE">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_CREATION_DATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_CREATION_DATE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_CREATION_DATE</headerAlias>
+<reference>false</reference>
+<referencedColumn>4BAF58F7-9A81-E0EE-641A-2F77088A6119</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_DOCUMENT_DATE" id="4FDE9C60-422E-25B0-6329-8B3F6B573EDA">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_DOCUMENT_DATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_DOCUMENT_DATE</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_DOCUMENT_DATE</headerAlias>
+<reference>false</reference>
+<referencedColumn>99E1907D-BDFA-9E8B-381B-5782E8B93093</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROCEDURE_TYPE_ID" id="E460893B-87DF-4468-6FB1-92EE2CFF6411">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>PROCEDURE_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROCEDURE_TYPE_ID</alias>
+<dataType>VARCHAR2 (16 CHAR)</dataType>
+<headerAlias>PROCEDURE_TYPE_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>C22F6889-334C-7FC5-B3AD-DFB344CB3040</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROCEDURE_NUMBER" id="2E07CDEC-A871-75EE-E365-60C61129D488">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>PROCEDURE_NUMBER</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROCEDURE_NUMBER</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>PROCEDURE_NUMBER</headerAlias>
+<reference>false</reference>
+<referencedColumn>F58988FE-459C-E7CF-1CCF-209FBAD4BBCC</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="NUM_CONTAINED_REQUESTS" id="E0743F78-09EB-6D16-95D1-6C1DEAFF44B1">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>NUM_CONTAINED_REQUESTS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>NUM_CONTAINED_REQUESTS</alias>
+<dataType>VARCHAR2 (20 CHAR)</dataType>
+<headerAlias>NUM_CONTAINED_REQUESTS</headerAlias>
+<reference>false</reference>
+<referencedColumn>D5E8D952-8799-2F8B-D0EE-A35AE636370E</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="NUM_REF_INTERNA" id="25A51CC7-F590-500E-B589-E45B5656DB93">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>NUM_REF_INTERNA</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>NUM_REF_INTERNA</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>NUM_REF_INTERNA</headerAlias>
+<reference>false</reference>
+<referencedColumn>69FF251B-CAE6-F4A1-5BAD-CA055A9E76BD</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="DILIG_PREV_ID" id="720F5ADD-FF1B-0B0F-37C5-A71693F49C65">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>DILIG_PREV_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>DILIG_PREV_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>DILIG_PREV_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>5AC85327-ACEB-0B37-1A4E-BE5B17004BA7</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="COURT_ID" id="8AEEBAA8-5426-C4D1-615D-465723C44E6B">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>COURT_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>COURT_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>COURT_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>5897A499-37FA-EE92-D7E1-8B445EF4730A</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="EDITING_USER_NAME" id="5FEDB461-40C8-6682-D816-EE232E2CADBE">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>EDITING_USER_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>EDITING_USER_NAME</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>EDITING_USER_NAME</headerAlias>
+<reference>false</reference>
+<referencedColumn>CD5222E4-E8C4-7301-62DD-C4595E693855</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_ID" id="0460D326-B339-6053-43BB-15E05A49A328">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>CSP_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>CSP_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>C0B3388A-7CB0-D0B7-D6EE-7163B11512EB</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ATTACHMENT_ID" id="369190BD-222D-E804-532D-331DBD5DDAA5">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_ATTACHMENT_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ATTACHMENT_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_ATTACHMENT_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>888D9E64-E915-DA82-6ACA-90C8E990C016</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ORIGINAL_WARRANT_DATE" id="A033DDEE-0C4F-684A-882B-F19806A8A9AF">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>ORIGINAL_WARRANT_DATE</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>ORIGINAL_WARRANT_DATE</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>ORIGINAL_WARRANT_DATE</headerAlias>
+<reference>false</reference>
+<referencedColumn>65C6A57D-4E60-44A8-4DA0-8C9749AA03D3</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_ALIAS" id="96DC477E-3DBC-8D81-76B8-CF872A14074F">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>CSP_ALIAS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_ALIAS</alias>
+<dataType>NUMBER (38)</dataType>
+<headerAlias>CSP_ALIAS</headerAlias>
+<reference>false</reference>
+<referencedColumn>36A19EAB-C338-29F8-1932-64647056CC35</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="CSP_SHOW" id="2C47CBD5-C963-EF56-4ECD-21DC75DF9BA7">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>CSP_SHOW</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>CSP_SHOW</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>CSP_SHOW</headerAlias>
+<reference>false</reference>
+<referencedColumn>D7AADF56-4408-9AB1-975F-0E5C2F65B02B</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_FILENAME" id="479E8319-7113-28CC-5E87-33086523BAFE">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_FILENAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_FILENAME</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WARRANT_FILENAME</headerAlias>
+<reference>false</reference>
+<referencedColumn>DA8D5125-6C7E-0925-5204-3AC9F3FA3250</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_STATE_ID" id="58FC480F-2DCF-4C9E-78B0-0EE639EF1E67">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_STATE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_STATE_ID</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_STATE_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>DF262714-513A-3C1B-F9A1-F5188D895754</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_STATE_NAME" id="F40EB5B6-39D1-0C54-CF76-C2E5F9C2DB26">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_STATE_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_STATE_NAME</alias>
+<dataType>VARCHAR2 (255 CHAR)</dataType>
+<headerAlias>WARRANT_STATE_NAME</headerAlias>
+<reference>false</reference>
+<referencedColumn>39DE971E-3D0C-867B-2DC7-439160A5965A</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_REQUEST_TYPE_ID" id="44AC7199-D8A6-504D-4FCE-CB0C2DB67E21">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_REQUEST_TYPE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_REQUEST_TYPE_ID</alias>
+<dataType>VARCHAR2 (500 CHAR)</dataType>
+<headerAlias>WARRANT_REQUEST_TYPE_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>D831A52A-95D4-3040-9C1F-90DC6CEB8F88</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="IS_DELETED" id="8FABCADD-B28E-2E57-6C96-E6A3DE05A8FF">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>IS_DELETED</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>IS_DELETED</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>IS_DELETED</headerAlias>
+<reference>false</reference>
+<referencedColumn>12632613-1B93-817E-CD27-9653450D53D3</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_ROOT_ID" id="C15FCBA0-0364-EE44-5A19-40F6EE15C4B2">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_ROOT_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_ROOT_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WARRANT_ROOT_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>EB1262CA-4ADF-3FE9-CCC0-376FEDBC3C6C</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="WARRANT_REQUEST_TYPE_NAME" id="248B35AE-B88C-B467-1A91-680485ECA319">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>WARRANT_REQUEST_TYPE_NAME</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>WARRANT_REQUEST_TYPE_NAME</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>WARRANT_REQUEST_TYPE_NAME</headerAlias>
+<reference>false</reference>
+<referencedColumn>217EF889-8636-44B2-C52A-C47FF2DDFB10</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="COD_GRUPO" id="6BA2FD12-2F39-6E90-3CAE-8A59D9B9B6AF">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>COD_GRUPO</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>COD_GRUPO</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>COD_GRUPO</headerAlias>
+<reference>false</reference>
+<referencedColumn>1C478D0E-C285-D54F-3D3E-73C63FB54615</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="AD_H_NODE_ID" id="CBBE31F3-7015-59FF-F8E2-111F63111EB4">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>AD_H_NODE_ID</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>AD_H_NODE_ID</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>AD_H_NODE_ID</headerAlias>
+<reference>false</reference>
+<referencedColumn>D1B8F638-BB7F-AA4F-D11A-ADA634E4CBF6</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="PROCEDURE_TYPE_DESC" id="CEFAC359-651B-9E5A-EED1-935EC63DD175">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>PROCEDURE_TYPE_DESC</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>PROCEDURE_TYPE_DESC</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>PROCEDURE_TYPE_DESC</headerAlias>
+<reference>false</reference>
+<referencedColumn>28BF8BD7-E453-6863-EC57-4BF6C25CE6C4</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="COURT_DESC" id="BACAFB81-FF25-A04E-8E21-D59E885F3339">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>COURT_DESC</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>COURT_DESC</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>COURT_DESC</headerAlias>
+<reference>false</reference>
+<referencedColumn>0BAF1BF5-8CAC-89B0-68A9-BCFA6ADF926D</referencedColumn>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="READABLE_COD_GRUPO" id="67BDAC27-6DBF-D640-845C-4EC571E4D077">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>WARRANTS_GRID_VIEW</sourceObjSchema>
+<sourceObjName>READABLE_COD_GRUPO</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:20:28 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>READABLE_COD_GRUPO</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>READABLE_COD_GRUPO</headerAlias>
+<reference>false</reference>
+<referencedColumn>3E32141D-EC05-6E9D-6DA1-60A1C371D244</referencedColumn>
+</viewElement>
+</viewElements>
+<usedObjects>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="915C16F3-62B1-F0A5-3BA1-A2D03EC52D6A">
+<columnName>WARRANT_PK_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="6F3A4175-D6CC-8053-E3F8-7C953F4B1E6C">
+<columnName>WARRANT_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="004B24E6-C1D0-7AF6-4501-3126027EFFE7">
+<columnName>WARRANT_ID_XML</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="4BAF58F7-9A81-E0EE-641A-2F77088A6119">
+<columnName>WARRANT_CREATION_DATE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="99E1907D-BDFA-9E8B-381B-5782E8B93093">
+<columnName>WARRANT_DOCUMENT_DATE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C22F6889-334C-7FC5-B3AD-DFB344CB3040">
+<columnName>PROCEDURE_NUMBER</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="F58988FE-459C-E7CF-1CCF-209FBAD4BBCC">
+<columnName>NUM_CONTAINED_REQUESTS</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D5E8D952-8799-2F8B-D0EE-A35AE636370E">
+<columnName>NUM_REF_INTERNA</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="69FF251B-CAE6-F4A1-5BAD-CA055A9E76BD">
+<columnName>EDITING_USER_NAME</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="5AC85327-ACEB-0B37-1A4E-BE5B17004BA7">
+<columnName>ORIGINAL_WARRANT_DATE</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="5897A499-37FA-EE92-D7E1-8B445EF4730A">
+<columnName>CSP_ALIAS</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="CD5222E4-E8C4-7301-62DD-C4595E693855">
+<columnName>CSP_SHOW</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C0B3388A-7CB0-D0B7-D6EE-7163B11512EB">
+<columnName>WARRANT_FILENAME</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_ATTACHMENTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="888D9E64-E915-DA82-6ACA-90C8E990C016">
+<columnName>WARRANT_STATE_NAME</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_STATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="65C6A57D-4E60-44A8-4DA0-8C9749AA03D3">
+<columnName>IS_DELETED</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="36A19EAB-C338-29F8-1932-64647056CC35">
+<columnName>WARRANT_ROOT_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D7AADF56-4408-9AB1-975F-0E5C2F65B02B">
+<columnName>WARRANT_REQUEST_TYPE_NAME</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_REQUEST_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="DA8D5125-6C7E-0925-5204-3AC9F3FA3250">
+<columnName>AD_H_NODE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>DILIGENCIAS_PREVIAS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="DF262714-513A-3C1B-F9A1-F5188D895754">
+<columnName>PROCEDURE_TYPE_DESC</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>PROCEDURE_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="39DE971E-3D0C-867B-2DC7-439160A5965A">
+<columnName>COURT_DESC</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>COURTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D831A52A-95D4-3040-9C1F-90DC6CEB8F88">
+<columnName>COD_GRUPO</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>DILIGENCIAS_PREVIAS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="EFFB7E98-5793-87D0-7861-D129EB21EAB3">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D439B61D-445D-51CC-F890-E2540AA9A49E">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="12632613-1B93-817E-CD27-9653450D53D3">
+<columnName>CSP_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="EB1262CA-4ADF-3FE9-CCC0-376FEDBC3C6C">
+<columnName>CSP_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>CSPS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="58183B6D-E1AD-72AC-9D35-30DF0CACB909">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_ATTACHMENTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="217EF889-8636-44B2-C52A-C47FF2DDFB10">
+<columnName>WARRANT_ATTACHMENT_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="1C478D0E-C285-D54F-3D3E-73C63FB54615">
+<columnName>WARRANT_ATTACHMENT_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_ATTACHMENTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="84AEDF78-701E-CB5B-8B89-CE485623FC88">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>DILIGENCIAS_PREVIAS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D1B8F638-BB7F-AA4F-D11A-ADA634E4CBF6">
+<columnName>DILIG_PREV_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>DILIGENCIAS_PREVIAS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="28BF8BD7-E453-6863-EC57-4BF6C25CE6C4">
+<columnName>DILIG_PREV_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="28B6B4B4-F668-6598-FC31-9A007DBF5C39">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>PROCEDURE_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="0BAF1BF5-8CAC-89B0-68A9-BCFA6ADF926D">
+<columnName>PROCEDURE_TYPE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>PROCEDURE_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="3E32141D-EC05-6E9D-6DA1-60A1C371D244">
+<columnName>PROCEDURE_TYPE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D96F081F-EEEC-DDDD-3AB4-8C56D8A61D4A">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>COURTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="1CD72201-55A6-6ADF-0673-76468209767A">
+<columnName>COURT_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>COURTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="171E64AB-AE61-B4B7-230A-5CA6B51791C0">
+<columnName>COURT_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D4A3B878-6994-0058-46CF-C4DBEF93477A">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_STATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="3E5C1F2C-4FD8-913F-2F0C-B059924B9B33">
+<columnName>WARRANT_STATE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="3274CFCB-2FB4-623A-3761-571A34943B3F">
+<columnName>WARRANT_STATE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_STATES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="B2A0D7B7-4B74-D471-41C5-C32D78E60265">
+<container>true</container>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_REQUEST_TYPES</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="6498616C-60FF-6512-0532-2BDFD79547D3">
+<columnName>WARRANT_REQUEST_TYPE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANTS</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="7065235D-3457-5093-B0A3-B1F560AC13DF">
+<columnName>WARRANT_REQUEST_TYPE_ID</columnName>
+<schema>DWMS_LECRIM</schema>
+<tableName>WARRANT_REQUEST_TYPES</tableName>
+</UsedObject>
+</usedObjects>
+</TableView>

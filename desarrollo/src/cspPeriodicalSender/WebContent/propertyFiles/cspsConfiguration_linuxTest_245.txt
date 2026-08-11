@@ -1,0 +1,53 @@
+[
+-- Ftp VOD
+	{
+		"ftpProtocol": "ftp",
+		"url":"192.168.254.14",
+		"port":"21",
+		"user":"ftp_vodafone",
+		"pass":"ftp_vodafone",
+		"isKey":false,
+		"knownHosts":"",
+		"path":"",
+		"csp":"VOD"
+	},
+-- Ftp TME
+-- Como es	una autenticacion por clave necesitaremos indicar la clave privada en el campo pass.
+-- Es necesario que en la misma carpeta tengamos la clave publica con el mismo nombre acabado en '.pub'
+-- en is Key pondremos tru ya que utiliza clave y en knownHosts el archivo con los hosts conocidos.	
+	{
+		"ftpProtocol": "sftp",
+		"url":"192.168.254.14",
+		"port":"22",
+		"user":"tme_sftp",
+		"pass":"/nas-dmz/DWMS/CONFIG/id_rsa",
+		"isKey":true,
+		"knownHosts":"/nas-dmz/DWMS/CONFIG/known_hosts.txt",
+		"path":"tme/",
+		"csp":"TME"
+	},
+-- Ftp YOI
+	{
+		"ftpProtocol": "ftp",
+		"url":"192.168.254.14",
+		"port":"21",
+		"user":"ftp_yoigo",
+		"pass":"ftp_yoigo",
+		"isKey":false,
+		"knownHosts":"",
+		"path":"",
+		"csp":"YOI"
+	},
+-- Ftp FTE
+	{
+		"ftpProtocol": "ftp",
+		"url":"192.168.254.14",
+		"port":"21",
+		"user":"ftp_orange",
+		"pass":"ftp_orange",
+		"isKey":false,
+		"knownHosts":"",
+		"path":"hia/",
+		"csp":"FTE"
+	}
+]

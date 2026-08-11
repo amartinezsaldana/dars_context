@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="ED792D81-8669-8B8D-A034-6C8B9B5B0F27" name="LC028_RESPONSE_ERROR_INFO">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 11:59:07 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<ordsAlias>table_53</ordsAlias>
+<abbreviation>LC028</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LC0028_LC025_ID" id="E2CE1C09-3F2B-95B5-1E50-CAA1BFD10F7F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 12:04:13 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D370B70F-0B4E-9D2F-BDF6-12AFF3AEEE18" referredColumn="8F33ABF9-D34D-2367-757E-C67ABC976EBB"/>
+</associations>
+</Column>
+<Column name="LC028_ERROR_INFO" id="34F8EC8B-3A0A-CE37-0F27-6FB98FBD8D8F">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 12:02:29 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LC028_ERROR_CONTACT_INFO" id="4510AAE1-2A37-0AF2-6AE8-F2C20CCE9D0D">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 12:03:21 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 CHAR</dataTypeSize>
+<ownDataTypeParameters>250 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FDD50592-0B36-856A-258A-015A0D9E725F" name="PK_LC028">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 12:00:32 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E2CE1C09-3F2B-95B5-1E50-CAA1BFD10F7F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0002A861-E4CF-D6A1-7937-4AAE6E518AC1" name="FK_LC028_LC0025">
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 12:04:13 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E2CE1C09-3F2B-95B5-1E50-CAA1BFD10F7F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

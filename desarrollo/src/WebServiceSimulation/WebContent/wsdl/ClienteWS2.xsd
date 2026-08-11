@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?><xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+  <xs:import namespace="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" schemaLocation="ClienteWS.xsd"/>
+  <xs:element name="SendRequestAck">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q1:AckBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendRequestAckResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="SendRequestAckResult" nillable="true" type="q2:Response"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendCancelAck">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q3:AckBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendCancelAckResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="SendCancelAckResult" nillable="true" type="q4:Response"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q5:ResponseBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendResponseResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="SendResponseResult" nillable="true" type="q6:Response"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendErrorMsg">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q7:ErrorMsgBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendErrorMsgResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="SendErrorMsgResult" nillable="true" type="q8:Response"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendStatus">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q9:ResponseStatusBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SendStatusResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="SendStatusResult" nillable="true" type="q10:Response"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDataHeader">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q11:PetitionBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDataHeaderResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="GetDataHeaderResult" nillable="true" type="q12:ResponseDataHeader"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddFileName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q13:FileNameBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddFileNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="AddFileNameResult" nillable="true" type="q14:ResponseFileName"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RemoveFileName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q15:FileNameBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RemoveFileNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="RemoveFileNameResult" nillable="true" type="q16:ResponseFileName"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ExistFileName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q17:FileNameBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ExistFileNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="ExistFileNameResult" nillable="true" type="q18:ResponseFileName"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ExistCatalogueId">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="request" nillable="true" type="q19:CatalogueIdBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ExistCatalogueIdResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/Cliente.Contracts.DataContracts" minOccurs="0" name="ExistCatalogueIdResult" nillable="true" type="q20:ResponseCatalogueBean"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

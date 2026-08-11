@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="REQUEST_FIELDS_TRG_AI" directorySegmentName="seg_0" id="C0B006A0-8BCA-E60A-9834-08CB24157A2F">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>REQUEST_FIELDS_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.REQ_FIELD_TYPE_ID is null or :NEW.REQ_FIELD_TYPE_ID = &apos;0&apos;) then &lt;br/&gt;    :new.REQ_FIELD_TYPE_ID := REQUEST_FIELDS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>6C03AD2F-2436-E0E1-362C-F9CF3F8E8E25</table>
+</TriggerOraclev10g>

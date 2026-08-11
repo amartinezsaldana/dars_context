@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StoredProcedureOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.StoredProcedureOraclev10g" name="UPDATE_ROLE_ACTION_PERMISSIONS" directorySegmentName="seg_0" id="F12DA87D-5316-699A-31EB-CC9F51693555">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>UPDATE_ROLE_ACTION_PERMISSIONS</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:27 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<source>CREATE OR REPLACE PROCEDURE DWMS_LECRIM.UPDATE_ROLE_ACTION_PERMISSIONS (action_list string_array, value_list number_array, p_role_name IN VARCHAR2) AS PRAGMA AUTONOMOUS_TRANSACTION;&lt;br/&gt;  val NUMBER;&lt;br/&gt;BEGIN&lt;br/&gt;	FOR i IN 1..action_list.count LOOP    &lt;br/&gt;    	val:=INSERT_OR_UPDATE_ACTION_VALUE(action_list(i), value_list(i), p_role_name);&lt;br/&gt;	END LOOP;	&lt;br/&gt;&lt;br/&gt;	COMMIT;&lt;br/&gt;&lt;br/&gt;	/* Hacemos rollback en caso de error */&lt;br/&gt;	EXCEPTION &lt;br/&gt;		WHEN OTHERS THEN&lt;br/&gt;			ROLLBACK;&lt;br/&gt;END;</source>
+</StoredProcedureOraclev10g>

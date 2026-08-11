@@ -1,0 +1,3 @@
+function GlobalAux(){
+	GlobalAux.warrantConfProMsg = "";
+}

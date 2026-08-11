@@ -1,0 +1,26 @@
+.sg-main-menu {
+    display: flex;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    background-color: transparent;
+
+
+    &-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #000000;
+        font-size: 32px;
+        font-weight: 700;
+        padding-right: 10px;
+    }
+
+    &-item {
+        text-transform: uppercase;
+        color: #000000;
+    }
+}
+
+.sg-searchbox {
+    display: flex;
+}

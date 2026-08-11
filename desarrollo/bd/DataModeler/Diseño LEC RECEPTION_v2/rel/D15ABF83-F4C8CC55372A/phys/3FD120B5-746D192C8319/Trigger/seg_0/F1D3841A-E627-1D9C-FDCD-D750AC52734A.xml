@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TIPO_11_TRAFICO_DATOS_AI" directorySegmentName="seg_0" id="F1D3841A-E627-1D9C-FDCD-D750AC52734A">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>TIPO_11_TRAFICO_DATOS_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:14 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin  if (:NEW.TIPO_11_ID is null or :NEW.TIPO_11_ID = &apos;0&apos;) then     :new.TIPO_11_ID := TIPO_11_TRAFICO_DATOS_SEQ.nextval;  end if;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<table>78B83883-6FC6-0373-BC82-FE54DFB362BA</table>
+</TriggerOraclev10g>

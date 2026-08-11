@@ -1,0 +1,74 @@
+package customBeans;
+
+import hibernateBeans.WarrantsBean;
+
+/**
+ * Bean para cargar la informacion de un mandamiento y mostrarlo en el combo o en el formulario para modificarlo
+ * 
+ * @author DARS
+ *
+ */
+public class CustomWarrantsBean extends WarrantsBean {
+	private String WARRANT_FILENAME;
+	//Numero de peticiones realizadas para el mandamiento
+	private int NUM_REQUESTS_DONE;
+	private int hasChilds;
+	
+	public CustomWarrantsBean() {
+		super();
+	}
+
+	public CustomWarrantsBean(int WARRANT_PK_ID, int WARRANT_ID, String WARRANT_ID_XML,
+			String WARRANT_CREATION_DATE,int PROCEDURE_TYPE_ID, String PROCEDURE_NUMBER,
+			int NUM_CONTAINED_REQUESTS, String NUM_REF_INTERNA, int DILIG_PREV_ID, int COURT_ID, String EDITING_USER_NAME, 
+			int CSP_ID, int WARRANT_ATTACHMENT_ID, String ORIGINAL_WARRANT_DATE, int WARRANT_STATE_ID, int WARRANT_REQUEST_TYPE_ID, 
+			String WARRANT_DOCUMENT_TYPE, int LEA_ID, int IS_DELETED, int WARRANT_ROOT_ID) {
+		super(WARRANT_PK_ID, WARRANT_ID, WARRANT_ID_XML, WARRANT_CREATION_DATE,
+				PROCEDURE_TYPE_ID, PROCEDURE_NUMBER, NUM_CONTAINED_REQUESTS, NUM_REF_INTERNA, DILIG_PREV_ID, COURT_ID, EDITING_USER_NAME, 
+				CSP_ID, WARRANT_ATTACHMENT_ID, ORIGINAL_WARRANT_DATE, WARRANT_STATE_ID, WARRANT_REQUEST_TYPE_ID, WARRANT_DOCUMENT_TYPE, 
+				LEA_ID, IS_DELETED, WARRANT_ROOT_ID);
+	}
+
+	public CustomWarrantsBean(String wARRANT_FILENAME, int nUM_REQUESTS_DONE) {
+		super();
+		WARRANT_FILENAME = wARRANT_FILENAME;
+		NUM_REQUESTS_DONE = nUM_REQUESTS_DONE;
+	}
+	
+	public CustomWarrantsBean(int WARRANT_PK_ID, int WARRANT_ID, String WARRANT_ID_XML,
+			String WARRANT_CREATION_DATE,
+			int PROCEDURE_TYPE_ID, String PROCEDURE_NUMBER,
+			int NUM_CONTAINED_REQUESTS, String wARRANT_FILENAME, int nUM_REQUESTS_DONE, String NUM_REF_INTERNA, int DILIG_PREV_ID, int COURT_ID, String EDITING_USER_NAME, 
+			int CSP_ID, int WARRANT_ATTACHMENT_ID, String ORIGINAL_WARRANT_DATE,  int WARRANT_STATE_ID, int WARRANT_REQUEST_TYPE_ID, 
+			String WARRANT_DOCUMENT_TYPE, int LEA_ID, int IS_DELETED, int WARRANT_ROOT_ID) {
+		super(WARRANT_PK_ID, WARRANT_ID, WARRANT_ID_XML, WARRANT_CREATION_DATE, 
+				PROCEDURE_TYPE_ID, PROCEDURE_NUMBER, NUM_CONTAINED_REQUESTS, NUM_REF_INTERNA, DILIG_PREV_ID, COURT_ID, EDITING_USER_NAME, 
+				CSP_ID, WARRANT_ATTACHMENT_ID, ORIGINAL_WARRANT_DATE, WARRANT_STATE_ID, WARRANT_REQUEST_TYPE_ID, WARRANT_DOCUMENT_TYPE, LEA_ID, IS_DELETED, WARRANT_ROOT_ID);
+		WARRANT_FILENAME = wARRANT_FILENAME;
+		NUM_REQUESTS_DONE = nUM_REQUESTS_DONE;
+	}
+
+	public String getWARRANT_FILENAME() {
+		return WARRANT_FILENAME;
+	}
+
+	public void setWARRANT_FILENAME(String wARRANT_FILENAME) {
+		WARRANT_FILENAME = wARRANT_FILENAME;
+	}
+
+	public int getNUM_REQUESTS_DONE() {
+		return NUM_REQUESTS_DONE;
+	}
+
+	public void setNUM_REQUESTS_DONE(int nUM_REQUESTS_DONE) {
+		NUM_REQUESTS_DONE = nUM_REQUESTS_DONE;
+	}
+
+	public int getHasChilds() {
+		return hasChilds;
+	}
+
+	public void setHasChilds(int hasChilds) {
+		this.hasChilds = hasChilds;
+	}
+}

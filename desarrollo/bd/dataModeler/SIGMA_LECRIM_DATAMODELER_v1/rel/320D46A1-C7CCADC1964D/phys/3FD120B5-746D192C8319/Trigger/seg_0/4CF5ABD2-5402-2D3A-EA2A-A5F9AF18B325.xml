@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="ADMIN_COMMENTS_HISTORY_TRG_AI" directorySegmentName="seg_0" id="4CF5ABD2-5402-2D3A-EA2A-A5F9AF18B325">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>ADMIN_COMMENTS_HISTORY_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.ADM_COMMENT_ID  is null or :NEW.ADM_COMMENT_ID  = &apos;0&apos;) then &lt;br/&gt;    :new.ADM_COMMENT_ID  := ADMIN_COMMENTS_HISTORY_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>53A6A266-9BBF-4DF1-2A0D-D5FC03741511</table>
+</TriggerOraclev10g>

@@ -1,0 +1,115 @@
+{
+  "name": "mfe-portability-node",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/portability-node/src",
+  "prefix": "app",
+  "generators": {
+    "@schematics/angular:component": {
+      "style": "scss"
+    }
+  },
+  "targets": {
+    "build": {
+      "executor": "@nx/angular:webpack-browser",
+      "options": {
+        "outputPath": "dist/portability-node",
+        "index": "apps/portability-node/src/index.html",
+        "polyfills": [
+          "zone.js"
+        ],
+        "tsConfig": "apps/portability-node/tsconfig.app.json",
+        "inlineStyleLanguage": "scss",
+        "assets": [
+          "apps/portability-node/src/favicon.ico",
+          "apps/portability-node/src/assets",
+          {
+            "input": "libs/shared-assets/src/mocks",
+            "glob": "**/*",
+            "output": "assets/mocks"
+          }
+        ],
+        "styles": [
+          "libs/theme/src/lib/variants/_active.less",
+          "apps/portability-node/src/styles.scss"
+        ],
+        "scripts": [],
+        "main": "apps/portability-node/src/main.ts",
+        "commonChunk": false,
+        "customWebpackConfig": {
+          "path": "apps/portability-node/webpack.config.ts"
+        }
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "10mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all",
+          "customWebpackConfig": {
+            "path": "apps/portability-node/webpack.prod.config.ts"
+          }
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true
+        }
+      },
+      "defaultConfiguration": "production",
+      "outputs": [
+        "{options.outputPath}"
+      ]
+    },
+    "serve": {
+      "executor": "@nx/angular:module-federation-dev-server",
+      "configurations": {
+        "production": {
+          "buildTarget": "mfe-portability-node:build:production"
+        },
+        "development": {
+          "buildTarget": "mfe-portability-node:build:development"
+        }
+      },
+      "defaultConfiguration": "development",
+      "options": {
+        "port": 4401,
+        "publicHost": "http://localhost:4401",
+        "proxyConfig": "proxy.conf.json"
+      }
+    },
+    "extract-i18n": {
+      "executor": "ngx-build-plus:extract-i18n",
+      "options": {
+        "buildTarget": "mfe-portability-node:build"
+      }
+    },
+    "serve-static": {
+      "continuous": true,
+      "executor": "@nx/web:file-server",
+      "defaultConfiguration": "production",
+      "options": {
+        "buildTarget": "mfe-portability-node:build",
+        "port": 4401,
+        "watch": false
+      },
+      "configurations": {
+        "development": {
+          "buildTarget": "mfe-portability-node:build:development"
+        },
+        "production": {
+          "buildTarget": "mfe-portability-node:build:production"
+        }
+      }
+    }
+  }
+}

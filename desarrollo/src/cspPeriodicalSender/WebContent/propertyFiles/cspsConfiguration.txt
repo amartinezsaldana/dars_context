@@ -1,0 +1,59 @@
+[
+-- Ftp VOD
+	{
+		"ftpProtocol": "ftp",
+		"url":"192.168.254.14",
+		"port":"21",
+		"user":"ftp_vodafone",
+		"pass":"ftp_vodafone",
+		"isKey":false,
+		"knownHosts":"",
+		"path":"",
+		"csp":"VOD",
+		"allowTempName":"false",
+		"tempNameExt":".tmp"
+	},
+-- Ftp TME
+	{
+		"ftpProtocol": "sftp",
+		"url":"192.168.254.14",
+		"port":"22",
+		"user":"tme_sftp",
+--		Como es	una autenticacion por clave necesitaremos indicar la clave privada.
+		"pass":"C:/certificados/id_rsa",
+		"isKey":true,
+		"knownHosts":"C:/certificados/known_hosts.txt",
+		"path":"tme/prueba/",
+		"csp":"TME",
+		"allowTempName":"false",
+		"tempNameExt":".tmp"
+	},
+-- Ftp YOI
+	{
+		"ftpProtocol": "ftp",
+		"url":"192.168.254.14",
+		"port":"21",
+		"user":"ftp_yoigo",
+		"pass":"ftp_yoigo",
+		"isKey":false,
+		"knownHosts":"",
+		"path":"prueba2/prueba3/",
+		"csp":"YOI",
+		"allowTempName":"false",
+		"tempNameExt":".tmp"
+	},
+-- Ftp FTE
+	{
+		"ftpProtocol": "ftp",
+		"url":"192.168.254.14",
+		"port":"21",
+		"user":"ftp_orange",
+		"pass":"ftp_orange",
+		"isKey":false,
+		"knownHosts":"",
+		"path":"hia/prueba4/",
+		"csp":"FTE",
+		"allowTempName":"false",
+		"tempNameExt":".tmp"
+	}
+]

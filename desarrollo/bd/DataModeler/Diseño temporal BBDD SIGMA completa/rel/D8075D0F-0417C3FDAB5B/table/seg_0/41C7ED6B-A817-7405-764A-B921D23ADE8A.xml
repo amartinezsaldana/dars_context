@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="41C7ED6B-A817-7405-764A-B921D23ADE8A" name="CSP_IMPLEMENTS_CR_HI1">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>9D6F0FD5-9301-2589-E617-567E0E94B565</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CSP_IMPLEMENTS_CR_HI1_PK_ID" id="1971E5D7-80D4-5261-6C11-2BA594E78D1E">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>856D893D-397E-C82E-8913-06C001F5A181</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CSP_ID" id="542FED88-40B1-A772-341C-8C123ACF955C">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>2F194570-C205-372C-A05D-183A4D87E06B</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7B22F2D4-D3A1-C126-A83E-EDCBF9544192" referredColumn="9CCCA744-1531-C5FF-0EA5-202DCBB5D55D"/>
+</associations>
+</Column>
+<Column name="HI1_CR_ID" id="76FC354B-7778-801B-BEFB-37F60F8407D6">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>87984E77-5C1E-7DF7-F9E0-BA4DA45EA755</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>731D0C39-F3DE-A764-F1D1-D38CF71A1448</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DD4E19B1-A066-E3CF-E2BC-20C04A0A33A9" referredColumn="5B049B2C-901B-0620-816A-FA8B3F68280A"/>
+</associations>
+</Column>
+<Column name="HI1_CR_IMPL" id="D8C1791C-642A-C9E9-50AA-C4526AFC297C">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>4B12B23C-2078-D8B1-9F9A-F1183230CADC</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>37D3CAEC-BD46-B10E-B9E3-3B75E31E1B0F</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DC89B3E3-089F-96A0-2D8A-83FF7DCEAED9" name="CSP_IMPLEMENTS_CR_HI1_PK">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>4A1CAA41-522A-9979-044B-BF744C471644</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1971E5D7-80D4-5261-6C11-2BA594E78D1E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="60045D2D-B8E6-B065-2E14-022C6DED5D68" name="CSP_IMPLEMENTS_CR_HI1_PK">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<importedID>EB1FA235-FE94-F732-EEE8-59E2B3FC3F8D</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1971E5D7-80D4-5261-6C11-2BA594E78D1E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E12CE6E2-B717-B007-06D0-708836DFD675" name="FK_HI1_CR_ID_IMP">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="76FC354B-7778-801B-BEFB-37F60F8407D6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D8DB61E5-5CE4-5E09-B7D3-D39F6C70CA39" name="FK_HI1_CSPS_ID_IMP">
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:33:24 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="542FED88-40B1-A772-341C-8C123ACF955C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

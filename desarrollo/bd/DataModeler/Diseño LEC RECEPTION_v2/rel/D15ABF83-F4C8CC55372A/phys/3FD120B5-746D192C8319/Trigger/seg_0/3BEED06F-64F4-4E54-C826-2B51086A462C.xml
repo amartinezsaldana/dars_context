@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="GENERATED_EXCELS_TRG_AI" directorySegmentName="seg_0" id="3BEED06F-64F4-4E54-C826-2B51086A462C">
+<sourceConnName>DWMS_RSP_CONTROL_DESA</sourceConnName>
+<sourceObjSchema>DWMS_RSP_CONTROL_DESA_USER</sourceObjSchema>
+<sourceObjName>GENERATED_EXCELS_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-11 10:49:14 UTC</createdTime>
+<ownerDesignName>Diseño LEC RECEPTION_v2</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.GENERATED_EXCEL_ID is null or :NEW.GENERATED_EXCEL_ID = &apos;0&apos;) then &lt;br/&gt;    :new.GENERATED_EXCEL_ID := GENERATED_EXCELS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>BAA3D6F7-81FC-E7E2-0CAD-87BF94FDAFE4</owner>
+<table>459A3095-C7EB-9F81-2AFF-201493813A32</table>
+</TriggerOraclev10g>

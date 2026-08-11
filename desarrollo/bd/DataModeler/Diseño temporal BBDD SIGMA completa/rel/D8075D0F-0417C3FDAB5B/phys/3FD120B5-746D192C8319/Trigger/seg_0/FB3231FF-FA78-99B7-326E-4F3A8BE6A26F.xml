@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="ACCESS_LOG_TRG_AI" directorySegmentName="seg_0" id="FB3231FF-FA78-99B7-326E-4F3A8BE6A26F">
+<sourceDDLFile>datamodelerLEcrim.sql</sourceDDLFile>
+<createdBy>DARS</createdBy>
+<createdTime>2018-08-10 08:32:50 UTC</createdTime>
+<ownerDesignName>Diseño temporal BBDD SIGMA completa</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br&gt;  if (:NEW.ACCESS_LOG_ID is null or :NEW.ACCESS_LOG_ID = &apos;0&apos;) then &lt;br&gt;    :new.ACCESS_LOG_ID := ACCESS_LOG_SEQ.nextval;&lt;br&gt;  end if; &lt;br&gt;end;</body>
+<triggerTime>BEFORE</triggerTime>
+<table>58A9DAF4-47DE-5C63-907D-0D7B9102B332</table>
+</TriggerOraclev10g>

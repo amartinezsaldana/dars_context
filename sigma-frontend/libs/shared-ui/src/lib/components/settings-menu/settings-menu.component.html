@@ -1,0 +1,11 @@
+  <div>
+    <a nz-dropdown [nzDropdownMenu]="menu" nzTrigger="click">
+      <i title="Configuración" style="color: white; font-size: 18px;" nz-icon nzType="setting" nzTheme="fill" ></i> 
+    </a>
+    <nz-dropdown-menu #menu>
+      <ul nz-menu nzSelectable>
+        <li nz-menu-item>Perfil</li>
+        <li nz-menu-item>Cambiar contraseña</li>
+      </ul>
+    </nz-dropdown-menu>
+  </div>

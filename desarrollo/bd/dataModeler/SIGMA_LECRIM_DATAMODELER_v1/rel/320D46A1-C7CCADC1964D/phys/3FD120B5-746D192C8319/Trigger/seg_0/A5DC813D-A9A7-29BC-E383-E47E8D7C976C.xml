@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="CANCEL_REQUESTS_TRG_AI" directorySegmentName="seg_0" id="A5DC813D-A9A7-29BC-E383-E47E8D7C976C">
+<sourceConnName>LECRIM_DWMS_DESA</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>CANCEL_REQUESTS_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2018-12-17 16:55:18 UTC</createdTime>
+<ownerDesignName>SIGMA_LECRIM_DATAMODELER_v1</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.CANCEL_REQUEST_ID is null or :NEW.CANCEL_REQUEST_ID = &apos;0&apos;) then &lt;br/&gt;    :new.CANCEL_REQUEST_ID := CANCEL_REQUESTS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>676062DA-EFC3-3F92-C757-B67BFD199D1C</owner>
+<table>21C0DA5C-D384-1253-66DF-BCDABD80E2B9</table>
+</TriggerOraclev10g>

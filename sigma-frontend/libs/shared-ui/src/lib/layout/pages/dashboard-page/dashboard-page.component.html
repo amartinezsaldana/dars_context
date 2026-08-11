@@ -1,0 +1,14 @@
+<div class="page-container p-4 bg-white rounded shadow">
+    <div *ngIf="title" class="header mb-4">
+    <h1 class="text-xl font-bold">{{ title }}</h1>
+    <ng-content select="[header-extra]"></ng-content>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-4">
+    <ng-content select="[widget]"></ng-content>
+    </div>
+
+    <div class="footer">
+    <ng-content select="[footer]"></ng-content>
+    </div>
+</div>

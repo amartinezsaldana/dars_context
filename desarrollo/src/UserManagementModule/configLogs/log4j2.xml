@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+  <Appenders>
+  	<Console name="Console" target="SYSTEM_OUT">
+      <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+    </Console>
+    <RollingFile name="fileInfo" fileName="E:/SIGMA/LOGS/USER_MANAG/hiUserManagementModuleInfoLog.log"  filePattern="E:/SIGMA/LOGS/USER_MANAG/backupInfo/%d{yyyy}/%d{MM}/hiUserManagementModuleInfoLog_%d{yyyy-MM-dd}-%i.log">
+      <PatternLayout>
+        <Pattern>>> %d{dd/MM/yyyy HH:mm:ss} %p [%X{USERID}--%X{USERNAME}] %m %ex%n</Pattern>
+      </PatternLayout>
+           <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>    
+            <SizeBasedTriggeringPolicy size="2mb" />    
+      </Policies>      
+    </RollingFile>
+    <RollingFile name="fileError" fileName="E:/SIGMA/LOGS/USER_MANAG/hiUserManagementModuleErrorLog.log"  filePattern="E:/SIGMA/LOGS/USER_MANAG/backupError/%d{yyyy}/%d{MM}/hiUserManagementModuleErrorLog_%d{yyyy-MM-dd}-%i.log">
+      <PatternLayout>
+        <Pattern> %d{dd/MM/yyyy HH:mm:ss} %p [%X{USERID}--%X{USERNAME}] >> Message : %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>  
+            <SizeBasedTriggeringPolicy size="2mb" />      
+      </Policies>
+    </RollingFile>
+     <RollingFile name="fileAudit" fileName="E:/SIGMA/LOGS/USER_MANAG/hiUserManagementModuleAuditLog.log" filePattern="E:/SIGMA/LOGS/USER_MANAG/backupAudit/%d{yyyy}/%d{MM}/hiUserManagementModuleAuditLog_%d{yyyy-MM-dd}-%i.log">
+      <PatternLayout>
+        <Pattern>>> %d{dd/MM/yyyy HH:mm:ss} %p [%X{USERID}--%X{USERNAME}] %m %ex%n</Pattern>
+      </PatternLayout>
+      <Policies>
+            <TimeBasedTriggeringPolicy interval="1" modulate="true"/>  
+            <SizeBasedTriggeringPolicy size="2mb" />      
+      </Policies>
+    </RollingFile>
+  </Appenders>
+  <Loggers>
+  	<Root level="INFO" additivity="false">
+    </Root>
+	<Logger name = "utilities.Log4jGenerator" additivity="false" level="DEBUG">
+		<AppenderRef ref="fileInfo"/>
+	</Logger>
+	<Logger name = "utilities.Log4jGeneratorError" additivity="false" level="ERROR">
+		<AppenderRef ref="fileError"/>
+	</Logger>
+  </Loggers>
+</Configuration>

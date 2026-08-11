@@ -1,0 +1,14 @@
+
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/libs/shared-types",
+    "declaration": true,
+    "declarationMap": true,
+    "inlineSources": true,
+    "types": ["jest"],
+    "rootDir": "./src"
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["**/*.spec.ts", "**/*.test.ts", "jest.config.ts"]
+}

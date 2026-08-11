@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-reverse-engineering PUBLIC "-//Hibernate/Hibernate Reverse Engineering DTD 3.0//EN" "http://hibernate.sourceforge.net/hibernate-reverse-engineering-3.0.dtd" >
+
+<hibernate-reverse-engineering>
+
+	<type-mapping>
+		<sql-type jdbc-type="NUMERIC" hibernate-type="double"
+			scale="8">
+		</sql-type>
+		<sql-type jdbc-type="INTEGER" hibernate-type="int" />
+		<sql-type jdbc-type="NUMERIC" hibernate-type="long" />
+		<sql-type jdbc-type="SMALLINT" hibernate-type="short" />
+		<sql-type jdbc-type="TINYINT" hibernate-type="int" />
+		<sql-type jdbc-type="BIGINT" hibernate-type="long" />
+		<sql-type jdbc-type="BIT" hibernate-type="int" />
+		<sql-type jdbc-type="CHAR" hibernate-type="string" />
+		<sql-type jdbc-type="OTHER"
+			hibernate-type="java.sql.Timestamp" />
+	</type-mapping>
+
+
+	<table-filter match-name="ACCESS_LOG" exclude="true" />
+	<table-filter match-name="ADDITIONAL_ATTACHMENTS"
+		exclude="true" />
+	<table-filter match-name="ADMIN_COMMENTS_HISTORY"
+		exclude="true" />
+	<table-filter match-name="AD_HIERARCHY_NODES"
+		exclude="true" />
+	<table-filter match-name="AD_USERS" exclude="true" />
+	<table-filter match-name="AD_USER_HIERARCHY_RELS"
+		exclude="true" />
+	<table-filter match-name="AUDIT_ACTIONS" exclude="true" />
+	<table-filter match-name="AUDIT_MODULES" exclude="true" />
+	<table-filter match-name="AUDIT_REGISTER" exclude="true" />
+	<table-filter match-name="CACHE_USER_GROUPS"
+		exclude="true" />
+	<table-filter match-name="CANCEL_REQUESTS" exclude="true" />
+	<table-filter match-name="CATALOGUE_REQUESTS"
+		exclude="true" />
+	<table-filter match-name="COUNTRIES" exclude="true" />
+	<table-filter match-name="COURTS" exclude="true" />
+	<table-filter match-name="COURT_TYPES" exclude="true" />
+	<table-filter match-name="CO001_PROCESS_STATE" exclude="true" />
+	<table-filter match-name="CSPS" exclude="true" />
+	<table-filter match-name="CSP_IMPLEMENTS_CR"
+		exclude="true" />
+	<table-filter match-name="CSP_IMPLEMENTS_CR_HI1"
+		exclude="true" />
+	<table-filter match-name="CSP_IMPLEMENTS_CSP_CASES"
+		exclude="true" />
+	<table-filter match-name="CSP_STATUS" exclude="true" />
+	<table-filter match-name="DATA_CATEGORIES" exclude="true" />
+	<table-filter match-name="DATA_HEADERS" exclude="true" />
+	<table-filter match-name="DB_VERSION" exclude="true" />
+	<table-filter match-name="DILIGENCIAS_PREVIAS"
+		exclude="true" />
+	<table-filter match-name="DUPLICATED_REQ_DATA_VIEW"
+		exclude="true" />
+	<table-filter match-name="DWMS_LEGAL_EVIDENCES"
+		exclude="true" />
+	<table-filter match-name="DWMS_LEGAL_EVIDENCE_STATE"
+		exclude="true" />
+	<table-filter match-name="DWMS_LE_PETITIONS"
+		exclude="true" />
+	<table-filter match-name="FILES_WITH_ACK" exclude="true" />
+	<table-filter match-name="FLOW_STATES" exclude="true" />
+	<table-filter match-name="GET_STATUS_REQUESTS"
+		exclude="true" />
+	<table-filter match-name="HI1_CATALOGUE_REQUESTS"
+		exclude="true" />
+	<table-filter match-name="HI1_DELIVERY_AUDIO_TYPE"
+		exclude="true" />
+	<table-filter match-name="HI1_DUPLICATED_DATA_VIEW"
+		exclude="true" />
+	<table-filter match-name="HI1_FILE_TYPES" exclude="true" />
+	<table-filter match-name="HI1_INPUT_FIELD_TELEPHONY"
+		exclude="true" />
+	<table-filter match-name="HI1_INPUT_FIELD_VALUES"
+		exclude="true" />
+	<table-filter match-name="HI1_INTEGRATION_MESSAGES"
+		exclude="true" />
+	<table-filter match-name="HI1_INTERCEPTION_CRITERIA"
+		exclude="true" />
+	<table-filter match-name="HI1_INTERCEPTION_MODE_TYPES"
+		exclude="true" />
+	<table-filter match-name="HI1_NETWORK_TYPES"
+		exclude="true" />
+	<table-filter match-name="HI1_PRIORITIES" exclude="true" />
+	<table-filter match-name="HI1_REQUESTS" exclude="true" />
+	<table-filter match-name="HI1_REQUESTS_ORIGINAL_BCK"
+		exclude="true" />
+	<table-filter match-name="HI1_REQUEST_GRID_VIEW"
+		exclude="true" />
+	<table-filter match-name="HI1_REQUEST_TYPE" exclude="true" />
+	<table-filter match-name="HISTORICAL_FLOW_STATE"
+		exclude="true" />
+	<table-filter match-name="HI_INTEGRATION_STATES"
+		exclude="true" />
+	<table-filter match-name="HI_REJECTIONS" exclude="true" />
+	<table-filter match-name="HI_STATES" exclude="true" />
+	<table-filter match-name="HI_STATES_BCK" exclude="true" />
+	<table-filter match-name="INFO_FTP" exclude="true" />
+	<table-filter match-name="INFO_PATH" exclude="true" />
+	<table-filter match-name="INPUT_FIELDS" exclude="true" />
+	<table-filter match-name="INPUT_FIELD_ADDR_INF"
+		exclude="true" />
+	<table-filter match-name="INPUT_FIELD_AUTH_INF"
+		exclude="true" />
+	<table-filter match-name="INPUT_FIELD_COORDINATES"
+		exclude="true" />
+	<table-filter match-name="INPUT_FIELD_IP_PORT"
+		exclude="true" />
+	<table-filter match-name="INPUT_FIELD_NAMES"
+		exclude="true" />
+	<table-filter match-name="INPUT_FIELD_NUM_SERIE"
+		exclude="true" />
+	<table-filter match-name="INPUT_FIELD_PAYMENTS"
+		exclude="true" />
+	<table-filter match-name="INPUT_FIELD_TELEPHONY"
+		exclude="true" />
+	<table-filter match-name="INPUT_FIELD_TYPES"
+		exclude="true" />
+	<table-filter match-name="INTEGRATION_SOURCE_SYSTEM"
+		exclude="true" />
+	<table-filter match-name="INTERC_CRITERIA_NETWORK_RELS"
+		exclude="true" />
+	<table-filter match-name="INT_DEST_SYSTEMS" exclude="true" />
+	<table-filter match-name="LEAS" exclude="true" />
+	<table-filter match-name="LEA_DEPARTMENT_MAPPING"
+		exclude="true" />
+		
+	<table-filter match-name="LI001_API_RECEPTION_STATE"
+		exclude="true" />
+	
+	<table-filter match-name="MC_STATUS" exclude="true" />
+	<table-filter match-name="PATH_TYPES" exclude="true" />
+	<table-filter match-name="PREALTAS" exclude="true" />
+	<table-filter match-name="PREALTA_DOCTEXT_DESC"
+		exclude="true" />
+	<table-filter match-name="PREALTA_DOCTEXT_TITLE"
+		exclude="true" />
+	<table-filter match-name="PREALTA_REQUESTS" exclude="true" />
+	<table-filter match-name="PREALTA_REQUEST_STATES"
+		exclude="true" />
+	<table-filter match-name="PREALTA_STATES" exclude="true" />
+	<table-filter match-name="PRIORITIES" exclude="true" />
+	<table-filter match-name="PROCEDURE_TYPES" exclude="true" />
+	<table-filter match-name="PROVINCES" exclude="true" />
+	<table-filter match-name="QUERY_TYPES" exclude="true" />
+	<table-filter match-name="RECEPTION_MC_SOURCES"
+		exclude="true" />
+	<table-filter match-name="REJECTION_CAUSES" exclude="true" />
+	<table-filter match-name="REQUEST_DATA_VIEW"
+		exclude="true" />
+	<table-filter match-name="REQUEST_FIELD_TYPES"
+		exclude="true" />
+	<table-filter match-name="REQUEST_RESPONSE_DATA_TYPES"
+		exclude="true" />
+	<table-filter match-name="REQUEST_STATUS" exclude="true" />
+	<table-filter match-name="ROLE_ACTION_PERMISSIONS"
+		exclude="true" />
+	<table-filter match-name="SENT_REQUESTS" exclude="true" />
+	<table-filter match-name="SENT_REQUEST_GRID_VIEW"
+		exclude="true" />
+	<table-filter match-name="SERVICES" exclude="true" />
+	<table-filter match-name="SERVICE_BLOCKS" exclude="true" />
+	<table-filter match-name="TOWNS" exclude="true" />
+	<table-filter match-name="USER_ACTIONS" exclude="true" />
+	<table-filter match-name="USER_REQ_PERMISSIONS"
+		exclude="true" />
+	<table-filter match-name="WARRANTS" exclude="true" />
+	<table-filter match-name="WARRANTS_GRID_VIEW"
+		exclude="true" />
+	<table-filter match-name="WARRANTS_ORIGINAL_BCK"
+		exclude="true" />
+	<table-filter match-name="WARRANT_ATTACHMENTS"
+		exclude="true" />
+	<table-filter match-name="WARRANT_REQUEST_TYPES"
+		exclude="true" />
+	<table-filter match-name="WARRANT_STATES" exclude="true" />
+	<table-filter match-name="WMS_STATUS" exclude="true" />
+</hibernate-reverse-engineering>

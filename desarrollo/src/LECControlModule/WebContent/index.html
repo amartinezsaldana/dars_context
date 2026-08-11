@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>LEC administration manager</title>
+    <script type="text/javascript" src="./javaScriptSrc/utils/md5.js"></script>
+    <script type="text/javascript" src="./javaScriptSrc/utils/login.js"></script>
+  </head>
+  <body style="background-color: lightgrey">
+    <div
+      id="dep-login"
+      style="visibility: visible; width: 100%; position: absolute; float: left; top: 5%; text-align: center"
+    >
+      <div
+        style="margin-left: 15%; margin-right: 15%; border: solid 1px; background-color: white"
+      >
+        <div
+          style="margin-left: 10%; margin-right: 10%; margin-top: 5%; margin-bottom: 5%;"
+        >
+          <h1 style="text-align: center; ">DEP Login</h1>
+          <br /><br />
+          Usuario: <input type="text" id="user" /> <br /><br />
+          Contraseña: <input type="password" id="pass" /> <br /><br />
+          <input type="button" onclick="login()" value="Login" />
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="dep-config"
+      style="visibility: hidden; width: 100%; position: absolute; float: left; top: 5%; left: 0;"
+    >
+      <div
+        style="margin-left: 15%; margin-right: 15%; border: solid 1px; background-color: white"
+      >
+        <div
+          style="margin-left: 10%; margin-right: 10%; margin-top: 5%; margin-bottom: 5%;"
+        >
+          <h1 style="text-align: center; ">
+            Controles del estado del hilo del módulo de LECRIM
+          </h1>
+          <p style="text-align: center;">
+            <span style="font-size: 13px;"
+              >A continuación se dejan tres links a las llamadas necesarias para
+              saber el estado del módulo de lecrim, o para pararlo/iniciarlo. Se abrirán en
+              una nueva pestaña.</span
+            >
+          </p>
+          <table style="width: 100%; border-collapse: collapse;" border="1">
+            <tbody>
+              <tr>
+                <td style="width: 33.33%; text-align: center;">
+                  <a href="GetThreadStatus" target="_blank"
+                    ><span style="font-size: 13px;">GET THREAD STATUS</span></a
+                  >
+                </td>
+                <td style="width: 33.33%; text-align: center;">
+                  <a href="StartThread" target="_blank"
+                    ><span style="font-size: 13px;">START THREAD</span></a
+                  >
+                </td>
+                <td style="width: 33.33%; text-align: center;">
+                  <a href="StopThread" target="_blank"
+                    ><span style="font-size: 13px;">STOP THREAD</span></a
+                  >
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <br />
+          <br />
+           <table style="width: 100%; border-collapse: collapse;" border="1">
+            <tbody>
+              <tr>
+                <td style="width: 33.33%; text-align: center;">                  
+                    <form action="GenerateXml" method="Post" target="_blank">
+    				Id de la petición de LECRIM de la BBDD: <input type="text" name="LEC_REQ_ID" size="20">
+			    	<br><br>
+    				<input type="submit" name="action" value="GenerateXml">
+					</form>
+                </td>
+                 <td style="width: 33.33%; text-align: center;">                  
+                    <form action="GenerateCancel" method="Post" target="_blank">
+    				Id de la petición de LECRIM de la BBDD: <input type="text" name="LEC_REQ_ID" size="20">
+			    	<br><br>
+    				<input type="submit" name="action" value="GenerateCancel">
+					</form>
+                </td>
+                 <td style="width: 33.33%; text-align: center;">                  
+                    <form action="GenerateGetStatus" method="Post" target="_blank">
+    				Id de la petición de LECRIM de la BBDD: <input type="text" name="LEC_REQ_ID" size="20">
+			    	<br><br>
+    				<input type="submit" name="action" value="GenerateGetStatus">
+					</form>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <br />
+          <br />
+        </div>
+      </div>
+      <br />
+      <br />
+      <br />
+      </div>
+    </div>
+  </body>
+</html>

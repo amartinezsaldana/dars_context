@@ -1,0 +1,64 @@
+<nz-card >
+    <legend nz-typography *ngIf="showTitle">{{title}}</legend>
+
+    <form
+        [formGroup]="form"
+        (ngSubmit)="onSubmit()"
+        nz-form
+        nzLayout="vertical"
+        >
+        <div class="form-grid columns-2">
+            <!-- Prioridad -->
+            <nz-form-item>
+            <nz-form-label nzRequired nzFor="priority">Prioridad</nz-form-label>
+            <nz-form-control nzErrorTip="Campo requerido">
+                <nz-select formControlName="priority" nzPlaceHolder="Seleccione" nzShowSearch nzAllowClear>
+                <nz-option *ngFor="let priority of priorities" [nzValue]="priority.INC_PRIORITY_ID" [nzLabel]="priority.INC_PRIORITY_DESC"></nz-option>
+                </nz-select>
+            </nz-form-control>
+            </nz-form-item>
+
+            <!-- Identificador -->
+            <nz-form-item>
+            <nz-form-label nzFor="identifier">Identificador</nz-form-label>
+            <nz-form-control>
+                <input nz-input formControlName="identifier" placeholder="Opcional" />
+            </nz-form-control>
+            </nz-form-item>
+
+            <!-- Servicio -->
+            <nz-form-item>
+            <nz-form-label nzRequired nzFor="serviceType">Servicio</nz-form-label>
+            <nz-form-control nzErrorTip="Campo requerido">
+                <nz-select formControlName="serviceType" nzPlaceHolder="Seleccione" nzShowSearch nzAllowClear>
+                <nz-option *ngFor="let service of serviceTypeOptions" [nzValue]="service.SERVICE_ID" [nzLabel]="service.SERVICE_SHOW"></nz-option>
+                </nz-select>
+            </nz-form-control>
+            </nz-form-item>
+            <nz-form-item>
+                <nz-form-label nzRequired nzFor="dataType">Dato aportado</nz-form-label>
+                <nz-form-control nzErrorTip="Campo requerido">
+                    <nz-select
+                        [formControl]="dataTypeControl"
+                        nzPlaceHolder="Seleccione"
+                        nzShowSearch
+                        nzAllowClear>
+                    <nz-option *ngFor="let dt of (dataTypes | sortAlpha:'IN_FIELD_TYPE_SHOW')"
+                                [nzValue]="dt.IN_FIELD_TYPE_VALUE"
+                                [nzLabel]="dt.IN_FIELD_TYPE_SHOW">
+                    </nz-option>
+                    </nz-select>
+                </nz-form-control>
+            </nz-form-item>
+        </div>
+        <div class="form-grid columns-2" >
+            <!-- Dato aportado -->
+            <!-- Dynamic Inputs Form -->
+            <ui-fb-dynamic-petition-form
+                [form]="form"
+                [dataTypes]="dataTypes"
+                [serviceType]="form.get('serviceType')?.value">
+            </ui-fb-dynamic-petition-form>
+        </div>
+    </form>
+</nz-card>

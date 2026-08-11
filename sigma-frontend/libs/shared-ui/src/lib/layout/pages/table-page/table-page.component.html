@@ -1,0 +1,38 @@
+<div class="page-container">
+  <div class="header" >
+    <ng-content select="[header]"></ng-content>
+    <!-- <h1 class="text-xl font-bold">{{ title }}</h1> -->
+    <!-- <ng-content select="[header-extra]"></ng-content> -->
+      <!-- <nz-page-header nzBackIcon [nzGhost]="false">
+        <nz-breadcrumb nz-page-header-breadcrumb>
+          <nz-breadcrumb-item>Home</nz-breadcrumb-item>
+          <nz-breadcrumb-item>List</nz-breadcrumb-item>
+          <nz-breadcrumb-item>App</nz-breadcrumb-item>
+        </nz-breadcrumb>
+
+        <nz-page-header-title>Una tabla de planchar encima de un sofá </nz-page-header-title>
+        <nz-page-header-subtitle>This is a subtitle</nz-page-header-subtitle>
+        <nz-page-header-extra>
+          <nz-space>
+            <ng-content select="[actions]">
+              <button *nzSpaceItem nz-button>Operation</button>
+              <button *nzSpaceItem nz-button>Operation</button>
+              <button *nzSpaceItem nz-button nzType="primary">Primary</button>
+            </ng-content>
+          </nz-space>
+        </nz-page-header-extra>
+
+        <nz-page-header-content>
+        </nz-page-header-content>
+    </nz-page-header> -->
+  </div>
+  
+  <div class="content">
+    <ng-content select="[table-content]"></ng-content>
+  </div>
+
+
+  <div class="footer">
+    <ng-content select="[footer]"></ng-content>
+  </div>
+</div>

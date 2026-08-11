@@ -1,0 +1,24 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "dars-widgets",
+  "projectType": "library",
+  "sourceRoot": "libs/dars-widgets",
+  "prefix": "lib",
+  "targets": {
+    "build": {
+      "executor": "@nx/angular:ng-packagr-lite",
+      "options": {
+        "project": "libs/dars-widgets/ng-package.json"
+      },
+      "configurations": {
+        "production": {
+          "tsConfig": "libs/dars-widgets/tsconfig.lib.json"
+        },
+        "development": {
+          "tsConfig": "libs/dars-widgets/tsconfig.lib.json"
+        }
+      },
+      "defaultConfiguration": "production"
+    }
+  }
+}

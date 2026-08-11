@@ -1,0 +1,62 @@
+<ui-table-page [title]="title">
+    <div header>
+        <nz-page-header [nzGhost]="false">
+        <nz-page-header-title>Salvaguardas</nz-page-header-title>
+      
+        <nz-page-header-extra>
+        </nz-page-header-extra>
+        
+        <nz-page-header-content>
+            <div class="sg-header-content">
+              <!-- <nz-select 
+                class="sg-select"
+                nzPlaceHolder="Seleccione tipo de solicitud" 
+                nzShowSearch 
+                nzAllowClear
+                [(ngModel)]="selectedStatus"
+                (ngModelChange)="onStatusChange($event)">
+                  <nz-option *ngFor="let state of status" [nzValue]="state.value" [nzLabel]="state.label"></nz-option>
+              </nz-select> -->
+
+              <nz-space>   
+                <!-- <button *nzSpaceItem (click)="createDataRetentionForm()" nz-button nzType="primary">Nueva solicitud</button> -->
+                 
+                <button *nzSpaceItem nz-button nz-dropdown [nzDropdownMenu]="columnGridSelector" nzPlacement="bottomLeft">
+                  <i nz-icon nzType="table"></i>
+                </button>
+
+                <nz-dropdown-menu #columnGridSelector>
+                  <ul nz-menu class="sg-column-selector">
+                    <ng-container *ngFor="let col of columnDefs">
+                    <li nz-menu-item *ngIf="col.field !== 'actions' && !col.hide">
+                          <!-- <label nz-checkbox 
+                                [ngModel]="isColumnVisible(col.field!)"
+                                (ngModelChange)="toggleColumn(col.field!)">
+                            {{ col.headerName }}
+                          </label> -->
+                    </li>
+                    </ng-container>
+                  </ul>
+                </nz-dropdown-menu>
+              </nz-space>
+          </div>
+        </nz-page-header-content>
+      </nz-page-header> 
+  </div>
+
+
+  <div table-content class="resizable-table">
+    <!-- <ag-grid-angular
+      class="sg-data-retention-grid"
+      [rowData]="rowData"
+      [columnDefs]="columnDefs"
+      [defaultColDef]="defaultColDef"
+      rowSelection="multiple"
+      [gridOptions]="gridOptions"
+      (gridReady)="gridReady($event)"
+      animateRows="true"
+    ></ag-grid-angular> -->
+  </div>
+  
+  <div footer></div>
+</ui-table-page>

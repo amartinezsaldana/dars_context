@@ -1,0 +1,139 @@
+{
+  "fieldTemplates": {
+    "telefono": [
+      { "type": "select", "label": "Código de país", "name": "countryCode", "optionsSource": "countries", "validators": ["required"] },
+      { "type": "text", "label": "Teléfono", "name": "phoneNumber", "placeholder": "Introduce teléfono", "validators": ["required","pattern:\\d{9}"] }
+    ],
+    "dni": [
+      { "type": "select", "label": "Código de país", "name": "countryCode", "optionsSource": "countries", "validators": ["required"] },
+      { "type": "text", "label": "DNI", "name": "dni", "placeholder": "Introduce DNI", "validators": ["required"] }
+    ],
+    "cif": [
+      { "type": "select", "label": "Código de país", "name": "countryCode", "optionsSource": "countries", "validators": ["required"] },
+      { "type": "text", "label": "CIF", "name": "cif", "placeholder": "Introduce CIF", "validators": ["required"] }
+    ],
+    "pasaporte": [
+      { "type": "select", "label": "Código de país", "name": "countryCode", "optionsSource": "countries", "validators": ["required"] },
+      { "type": "text", "label": "Número de Pasaporte", "name": "passportNumber", "placeholder": "Introduce Pasaporte", "validators": ["required"] }
+    ],
+    "nie": [
+      { "type": "select", "label": "Código de país", "name": "countryCode", "optionsSource": "countries", "validators": ["required"] },
+      { "type": "text", "label": "NIE", "name": "nie", "placeholder": "Introduce NIE", "validators": ["required"] }
+    ],
+    "nombreCompleto": [
+      { "type": "select", "label": "Tratamiento", "name": "title", "options": ["Sr","Sra"], "optional": true },
+      { "type": "text", "label": "Nombre", "name": "firstName" },
+      { "type": "text", "label": "Parte entre nombre y apellido", "name": "middleName" },
+      { "type": "text", "label": "Primer Apellido", "name": "lastName1" },
+      { "type": "text", "label": "Prefijo al apellido", "name": "lastName1Prefix", "optional": true },
+      { "type": "text", "label": "Sufijo al apellido", "name": "lastName1Suffix", "optional": true },
+      { "type": "text", "label": "Segundo Apellido", "name": "lastName2", "optional": true },
+      { "type": "text", "label": "Prefijo al segundo apellido", "name": "lastName2Prefix", "optional": true },
+      { "type": "text", "label": "Sufijo al segundo apellido", "name": "lastName2Suffix", "optional": true }
+    ],
+    "imei": [
+      { "type": "text", "label": "IMEI", "name": "imei", "placeholder": "Introduce IMEI", "validators": ["required","pattern:\\d{15}"] }
+    ],
+    "imsi": [
+      { "type": "text", "label": "IMSI", "name": "imsi", "placeholder": "Introduce IMSI", "validators": ["required"] }
+    ],
+    "icc": [
+      { "type": "text", "label": "ICC", "name": "icc", "placeholder": "Introduce ICC", "validators": ["required"] }
+    ],
+    "numeroSerie": [
+      { "type": "select", "label": "Tipo número de serie", "name": "serieType", "options": ["IMEI","IMAC","Desconocido"], "validators": ["required"] },
+      { "type": "text", "label": "Número de serie", "name": "serialNumber", "placeholder": "Introduce número de serie", "validators": ["required"] }
+    ],
+    "domicilio": [
+      { "type": "text", "label": "Calle", "name": "street" },
+      { "type": "text", "label": "Número del edificio", "name": "buildingNumber", "optional": true },
+      { "type": "text", "label": "Número del piso", "name": "floorNumber", "optional": true },
+      { "type": "text", "label": "Nombre del edificio", "name": "buildingName", "optional": true },
+      { "type": "text", "label": "Apartado de correos", "name": "poBox", "optional": true },
+      { "type": "text", "label": "Código Postal", "name": "postalCode", "optional": true },
+      { "type": "select", "label": "Código de país", "name": "countryCode", "optionsSource": "countries"},
+      { "type": "select", "label": "Provincia", "name": "province", "optionsSource": "provinces" },
+      { "type": "select", "label": "Localidad", "name": "city", "options": ["Ciudad 1","Ciudad 2"] }
+    ],
+    "soporteCabina": [
+      { "type": "text", "label": "Soporte Cabina", "name": "cabinSupport", "placeholder": "Introduce soporte cabina", "validators": ["required"] }
+    ],
+    "identificadorCelda": [
+      { "type": "text", "label": "Identificador de Celda", "name": "cellId", "placeholder": "Identificador de celda", "validators": ["required"] }
+    ],
+    "coordenadas": [
+      { "type": "text", "label": "Latitud", "name": "latitude", "validators": ["required"] },
+      { "type": "text", "label": "Longitud", "name": "longitude", "validators": ["required"] },
+      { "type": "text", "label": "Rumbo azimuth", "name": "azimuth", "optional": true },
+      { "type": "text", "label": "MapDatum", "name": "mapDatum", "optional": true }
+    ],
+    "tarjetaCredito": [
+      { "type": "text", "label": "Número de tarjeta de crédito", "name": "creditCardNumber", "validators": ["required"] },
+      { "type": "text", "label": "Importe", "name": "creditCardAmount", "validators": ["required"] }
+    ],
+    "cuentaBancaria": [
+      { "type": "text", "label": "Número de cuenta bancaria", "name": "bankAccountNumber", "validators": ["required"] },
+      { "type": "text", "label": "Importe", "name": "accountAmount", "validators": ["required"] }
+    ]
+  },
+  "formConfig": [
+    {
+      "serviceType": 1,
+      "dateTypes": [
+        { "value": "Bucle Telefónico", "fieldsTemplate": "telefono" },
+        { "value": "MSISDN", "fieldsTemplate": "telefono" },
+        { "value": "IMSI", "fieldsTemplate": "imsi" },
+        { "value": "IMEI", "fieldsTemplate": "imei" },
+        { "value": "ICC", "fieldsTemplate": "icc" },
+        { "value": "DNI", "fieldsTemplate": "dni" },
+        { "value": "CIF", "fieldsTemplate": "cif" },
+        { "value": "Pasaporte", "fieldsTemplate": "pasaporte" },
+        { "value": "NIE", "fieldsTemplate": "nie" },
+        { "value": "Nombre", "fieldsTemplate": "nombreCompleto" },
+        { "value": "Domicilio de Instalación", "fieldsTemplate": "domicilio" },
+        { "value": "Soporte Cabina", "fieldsTemplate": "soporteCabina" },
+        { "value": "Domicilio de Facturación", "fieldsTemplate": "domicilio" },
+        { "value": "Identificador de Celda", "fieldsTemplate": "identificadorCelda" },
+        { "value": "Coordenadas", "fieldsTemplate": "coordenadas" },
+        { "value": "Número de Serie", "fieldsTemplate": "numeroSerie" },
+        { "value": "Tarjeta de Crédito", "fieldsTemplate": "tarjetaCredito" },
+        { "value": "Cuenta Bancaria", "fieldsTemplate": "cuentaBancaria" },
+        { "value": "Texto no Estructurado", "fieldsTemplate": null }
+      ]
+    },
+    {
+      "serviceType": 2,
+      "dateTypes": [
+        { "value": "Bucle Telefónico", "fieldsTemplate": "telefono" },
+        { "value": "MSISDN", "fieldsTemplate": "telefono" },
+        { "value": "IMEI", "fieldsTemplate": "imei" },
+        { "value": "DNI", "fieldsTemplate": "dni" },
+        { "value": "Pasaporte", "fieldsTemplate": "pasaporte" },
+        { "value": "NIE", "fieldsTemplate": "nie" },
+        { "value": "IP", "fieldsTemplate": [{ "type": "text", "label": "Dirección IP", "name": "ip", "validators": ["required"] }] },
+        { "value": "IP + Puerto", "fieldsTemplate": [
+          { "type": "text", "label": "IP", "name": "ip", "validators": ["required"] },
+          { "type": "text", "label": "Puerto", "name": "port", "validators": ["required"] }
+        ] },
+        { "value": "MAC", "fieldsTemplate": [{ "type": "text", "label": "MAC", "name": "mac", "validators": ["required"] }] }
+      ]
+    },
+    {
+      "serviceType": 3,
+      "dateTypes": [
+        { "value": "Bucle Telefónico", "fieldsTemplate": "telefono" },
+        { "value": "MSISDN", "fieldsTemplate": "telefono" },
+        { "value": "DNI", "fieldsTemplate": "dni" },
+        { "value": "Pasaporte", "fieldsTemplate": "pasaporte" },
+        { "value": "NIE", "fieldsTemplate": "nie" },
+        { "value": "Dirección Email", "fieldsTemplate": [{ "type": "text", "label": "Email", "name": "email", "validators": ["required","email"] }] }
+      ]
+    },
+    {
+      "serviceType": 9,
+      "dateTypes": [
+        { "value": "Texto no Estructurado", "fieldsTemplate": null }
+      ]
+    }
+  ]
+}

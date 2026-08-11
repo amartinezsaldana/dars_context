@@ -1,0 +1,81 @@
+<div [formGroup]="form" class="form-grid columns-2" >
+  <ng-container *ngIf="petitionFields.length > 0">
+    <ng-container *ngFor="let field of petitionFields">
+        <nz-form-item>
+          <nz-form-label [nzFor]="field.formControlName" [nzRequired]="field.validators?.includes('required')">
+            {{ field.label }}
+          </nz-form-label>
+          <nz-form-control [nzErrorTip]="'Campo requerido'">
+            
+            <!-- Input de texto -->
+            <input *ngIf="field.type === 'text' || field.type === 'number'" 
+                  nz-input 
+                  [type]="field.type" 
+                  [formControlName]="field.formControlName" />
+
+            <!-- Textarea -->
+            <textarea *ngIf="field.type === 'textarea'" 
+                      nz-input 
+                      [formControlName]="field.formControlName">
+            </textarea>
+
+            <!-- Select -->
+            <nz-select *ngIf="field.type === 'select'" 
+                      [formControlName]="field.formControlName" 
+                      nzPlaceHolder="Seleccione" 
+                      [nzLoading]="field.loading">
+              <nz-option *ngFor="let option of field.options" 
+                        [nzValue]="option.value" 
+                        [nzLabel]="option.label"
+                        >
+              </nz-option>
+            </nz-select>
+
+            <!-- Date -->
+            <nz-date-picker *ngIf="field.type === 'date'"  [formControlName]="field.formControlName"></nz-date-picker>
+          </nz-form-control>
+        </nz-form-item>
+    </ng-container>
+  </ng-container>
+
+  <ng-container *ngIf="dataTypeControl.value">
+    <!-- Fecha inicio -->
+    <div style="display: flex; gap:16px">
+      <nz-form-item style="flex:1">
+        <nz-form-label nzRequired nzFor="startDate">Fecha inicio</nz-form-label>
+        <nz-form-control nzErrorTip="Campo requerido">
+            <nz-date-picker formControlName="startDate" style="width: 100%"></nz-date-picker>
+        </nz-form-control>
+      </nz-form-item>
+
+      <!-- Hora inicio -->
+      <nz-form-item style="flex:1"> 
+        <nz-form-label nzRequired nzFor="startTime">Hora inicio</nz-form-label>
+        <nz-form-control nzErrorTip="Campo requerido">
+            <nz-time-picker formControlName="startTime" style="width: 100%"></nz-time-picker>
+        </nz-form-control>
+      </nz-form-item>
+    </div>
+
+    <div style="display: flex; gap:16px">
+    <!-- Fecha fin -->
+      <nz-form-item style="flex:1">
+        <nz-form-label nzRequired nzFor="endDate">Fecha fin</nz-form-label>
+        <nz-form-control nzErrorTip="Campo requerido">
+            <nz-date-picker formControlName="endDate" style="width: 100%"></nz-date-picker>
+        </nz-form-control>
+      </nz-form-item>
+
+    <!-- Hora fin -->
+      <nz-form-item style="flex:1">
+        <nz-form-label nzRequired nzFor="endTime">Hora fin</nz-form-label>
+        <nz-form-control nzErrorTip="Campo requerido">
+            <nz-time-picker formControlName="endTime" style="width: 100%"></nz-time-picker>
+        </nz-form-control>
+      </nz-form-item>
+    </div>
+  </ng-container>
+</div>
+
+
+

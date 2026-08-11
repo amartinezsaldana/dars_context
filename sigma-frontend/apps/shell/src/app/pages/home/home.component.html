@@ -1,0 +1,47 @@
+<nz-layout class="sg-dashboard">
+  <nz-content class="sg-dashboard-content">
+    <nz-row [nzGutter]="16" class="sg-dashboard-content__row">
+      
+      <!-- Novedades -->
+      <nz-col [nzXs]="24" [nzMd]="16" class="sg-dashboard-content__col">
+        <div class="sg-dashboard-content__scroll-container">
+          <nz-card  [nzBordered]="false" *ngFor="let news of newsList" 
+            >
+            <div class="sg-dashboard-content__card">
+                <img alt="example" src="http://localhost:4400/assets/JiqGstEfoWAOHiTxclqi.png" />
+   
+                <div>
+                    <span>{{ news.date | date:'shortDate' }}</span>
+                    <h3 class="ant-typography"><strong>{{ news.title }}</strong></h3>
+                    <span>{{ news.description }}</span>
+                </div>
+
+                 <button nz-button nzType="default" nzShape="circle">
+                    <i nz-icon nzType="edit"></i>
+                </button>
+            </div>
+          </nz-card>
+        </div>
+      </nz-col>
+
+      <!-- Notificaciones -->
+      <nz-col [nzXs]="24" [nzMd]="8" class="sg-dashboard-content__col">
+        <nz-card nzTitle="Notificaciones"  [nzBordered]="false" class="sg-dashboard-content__scroll-container">
+          <ul>
+            <nz-ribbon nzText="Lorem ipsum" nzColor="magenta">
+                <li *ngFor="let notification of notifications" class="sg-dashboard-content__notification">
+                  <span class="sg-dashboard-content__notification-date">{{ notification.date | date:'dd/MM/yyyy HH:mm' }}</span>
+                  <span>
+                    <a *ngIf="notification.link; else plainText" [routerLink]="notification.link">{{ notification.message }}</a>
+                    <ng-template #plainText>{{ notification.message }}</ng-template>
+                  </span>
+                </li>
+            </nz-ribbon>
+          </ul>
+        </nz-card>
+      </nz-col>
+    </nz-row>
+  </nz-content>
+</nz-layout>
+
+

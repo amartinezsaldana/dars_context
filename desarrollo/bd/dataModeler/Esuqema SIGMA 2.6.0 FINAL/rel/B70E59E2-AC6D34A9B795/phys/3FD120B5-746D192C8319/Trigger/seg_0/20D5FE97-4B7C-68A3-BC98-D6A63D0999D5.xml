@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="INPUT_FIELD_COORDINATES_TRG_AI" directorySegmentName="seg_0" id="20D5FE97-4B7C-68A3-BC98-D6A63D0999D5">
+<sourceConnName>LECRIM_DWMS_DESA_30</sourceConnName>
+<sourceObjSchema>DWMS_LECRIM</sourceObjSchema>
+<sourceObjName>INPUT_FIELD_COORDINATES_TRG_AI</sourceObjName>
+<createdBy>IYD-FCG</createdBy>
+<createdTime>2019-05-22 13:22:42 UTC</createdTime>
+<ownerDesignName>Esuqema SIGMA 2.6.0 FINAL</ownerDesignName>
+<actions>INSERT</actions>
+<body>begin   &lt;br/&gt;  if (:NEW.INPUT_FIELD_COORD_ID is null or :NEW.INPUT_FIELD_COORD_ID = &apos;0&apos;) then &lt;br/&gt;    :new.INPUT_FIELD_COORD_ID := INPUT_FIELDS_SEQ.nextval;&lt;br/&gt;  end if; &lt;br/&gt;end;&lt;br/&gt;&lt;br/&gt;</body>
+<triggerTime>BEFORE</triggerTime>
+<owner>533BC01F-2E21-2954-FE27-F2B865915B9D</owner>
+<table>B9663DA8-F789-0271-A3F6-2316EBDF9AD3</table>
+</TriggerOraclev10g>

@@ -1,0 +1,115 @@
+{
+  "name": "mfe-data-retention",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/data-retention/src",
+  "prefix": "app",
+  "generators": {
+    "@schematics/angular:component": {
+      "style": "scss"
+    }
+  },
+  "targets": {
+    "build": {
+      "executor": "@nx/angular:webpack-browser",
+      "options": {
+        "outputPath": "dist/data-retention",
+        "index": "apps/data-retention/src/index.html",
+        "polyfills": [
+          "zone.js"
+        ],
+        "tsConfig": "apps/data-retention/tsconfig.app.json",
+        "inlineStyleLanguage": "scss",
+        "assets": [
+          "apps/data-retention/src/favicon.ico",
+          "apps/data-retention/src/assets",
+          {
+            "input": "libs/shared-assets/src/mocks",
+            "glob": "**/*",
+            "output": "assets/mocks"
+          }
+        ],
+        "styles": [
+          "libs/theme/src/lib/variants/_active.less",
+          "apps/data-retention/src/styles.scss"
+        ],
+        "scripts": [],
+        "main": "apps/data-retention/src/main.ts",
+        "commonChunk": false,
+        "customWebpackConfig": {
+          "path": "apps/data-retention/webpack.config.ts"
+        }
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "10mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all",
+          "customWebpackConfig": {
+            "path": "apps/data-retention/webpack.prod.config.ts"
+          }
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true
+        }
+      },
+      "defaultConfiguration": "production",
+      "outputs": [
+        "{options.outputPath}"
+      ]
+    },
+    "serve": {
+      "executor": "@nx/angular:module-federation-dev-server",
+      "configurations": {
+        "production": {
+          "buildTarget": "mfe-data-retention:build:production"
+        },
+        "development": {
+          "buildTarget": "mfe-data-retention:build:development"
+        }
+      },
+      "defaultConfiguration": "development",
+      "options": {
+        "port": 4401,
+        "publicHost": "http://localhost:4401",
+        "proxyConfig": "proxy.conf.json"
+      }
+    },
+    "extract-i18n": {
+      "executor": "ngx-build-plus:extract-i18n",
+      "options": {
+        "buildTarget": "mfe-data-retention:build"
+      }
+    },
+    "serve-static": {
+      "continuous": true,
+      "executor": "@nx/web:file-server",
+      "defaultConfiguration": "production",
+      "options": {
+        "buildTarget": "mfe-data-retention:build",
+        "port": 4401,
+        "watch": false
+      },
+      "configurations": {
+        "development": {
+          "buildTarget": "mfe-data-retention:build:development"
+        },
+        "production": {
+          "buildTarget": "mfe-data-retention:build:production"
+        }
+      }
+    }
+  }
+}
